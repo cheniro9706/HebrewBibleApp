@@ -1,0 +1,7736 @@
+{
+  "1": {
+    "1": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐγένετο",
+        "translit": "egeneto",
+        "meaning": "되다",
+        "strongs": "G1096",
+        "morph": "동사"
+      },
+      {
+        "word": "λόγος",
+        "translit": "logos",
+        "meaning": "말씀(로고스)",
+        "strongs": "G3056",
+        "morph": "명사"
+      },
+      {
+        "word": "κυρίου",
+        "translit": "kyriou",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "Ιωναν",
+        "translit": "Iōnan",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "Αμαθι",
+        "translit": "Amathi",
+        "meaning": "아므아드이",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "λέγων",
+        "translit": "legōn",
+        "meaning": "말하다",
+        "strongs": "G3004",
+        "morph": "동사"
+      }
+    ],
+    "2": [
+      {
+        "word": "ἀνάστηθι",
+        "translit": "anastēthi",
+        "meaning": "일어나다",
+        "strongs": "G450",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "πορεύθητι",
+        "translit": "poreuthēti",
+        "meaning": "가다",
+        "strongs": "G4198",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "Νινευη",
+        "translit": "Nineuē",
+        "meaning": "니느웨",
+        "strongs": "G3535",
+        "morph": "명사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πόλιν",
+        "translit": "polin",
+        "meaning": "도시",
+        "strongs": "G4172",
+        "morph": "명사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "μεγάλην",
+        "translit": "megalēn",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "κήρυξον",
+        "translit": "kēryxon",
+        "meaning": "전파하다",
+        "strongs": "G2784",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτῇ",
+        "translit": "autē",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ὅτι",
+        "translit": "hoti",
+        "meaning": "~라고/왜냐하면",
+        "strongs": "G3754",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀνέβη",
+        "translit": "anebē",
+        "meaning": "올라가다",
+        "strongs": "G305",
+        "morph": "동사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κραυγὴ",
+        "translit": "kraugē",
+        "meaning": "부르짖음",
+        "strongs": "G2906",
+        "morph": "명사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κακίας",
+        "translit": "kakias",
+        "meaning": "악",
+        "strongs": "G2549",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτῆς",
+        "translit": "autēs",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "πρός",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "με",
+        "translit": "me",
+        "meaning": "나를",
+        "strongs": "G3165",
+        "morph": "대명사"
+      }
+    ],
+    "3": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀνέστη",
+        "translit": "anestē",
+        "meaning": "일어나다",
+        "strongs": "G450",
+        "morph": "동사"
+      },
+      {
+        "word": "Ιωνας",
+        "translit": "Iōnas",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "φυγεῖν",
+        "translit": "phygein",
+        "meaning": "도망가다",
+        "strongs": "G5343",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "Θαρσις",
+        "translit": "Tharsis",
+        "meaning": "다시스",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐκ",
+        "translit": "ek",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "προσώπου",
+        "translit": "prosōpou",
+        "meaning": "얼굴",
+        "strongs": "G4383",
+        "morph": "명사"
+      },
+      {
+        "word": "κυρίου",
+        "translit": "kyriou",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "κατέβη",
+        "translit": "katebē",
+        "meaning": "내려가다",
+        "strongs": "G2597",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "Ιοππην",
+        "translit": "Ioppēn",
+        "meaning": "야오프프아",
+        "strongs": "G2445",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εὗρεν",
+        "translit": "euren",
+        "meaning": "발견하다",
+        "strongs": "G2147",
+        "morph": "동사"
+      },
+      {
+        "word": "πλοῖον",
+        "translit": "ploion",
+        "meaning": "배",
+        "strongs": "G4143",
+        "morph": "명사"
+      },
+      {
+        "word": "βαδίζον",
+        "translit": "badizon",
+        "meaning": "",
+        "strongs": "",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "Θαρσις",
+        "translit": "Tharsis",
+        "meaning": "다시스",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἔδωκεν",
+        "translit": "edōken",
+        "meaning": "주다",
+        "strongs": "G1325",
+        "morph": "동사"
+      },
+      {
+        "word": "τὸ",
+        "translit": "to",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ναῦλον",
+        "translit": "naulon",
+        "meaning": "",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτοῦ",
+        "translit": "autou",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐνέβη",
+        "translit": "enebē",
+        "meaning": "~에게",
+        "strongs": "G1684",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτὸ",
+        "translit": "auto",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πλεῦσαι",
+        "translit": "pleusai",
+        "meaning": "~에게",
+        "strongs": "G4126",
+        "morph": "동사"
+      },
+      {
+        "word": "μετ᾿",
+        "translit": "met",
+        "meaning": "~와 함께/~후에",
+        "strongs": "G3326",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτῶν",
+        "translit": "autōn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "Θαρσις",
+        "translit": "Tharsis",
+        "meaning": "다시스",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐκ",
+        "translit": "ek",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "προσώπου",
+        "translit": "prosōpou",
+        "meaning": "얼굴",
+        "strongs": "G4383",
+        "morph": "명사"
+      },
+      {
+        "word": "κυρίου",
+        "translit": "kyriou",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      }
+    ],
+    "4": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "κύριος",
+        "translit": "kyrios",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐξήγειρεν",
+        "translit": "exēgeiren",
+        "meaning": "~에게",
+        "strongs": "G1825",
+        "morph": "동사"
+      },
+      {
+        "word": "πνεῦμα",
+        "translit": "pneuma",
+        "meaning": "영/성령",
+        "strongs": "G4151",
+        "morph": "명사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θάλασσαν",
+        "translit": "thalassan",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐγένετο",
+        "translit": "egeneto",
+        "meaning": "되다",
+        "strongs": "G1096",
+        "morph": "동사"
+      },
+      {
+        "word": "κλύδων",
+        "translit": "klydōn",
+        "meaning": "르아그이느그 워아트에르스",
+        "strongs": "G2830",
+        "morph": "명사"
+      },
+      {
+        "word": "μέγας",
+        "translit": "megas",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῇ",
+        "translit": "tē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θαλάσσῃ",
+        "translit": "thalassē",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "τὸ",
+        "translit": "to",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πλοῖον",
+        "translit": "ploion",
+        "meaning": "배",
+        "strongs": "G4143",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐκινδύνευεν",
+        "translit": "ekindyneuen",
+        "meaning": "~에게",
+        "strongs": "G2793",
+        "morph": "동사"
+      },
+      {
+        "word": "συντριβῆναι",
+        "translit": "syntribēnai",
+        "meaning": "~에게",
+        "strongs": "G4937",
+        "morph": "동사"
+      }
+    ],
+    "5": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐφοβήθησαν",
+        "translit": "ephobēthēsan",
+        "meaning": "두려워하다",
+        "strongs": "G5399",
+        "morph": "동사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ναυτικοὶ",
+        "translit": "nautikoi",
+        "meaning": "",
+        "strongs": "",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀνεβόων",
+        "translit": "aneboōn",
+        "meaning": "~에게",
+        "strongs": "G310",
+        "morph": "동사"
+      },
+      {
+        "word": "ἕκαστος",
+        "translit": "hekastos",
+        "meaning": "각각",
+        "strongs": "G1538",
+        "morph": "형용사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεὸν",
+        "translit": "theon",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτῶν",
+        "translit": "autōn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐκβολὴν",
+        "translit": "ekbolēn",
+        "meaning": "throwing 밖으로",
+        "strongs": "G1546",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐποιήσαντο",
+        "translit": "epoiēsanto",
+        "meaning": "만들다/하다",
+        "strongs": "G4160",
+        "morph": "동사"
+      },
+      {
+        "word": "τῶν",
+        "translit": "tōn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "σκευῶν",
+        "translit": "skeuōn",
+        "meaning": "소유",
+        "strongs": "G4632",
+        "morph": "명사"
+      },
+      {
+        "word": "τῶν",
+        "translit": "tōn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῷ",
+        "translit": "tō",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πλοίῳ",
+        "translit": "ploiō",
+        "meaning": "배",
+        "strongs": "G4143",
+        "morph": "명사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θάλασσαν",
+        "translit": "thalassan",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κουφισθῆναι",
+        "translit": "kouphisthēnai",
+        "meaning": "~에게",
+        "strongs": "G2893",
+        "morph": "동사"
+      },
+      {
+        "word": "ἀπ᾿",
+        "translit": "ap",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτῶν",
+        "translit": "autōn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "Ιωνας",
+        "translit": "Iōnas",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "δὲ",
+        "translit": "de",
+        "meaning": "그러나/그런데",
+        "strongs": "G1161",
+        "morph": "불변화사"
+      },
+      {
+        "word": "κατέβη",
+        "translit": "katebē",
+        "meaning": "내려가다",
+        "strongs": "G2597",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κοίλην",
+        "translit": "koilēn",
+        "meaning": "",
+        "strongs": "",
+        "morph": "형용사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πλοίου",
+        "translit": "ploiou",
+        "meaning": "배",
+        "strongs": "G4143",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐκάθευδεν",
+        "translit": "ekatheuden",
+        "meaning": "~에게",
+        "strongs": "G2518",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἔρρεγχεν",
+        "translit": "errenchen",
+        "meaning": "",
+        "strongs": "",
+        "morph": "동사"
+      }
+    ],
+    "6": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "προσῆλθεν",
+        "translit": "prosēlthen",
+        "meaning": "~에게",
+        "strongs": "G4334",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτὸν",
+        "translit": "auton",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πρωρεὺς",
+        "translit": "prōreus",
+        "meaning": "",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "αὐτῷ",
+        "translit": "autō",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "τί",
+        "translit": "ti",
+        "meaning": "누가/무엇",
+        "strongs": "G5101",
+        "morph": "대명사"
+      },
+      {
+        "word": "σὺ",
+        "translit": "sy",
+        "meaning": "너",
+        "strongs": "G4771",
+        "morph": "대명사"
+      },
+      {
+        "word": "ῥέγχεις",
+        "translit": "rhencheis",
+        "meaning": "",
+        "strongs": "",
+        "morph": "동사"
+      },
+      {
+        "word": "ἀνάστα",
+        "translit": "anasta",
+        "meaning": "일어나다",
+        "strongs": "G450",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐπικαλοῦ",
+        "translit": "epikalou",
+        "meaning": "부르다",
+        "strongs": "G1941",
+        "morph": "동사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεόν",
+        "translit": "theon",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "σου",
+        "translit": "sou",
+        "meaning": "당신의/너의",
+        "strongs": "G4675",
+        "morph": "대명사"
+      },
+      {
+        "word": "ὅπως",
+        "translit": "hopōs",
+        "meaning": "그",
+        "strongs": "G3704",
+        "morph": "접속사"
+      },
+      {
+        "word": "διασώσῃ",
+        "translit": "diasōsē",
+        "meaning": "구원하다",
+        "strongs": "G1295",
+        "morph": "동사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεὸς",
+        "translit": "theos",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "ἡμᾶς",
+        "translit": "hēmas",
+        "meaning": "우리를",
+        "strongs": "G2248",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "μὴ",
+        "translit": "mē",
+        "meaning": "아니(부정)",
+        "strongs": "G3361",
+        "morph": "부사"
+      },
+      {
+        "word": "ἀπολώμεθα",
+        "translit": "apolōmetha",
+        "meaning": "파괴하다",
+        "strongs": "G622",
+        "morph": "동사"
+      }
+    ],
+    "7": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "ἕκαστος",
+        "translit": "hekastos",
+        "meaning": "각각",
+        "strongs": "G1538",
+        "morph": "형용사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πλησίον",
+        "translit": "plēsion",
+        "meaning": "가까운",
+        "strongs": "G4139",
+        "morph": "부사"
+      },
+      {
+        "word": "αὐτοῦ",
+        "translit": "autou",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "δεῦτε",
+        "translit": "deute",
+        "meaning": "오다",
+        "strongs": "G1205",
+        "morph": "부사"
+      },
+      {
+        "word": "βάλωμεν",
+        "translit": "balōmen",
+        "meaning": "~에게",
+        "strongs": "G906",
+        "morph": "동사"
+      },
+      {
+        "word": "κλήρους",
+        "translit": "klērous",
+        "meaning": "르오트스",
+        "strongs": "G2819",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐπιγνῶμεν",
+        "translit": "epignōmen",
+        "meaning": "알다",
+        "strongs": "G1921",
+        "morph": "동사"
+      },
+      {
+        "word": "τίνος",
+        "translit": "tinos",
+        "meaning": "누가/무엇",
+        "strongs": "G5101",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἕνεκεν",
+        "translit": "heneken",
+        "meaning": "~을 위해",
+        "strongs": "G1752",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κακία",
+        "translit": "kakia",
+        "meaning": "악",
+        "strongs": "G2549",
+        "morph": "명사"
+      },
+      {
+        "word": "αὕτη",
+        "translit": "autē",
+        "meaning": "이것/이 사람",
+        "strongs": "G3778",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐστὶν",
+        "translit": "estin",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἡμῖν",
+        "translit": "hēmin",
+        "meaning": "우리에게",
+        "strongs": "G2254",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἔβαλον",
+        "translit": "ebalon",
+        "meaning": "~에게",
+        "strongs": "G906",
+        "morph": "동사"
+      },
+      {
+        "word": "κλήρους",
+        "translit": "klērous",
+        "meaning": "르오트스",
+        "strongs": "G2819",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἔπεσεν",
+        "translit": "epesen",
+        "meaning": "넘어지다",
+        "strongs": "G4098",
+        "morph": "동사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κλῆρος",
+        "translit": "klēros",
+        "meaning": "르오트스",
+        "strongs": "G2819",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐπὶ",
+        "translit": "epi",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "Ιωναν",
+        "translit": "Iōnan",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      }
+    ],
+    "8": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπον",
+        "translit": "eipon",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτόν",
+        "translit": "auton",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἀπάγγειλον",
+        "translit": "apangeilon",
+        "meaning": "~에게",
+        "strongs": "G518",
+        "morph": "동사"
+      },
+      {
+        "word": "ἡμῖν",
+        "translit": "hēmin",
+        "meaning": "우리에게",
+        "strongs": "G2254",
+        "morph": "대명사"
+      },
+      {
+        "word": "τίνος",
+        "translit": "tinos",
+        "meaning": "누가/무엇",
+        "strongs": "G5101",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἕνεκεν",
+        "translit": "heneken",
+        "meaning": "~을 위해",
+        "strongs": "G1752",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κακία",
+        "translit": "kakia",
+        "meaning": "악",
+        "strongs": "G2549",
+        "morph": "명사"
+      },
+      {
+        "word": "αὕτη",
+        "translit": "autē",
+        "meaning": "이것/이 사람",
+        "strongs": "G3778",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐστὶν",
+        "translit": "estin",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἡμῖν",
+        "translit": "hēmin",
+        "meaning": "우리에게",
+        "strongs": "G2254",
+        "morph": "대명사"
+      },
+      {
+        "word": "τίς",
+        "translit": "tis",
+        "meaning": "누가/무엇",
+        "strongs": "G5101",
+        "morph": "대명사"
+      },
+      {
+        "word": "σου",
+        "translit": "sou",
+        "meaning": "당신의/너의",
+        "strongs": "G4675",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἐργασία",
+        "translit": "ergasia",
+        "meaning": "교역하다",
+        "strongs": "G2039",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐστίν",
+        "translit": "estin",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "πόθεν",
+        "translit": "pothen",
+        "meaning": "~에서",
+        "strongs": "G4159",
+        "morph": "부사"
+      },
+      {
+        "word": "ἔρχῃ",
+        "translit": "erchē",
+        "meaning": "오다",
+        "strongs": "G2064",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐκ",
+        "translit": "ek",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "ποίας",
+        "translit": "poias",
+        "meaning": "무엇?",
+        "strongs": "G4169",
+        "morph": "형용사"
+      },
+      {
+        "word": "χώρας",
+        "translit": "chōras",
+        "meaning": "지방",
+        "strongs": "G5561",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐκ",
+        "translit": "ek",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "ποίου",
+        "translit": "poiou",
+        "meaning": "무엇?",
+        "strongs": "G4169",
+        "morph": "형용사"
+      },
+      {
+        "word": "λαοῦ",
+        "translit": "laou",
+        "meaning": "백성",
+        "strongs": "G2992",
+        "morph": "명사"
+      },
+      {
+        "word": "εἶ",
+        "translit": "ei",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      },
+      {
+        "word": "σύ",
+        "translit": "sy",
+        "meaning": "너",
+        "strongs": "G4771",
+        "morph": "대명사"
+      }
+    ],
+    "9": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτούς",
+        "translit": "autous",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "δοῦλος",
+        "translit": "doulos",
+        "meaning": "종",
+        "strongs": "G1401",
+        "morph": "명사"
+      },
+      {
+        "word": "κυρίου",
+        "translit": "kyriou",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐγώ",
+        "translit": "egō",
+        "meaning": "나",
+        "strongs": "G1473",
+        "morph": "대명사"
+      },
+      {
+        "word": "εἰμι",
+        "translit": "eimi",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κύριον",
+        "translit": "kyrion",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "θεὸν",
+        "translit": "theon",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "οὐρανοῦ",
+        "translit": "ouranou",
+        "meaning": "하늘",
+        "strongs": "G3772",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐγὼ",
+        "translit": "egō",
+        "meaning": "나",
+        "strongs": "G1473",
+        "morph": "대명사"
+      },
+      {
+        "word": "σέβομαι",
+        "translit": "sebomai",
+        "meaning": "예배하다",
+        "strongs": "G4576",
+        "morph": "동사"
+      },
+      {
+        "word": "ὃς",
+        "translit": "hos",
+        "meaning": "~하는(관계사)",
+        "strongs": "G3739",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐποίησεν",
+        "translit": "epoiēsen",
+        "meaning": "만들다/하다",
+        "strongs": "G4160",
+        "morph": "동사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θάλασσαν",
+        "translit": "thalassan",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ξηράν",
+        "translit": "xēran",
+        "meaning": "마른",
+        "strongs": "G3584",
+        "morph": "형용사"
+      }
+    ],
+    "10": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐφοβήθησαν",
+        "translit": "ephobēthēsan",
+        "meaning": "두려워하다",
+        "strongs": "G5399",
+        "morph": "동사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἄνδρες",
+        "translit": "andres",
+        "meaning": "남자/남편",
+        "strongs": "G435",
+        "morph": "명사"
+      },
+      {
+        "word": "φόβον",
+        "translit": "phobon",
+        "meaning": "두려움",
+        "strongs": "G5401",
+        "morph": "명사"
+      },
+      {
+        "word": "μέγαν",
+        "translit": "megan",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπαν",
+        "translit": "eipan",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτόν",
+        "translit": "auton",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "τί",
+        "translit": "ti",
+        "meaning": "누가/무엇",
+        "strongs": "G5101",
+        "morph": "대명사"
+      },
+      {
+        "word": "τοῦτο",
+        "translit": "touto",
+        "meaning": "이것/이 사람",
+        "strongs": "G3778",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐποίησας",
+        "translit": "epoiēsas",
+        "meaning": "만들다/하다",
+        "strongs": "G4160",
+        "morph": "동사"
+      },
+      {
+        "word": "διότι",
+        "translit": "dioti",
+        "meaning": "그러므로",
+        "strongs": "G1360",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἔγνωσαν",
+        "translit": "egnōsan",
+        "meaning": "알다",
+        "strongs": "G1097",
+        "morph": "동사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἄνδρες",
+        "translit": "andres",
+        "meaning": "남자/남편",
+        "strongs": "G435",
+        "morph": "명사"
+      },
+      {
+        "word": "ὅτι",
+        "translit": "hoti",
+        "meaning": "~라고/왜냐하면",
+        "strongs": "G3754",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐκ",
+        "translit": "ek",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "προσώπου",
+        "translit": "prosōpou",
+        "meaning": "얼굴",
+        "strongs": "G4383",
+        "morph": "명사"
+      },
+      {
+        "word": "κυρίου",
+        "translit": "kyriou",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "ἦν",
+        "translit": "ēn",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      },
+      {
+        "word": "φεύγων",
+        "translit": "pheugōn",
+        "meaning": "도망가다",
+        "strongs": "G5343",
+        "morph": "동사"
+      },
+      {
+        "word": "ὅτι",
+        "translit": "hoti",
+        "meaning": "~라고/왜냐하면",
+        "strongs": "G3754",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀπήγγειλεν",
+        "translit": "apēngeilen",
+        "meaning": "~에게",
+        "strongs": "G518",
+        "morph": "동사"
+      },
+      {
+        "word": "αὐτοῖς",
+        "translit": "autois",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      }
+    ],
+    "11": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπαν",
+        "translit": "eipan",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτόν",
+        "translit": "auton",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "τί",
+        "translit": "ti",
+        "meaning": "누가/무엇",
+        "strongs": "G5101",
+        "morph": "대명사"
+      },
+      {
+        "word": "σοι",
+        "translit": "soi",
+        "meaning": "당신에게/너에게",
+        "strongs": "G4671",
+        "morph": "대명사"
+      },
+      {
+        "word": "ποιήσωμεν",
+        "translit": "poiēsōmen",
+        "meaning": "만들다/하다",
+        "strongs": "G4160",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "κοπάσει",
+        "translit": "kopasei",
+        "meaning": "~에게",
+        "strongs": "G2869",
+        "morph": "동사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θάλασσα",
+        "translit": "thalassa",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "ἀφ᾿",
+        "translit": "aph",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἡμῶν",
+        "translit": "hēmōn",
+        "meaning": "우리의",
+        "strongs": "G2257",
+        "morph": "대명사"
+      },
+      {
+        "word": "ὅτι",
+        "translit": "hoti",
+        "meaning": "~라고/왜냐하면",
+        "strongs": "G3754",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θάλασσα",
+        "translit": "thalassa",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐπορεύετο",
+        "translit": "eporeueto",
+        "meaning": "가다",
+        "strongs": "G4198",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐξήγειρεν",
+        "translit": "exēgeiren",
+        "meaning": "~에게",
+        "strongs": "G1825",
+        "morph": "동사"
+      },
+      {
+        "word": "μᾶλλον",
+        "translit": "mallon",
+        "meaning": "더 많은",
+        "strongs": "G3123",
+        "morph": "부사"
+      },
+      {
+        "word": "κλύδωνα",
+        "translit": "klydōna",
+        "meaning": "르아그이느그 워아트에르스",
+        "strongs": "G2830",
+        "morph": "명사"
+      }
+    ],
+    "12": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "Ιωνας",
+        "translit": "Iōnas",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτούς",
+        "translit": "autous",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἄρατέ",
+        "translit": "arate",
+        "meaning": "~에게",
+        "strongs": "G142",
+        "morph": "동사"
+      },
+      {
+        "word": "με",
+        "translit": "me",
+        "meaning": "나를",
+        "strongs": "G3165",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐμβάλετέ",
+        "translit": "embalete",
+        "meaning": "~에게",
+        "strongs": "G1685",
+        "morph": "동사"
+      },
+      {
+        "word": "με",
+        "translit": "me",
+        "meaning": "나를",
+        "strongs": "G3165",
+        "morph": "대명사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θάλασσαν",
+        "translit": "thalassan",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "κοπάσει",
+        "translit": "kopasei",
+        "meaning": "~에게",
+        "strongs": "G2869",
+        "morph": "동사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θάλασσα",
+        "translit": "thalassa",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "ἀφ᾿",
+        "translit": "aph",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "ὑμῶν",
+        "translit": "hymōn",
+        "meaning": "너희의",
+        "strongs": "G5216",
+        "morph": "대명사"
+      },
+      {
+        "word": "διότι",
+        "translit": "dioti",
+        "meaning": "그러므로",
+        "strongs": "G1360",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἔγνωκα",
+        "translit": "egnōka",
+        "meaning": "알다",
+        "strongs": "G1097",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐγὼ",
+        "translit": "egō",
+        "meaning": "나",
+        "strongs": "G1473",
+        "morph": "대명사"
+      },
+      {
+        "word": "ὅτι",
+        "translit": "hoti",
+        "meaning": "~라고/왜냐하면",
+        "strongs": "G3754",
+        "morph": "접속사"
+      },
+      {
+        "word": "δι᾿",
+        "translit": "di",
+        "meaning": "~을 통하여",
+        "strongs": "G1223",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἐμὲ",
+        "translit": "eme",
+        "meaning": "나를",
+        "strongs": "G1691",
+        "morph": "대명사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κλύδων",
+        "translit": "klydōn",
+        "meaning": "르아그이느그 워아트에르스",
+        "strongs": "G2830",
+        "morph": "명사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "μέγας",
+        "translit": "megas",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      },
+      {
+        "word": "οὗτος",
+        "translit": "outos",
+        "meaning": "이것/이 사람",
+        "strongs": "G3778",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐφ᾿",
+        "translit": "eph",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "ὑμᾶς",
+        "translit": "hymas",
+        "meaning": "너희를",
+        "strongs": "G5209",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐστιν",
+        "translit": "estin",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      }
+    ],
+    "13": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "παρεβιάζοντο",
+        "translit": "parebiazonto",
+        "meaning": "~에게",
+        "strongs": "G3849",
+        "morph": "동사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἄνδρες",
+        "translit": "andres",
+        "meaning": "남자/남편",
+        "strongs": "G435",
+        "morph": "명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἐπιστρέψαι",
+        "translit": "epistrepsai",
+        "meaning": "돌이키다",
+        "strongs": "G1994",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "γῆν",
+        "translit": "gēn",
+        "meaning": "땅",
+        "strongs": "G1093",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "οὐκ",
+        "translit": "ouk",
+        "meaning": "아니(부정)",
+        "strongs": "G3756",
+        "morph": "부사"
+      },
+      {
+        "word": "ἠδύναντο",
+        "translit": "ēdynanto",
+        "meaning": "~에게",
+        "strongs": "G1410",
+        "morph": "동사"
+      },
+      {
+        "word": "ὅτι",
+        "translit": "hoti",
+        "meaning": "~라고/왜냐하면",
+        "strongs": "G3754",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θάλασσα",
+        "translit": "thalassa",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐπορεύετο",
+        "translit": "eporeueto",
+        "meaning": "가다",
+        "strongs": "G4198",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐξηγείρετο",
+        "translit": "exēgeireto",
+        "meaning": "~에게",
+        "strongs": "G1825",
+        "morph": "동사"
+      },
+      {
+        "word": "μᾶλλον",
+        "translit": "mallon",
+        "meaning": "더 많은",
+        "strongs": "G3123",
+        "morph": "부사"
+      },
+      {
+        "word": "ἐπ᾿",
+        "translit": "ep",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτούς",
+        "translit": "autous",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      }
+    ],
+    "14": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀνεβόησαν",
+        "translit": "aneboēsan",
+        "meaning": "~에게",
+        "strongs": "G310",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "κύριον",
+        "translit": "kyrion",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπαν",
+        "translit": "eipan",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "μηδαμῶς",
+        "translit": "mēdamōs",
+        "meaning": "반드시 아닌",
+        "strongs": "G3365",
+        "morph": "부사"
+      },
+      {
+        "word": "κύριε",
+        "translit": "kyrie",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "μὴ",
+        "translit": "mē",
+        "meaning": "아니(부정)",
+        "strongs": "G3361",
+        "morph": "부사"
+      },
+      {
+        "word": "ἀπολώμεθα",
+        "translit": "apolōmetha",
+        "meaning": "파괴하다",
+        "strongs": "G622",
+        "morph": "동사"
+      },
+      {
+        "word": "ἕνεκεν",
+        "translit": "heneken",
+        "meaning": "~을 위해",
+        "strongs": "G1752",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ψυχῆς",
+        "translit": "psychēs",
+        "meaning": "영혼/목숨",
+        "strongs": "G5590",
+        "morph": "명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἀνθρώπου",
+        "translit": "anthrōpou",
+        "meaning": "사람",
+        "strongs": "G444",
+        "morph": "명사"
+      },
+      {
+        "word": "τούτου",
+        "translit": "toutou",
+        "meaning": "이것/이 사람",
+        "strongs": "G3778",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "μὴ",
+        "translit": "mē",
+        "meaning": "아니(부정)",
+        "strongs": "G3361",
+        "morph": "부사"
+      },
+      {
+        "word": "δῷς",
+        "translit": "dōs",
+        "meaning": "주다",
+        "strongs": "G1325",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐφ᾿",
+        "translit": "eph",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἡμᾶς",
+        "translit": "hēmas",
+        "meaning": "우리를",
+        "strongs": "G2248",
+        "morph": "대명사"
+      },
+      {
+        "word": "αἷμα",
+        "translit": "aima",
+        "meaning": "피",
+        "strongs": "G129",
+        "morph": "명사"
+      },
+      {
+        "word": "δίκαιον",
+        "translit": "dikaion",
+        "meaning": "의로운",
+        "strongs": "G1342",
+        "morph": "형용사"
+      },
+      {
+        "word": "ὅτι",
+        "translit": "hoti",
+        "meaning": "~라고/왜냐하면",
+        "strongs": "G3754",
+        "morph": "접속사"
+      },
+      {
+        "word": "σύ",
+        "translit": "sy",
+        "meaning": "너",
+        "strongs": "G4771",
+        "morph": "대명사"
+      },
+      {
+        "word": "κύριε",
+        "translit": "kyrie",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "ὃν",
+        "translit": "hon",
+        "meaning": "~하는(관계사)",
+        "strongs": "G3739",
+        "morph": "대명사"
+      },
+      {
+        "word": "τρόπον",
+        "translit": "tropon",
+        "meaning": "므아느느에르",
+        "strongs": "G5158",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐβούλου",
+        "translit": "eboulou",
+        "meaning": "~에게",
+        "strongs": "G1014",
+        "morph": "동사"
+      },
+      {
+        "word": "πεποίηκας",
+        "translit": "pepoiēkas",
+        "meaning": "만들다/하다",
+        "strongs": "G4160",
+        "morph": "동사"
+      }
+    ],
+    "15": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἔλαβον",
+        "translit": "elabon",
+        "meaning": "받다",
+        "strongs": "G2983",
+        "morph": "동사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "Ιωναν",
+        "translit": "Iōnan",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐξέβαλον",
+        "translit": "exebalon",
+        "meaning": "내쫓다",
+        "strongs": "G1544",
+        "morph": "동사"
+      },
+      {
+        "word": "αὐτὸν",
+        "translit": "auton",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θάλασσαν",
+        "translit": "thalassan",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἔστη",
+        "translit": "estē",
+        "meaning": "서다",
+        "strongs": "G2476",
+        "morph": "동사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θάλασσα",
+        "translit": "thalassa",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐκ",
+        "translit": "ek",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "σάλου",
+        "translit": "salou",
+        "meaning": "트오스스이느그 므오트이오느",
+        "strongs": "G4535",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτῆς",
+        "translit": "autēs",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      }
+    ],
+    "16": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐφοβήθησαν",
+        "translit": "ephobēthēsan",
+        "meaning": "두려워하다",
+        "strongs": "G5399",
+        "morph": "동사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἄνδρες",
+        "translit": "andres",
+        "meaning": "남자/남편",
+        "strongs": "G435",
+        "morph": "명사"
+      },
+      {
+        "word": "φόβῳ",
+        "translit": "phobō",
+        "meaning": "두려움",
+        "strongs": "G5401",
+        "morph": "명사"
+      },
+      {
+        "word": "μεγάλῳ",
+        "translit": "megalō",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κύριον",
+        "translit": "kyrion",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἔθυσαν",
+        "translit": "ethysan",
+        "meaning": "죽이다",
+        "strongs": "G2380",
+        "morph": "동사"
+      },
+      {
+        "word": "θυσίαν",
+        "translit": "thysian",
+        "meaning": "희생",
+        "strongs": "G2378",
+        "morph": "명사"
+      },
+      {
+        "word": "τῷ",
+        "translit": "tō",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κυρίῳ",
+        "translit": "kyriō",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εὔξαντο",
+        "translit": "euxanto",
+        "meaning": "~에게",
+        "strongs": "G2172",
+        "morph": "동사"
+      },
+      {
+        "word": "εὐχάς",
+        "translit": "euchas",
+        "meaning": "서원",
+        "strongs": "G2171",
+        "morph": "명사"
+      }
+    ]
+  },
+  "2": {
+    "1": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "προσέταξεν",
+        "translit": "prosetaxen",
+        "meaning": "명하다",
+        "strongs": "G4367",
+        "morph": "동사"
+      },
+      {
+        "word": "κύριος",
+        "translit": "kyrios",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "κήτει",
+        "translit": "kētei",
+        "meaning": "큰 물고기",
+        "strongs": "G2785",
+        "morph": "명사"
+      },
+      {
+        "word": "μεγάλῳ",
+        "translit": "megalō",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      },
+      {
+        "word": "καταπιεῖν",
+        "translit": "katapiein",
+        "meaning": "~에게",
+        "strongs": "G2666",
+        "morph": "동사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "Ιωναν",
+        "translit": "Iōnan",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἦν",
+        "translit": "ēn",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      },
+      {
+        "word": "Ιωνας",
+        "translit": "Iōnas",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῇ",
+        "translit": "tē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κοιλίᾳ",
+        "translit": "koilia",
+        "meaning": "내장/배",
+        "strongs": "G2836",
+        "morph": "명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κήτους",
+        "translit": "kētous",
+        "meaning": "큰 물고기",
+        "strongs": "G2785",
+        "morph": "명사"
+      },
+      {
+        "word": "τρεῖς",
+        "translit": "treis",
+        "meaning": "셋",
+        "strongs": "G5140",
+        "morph": "형용사"
+      },
+      {
+        "word": "ἡμέρας",
+        "translit": "hēmeras",
+        "meaning": "날",
+        "strongs": "G2250",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "τρεῖς",
+        "translit": "treis",
+        "meaning": "셋",
+        "strongs": "G5140",
+        "morph": "형용사"
+      },
+      {
+        "word": "νύκτας",
+        "translit": "nyktas",
+        "meaning": "밤",
+        "strongs": "G3571",
+        "morph": "명사"
+      }
+    ],
+    "2": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "προσηύξατο",
+        "translit": "prosēuxato",
+        "meaning": "기도하다",
+        "strongs": "G4336",
+        "morph": "동사"
+      },
+      {
+        "word": "Ιωνας",
+        "translit": "Iōnas",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "κύριον",
+        "translit": "kyrion",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεὸν",
+        "translit": "theon",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτοῦ",
+        "translit": "autou",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐκ",
+        "translit": "ek",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κοιλίας",
+        "translit": "koilias",
+        "meaning": "내장/배",
+        "strongs": "G2836",
+        "morph": "명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κήτους",
+        "translit": "kētous",
+        "meaning": "큰 물고기",
+        "strongs": "G2785",
+        "morph": "명사"
+      }
+    ],
+    "3": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐβόησα",
+        "translit": "eboēsa",
+        "meaning": "부르다",
+        "strongs": "G994",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "θλίψει",
+        "translit": "thlipsei",
+        "meaning": "환난",
+        "strongs": "G2347",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "κύριον",
+        "translit": "kyrion",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεόν",
+        "translit": "theon",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἰσήκουσέν",
+        "translit": "eisēkousen",
+        "meaning": "~에게",
+        "strongs": "G1522",
+        "morph": "동사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐκ",
+        "translit": "ek",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "κοιλίας",
+        "translit": "koilias",
+        "meaning": "내장/배",
+        "strongs": "G2836",
+        "morph": "명사"
+      },
+      {
+        "word": "ᾅδου",
+        "translit": "hadou",
+        "meaning": "흐아드에스",
+        "strongs": "G86",
+        "morph": "명사"
+      },
+      {
+        "word": "κραυγῆς",
+        "translit": "kraugēs",
+        "meaning": "부르짖음",
+        "strongs": "G2906",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἤκουσας",
+        "translit": "ēkousas",
+        "meaning": "듣다",
+        "strongs": "G191",
+        "morph": "동사"
+      },
+      {
+        "word": "φωνῆς",
+        "translit": "phōnēs",
+        "meaning": "음성",
+        "strongs": "G5456",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      }
+    ],
+    "4": [
+      {
+        "word": "ἀπέρριψάς",
+        "translit": "aperripsas",
+        "meaning": "~에게",
+        "strongs": "G641",
+        "morph": "동사"
+      },
+      {
+        "word": "με",
+        "translit": "me",
+        "meaning": "나를",
+        "strongs": "G3165",
+        "morph": "대명사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "βάθη",
+        "translit": "bathē",
+        "meaning": "드에프드",
+        "strongs": "G899",
+        "morph": "명사"
+      },
+      {
+        "word": "καρδίας",
+        "translit": "kardias",
+        "meaning": "마음",
+        "strongs": "G2588",
+        "morph": "명사"
+      },
+      {
+        "word": "θαλάσσης",
+        "translit": "thalassēs",
+        "meaning": "바다",
+        "strongs": "G2281",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ποταμοί",
+        "translit": "potamoi",
+        "meaning": "강",
+        "strongs": "G4215",
+        "morph": "명사"
+      },
+      {
+        "word": "με",
+        "translit": "me",
+        "meaning": "나를",
+        "strongs": "G3165",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐκύκλωσαν",
+        "translit": "ekyklōsan",
+        "meaning": "~에게",
+        "strongs": "G2944",
+        "morph": "동사"
+      },
+      {
+        "word": "πάντες",
+        "translit": "pantes",
+        "meaning": "모든",
+        "strongs": "G3956",
+        "morph": "형용사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "μετεωρισμοί",
+        "translit": "meteōrismoi",
+        "meaning": "",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "σου",
+        "translit": "sou",
+        "meaning": "당신의/너의",
+        "strongs": "G4675",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "τὰ",
+        "translit": "ta",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κύματά",
+        "translit": "kymata",
+        "meaning": "워아브에스",
+        "strongs": "G2949",
+        "morph": "명사"
+      },
+      {
+        "word": "σου",
+        "translit": "sou",
+        "meaning": "당신의/너의",
+        "strongs": "G4675",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐπ᾿",
+        "translit": "ep",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἐμὲ",
+        "translit": "eme",
+        "meaning": "나를",
+        "strongs": "G1691",
+        "morph": "대명사"
+      },
+      {
+        "word": "διῆλθον",
+        "translit": "diēlthon",
+        "meaning": "~에게",
+        "strongs": "G1330",
+        "morph": "동사"
+      }
+    ],
+    "5": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐγὼ",
+        "translit": "egō",
+        "meaning": "나",
+        "strongs": "G1473",
+        "morph": "대명사"
+      },
+      {
+        "word": "εἶπα",
+        "translit": "eipa",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "ἀπῶσμαι",
+        "translit": "apōsmai",
+        "meaning": "~에게",
+        "strongs": "G683",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐξ",
+        "translit": "ex",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "ὀφθαλμῶν",
+        "translit": "ophthalmōn",
+        "meaning": "눈",
+        "strongs": "G3788",
+        "morph": "명사"
+      },
+      {
+        "word": "σου",
+        "translit": "sou",
+        "meaning": "당신의/너의",
+        "strongs": "G4675",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἆρα",
+        "translit": "ara",
+        "meaning": "이느프에르에느트이아르 프아르트이크르에",
+        "strongs": "G687",
+        "morph": "불변화사"
+      },
+      {
+        "word": "προσθήσω",
+        "translit": "prosthēsō",
+        "meaning": "~에게",
+        "strongs": "G4369",
+        "morph": "동사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἐπιβλέψαι",
+        "translit": "epiblepsai",
+        "meaning": "~에게",
+        "strongs": "G1914",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ναὸν",
+        "translit": "naon",
+        "meaning": "성전",
+        "strongs": "G3485",
+        "morph": "명사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἅγιόν",
+        "translit": "hagion",
+        "meaning": "거룩한",
+        "strongs": "G40",
+        "morph": "형용사"
+      },
+      {
+        "word": "σου",
+        "translit": "sou",
+        "meaning": "당신의/너의",
+        "strongs": "G4675",
+        "morph": "대명사"
+      }
+    ],
+    "6": [
+      {
+        "word": "περιεχύθη",
+        "translit": "periechythē",
+        "meaning": "",
+        "strongs": "",
+        "morph": "동사"
+      },
+      {
+        "word": "ὕδωρ",
+        "translit": "hydōr",
+        "meaning": "물",
+        "strongs": "G5204",
+        "morph": "명사"
+      },
+      {
+        "word": "μοι",
+        "translit": "moi",
+        "meaning": "나에게",
+        "strongs": "G3427",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἕως",
+        "translit": "heōs",
+        "meaning": "까지",
+        "strongs": "G2193",
+        "morph": "전치사"
+      },
+      {
+        "word": "ψυχῆς",
+        "translit": "psychēs",
+        "meaning": "영혼/목숨",
+        "strongs": "G5590",
+        "morph": "명사"
+      },
+      {
+        "word": "ἄβυσσος",
+        "translit": "abyssos",
+        "meaning": "아브이스스",
+        "strongs": "G12",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐκύκλωσέν",
+        "translit": "ekyklōsen",
+        "meaning": "~에게",
+        "strongs": "G2944",
+        "morph": "동사"
+      },
+      {
+        "word": "με",
+        "translit": "me",
+        "meaning": "나를",
+        "strongs": "G3165",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐσχάτη",
+        "translit": "eschatē",
+        "meaning": "마지막",
+        "strongs": "G2078",
+        "morph": "형용사"
+      },
+      {
+        "word": "ἔδυ",
+        "translit": "edy",
+        "meaning": "놓다",
+        "strongs": "G1416",
+        "morph": "동사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κεφαλή",
+        "translit": "kephalē",
+        "meaning": "머리",
+        "strongs": "G2776",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "σχισμὰς",
+        "translit": "schismas",
+        "meaning": "",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "ὀρέων",
+        "translit": "oreōn",
+        "meaning": "언덕",
+        "strongs": "G3735",
+        "morph": "명사"
+      }
+    ],
+    "7": [
+      {
+        "word": "κατέβην",
+        "translit": "katebēn",
+        "meaning": "내려가다",
+        "strongs": "G2597",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "γῆν",
+        "translit": "gēn",
+        "meaning": "땅",
+        "strongs": "G1093",
+        "morph": "명사"
+      },
+      {
+        "word": "ἧς",
+        "translit": "hēs",
+        "meaning": "~하는(관계사)",
+        "strongs": "G3739",
+        "morph": "대명사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "μοχλοὶ",
+        "translit": "mochloi",
+        "meaning": "",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτῆς",
+        "translit": "autēs",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "κάτοχοι",
+        "translit": "katochoi",
+        "meaning": "",
+        "strongs": "",
+        "morph": "형용사"
+      },
+      {
+        "word": "αἰώνιοι",
+        "translit": "aiōnioi",
+        "meaning": "영원한",
+        "strongs": "G166",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀναβήτω",
+        "translit": "anabētō",
+        "meaning": "올라가다",
+        "strongs": "G305",
+        "morph": "동사"
+      },
+      {
+        "word": "φθορὰ",
+        "translit": "phthora",
+        "meaning": "썩음/부패",
+        "strongs": "G5356",
+        "morph": "명사"
+      },
+      {
+        "word": "ζωῆς",
+        "translit": "zōēs",
+        "meaning": "생명",
+        "strongs": "G2222",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "κύριε",
+        "translit": "kyrie",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεός",
+        "translit": "theos",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      }
+    ],
+    "8": [
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῷ",
+        "translit": "tō",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἐκλείπειν",
+        "translit": "ekleipein",
+        "meaning": "~에게",
+        "strongs": "G1587",
+        "morph": "동사"
+      },
+      {
+        "word": "ἀπ᾿",
+        "translit": "ap",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἐμοῦ",
+        "translit": "emou",
+        "meaning": "나의",
+        "strongs": "G1700",
+        "morph": "대명사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ψυχήν",
+        "translit": "psychēn",
+        "meaning": "영혼/목숨",
+        "strongs": "G5590",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κυρίου",
+        "translit": "kyriou",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐμνήσθην",
+        "translit": "emnēsthēn",
+        "meaning": "기억하다",
+        "strongs": "G3415",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἔλθοι",
+        "translit": "elthoi",
+        "meaning": "오다",
+        "strongs": "G2064",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "σὲ",
+        "translit": "se",
+        "meaning": "당신을/너를",
+        "strongs": "G4571",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "προσευχή",
+        "translit": "proseuchē",
+        "meaning": "기도",
+        "strongs": "G4335",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "ναὸν",
+        "translit": "naon",
+        "meaning": "성전",
+        "strongs": "G3485",
+        "morph": "명사"
+      },
+      {
+        "word": "ἅγιόν",
+        "translit": "hagion",
+        "meaning": "거룩한",
+        "strongs": "G40",
+        "morph": "형용사"
+      },
+      {
+        "word": "σου",
+        "translit": "sou",
+        "meaning": "당신의/너의",
+        "strongs": "G4675",
+        "morph": "대명사"
+      }
+    ],
+    "9": [
+      {
+        "word": "φυλασσόμενοι",
+        "translit": "phylassomenoi",
+        "meaning": "지키다",
+        "strongs": "G5442",
+        "morph": "동사"
+      },
+      {
+        "word": "μάταια",
+        "translit": "mataia",
+        "meaning": "무가치한",
+        "strongs": "G3152",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ψευδῆ",
+        "translit": "pseudē",
+        "meaning": "거짓된",
+        "strongs": "G5571",
+        "morph": "형용사"
+      },
+      {
+        "word": "ἔλεος",
+        "translit": "eleos",
+        "meaning": "긍휼",
+        "strongs": "G1656",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτῶν",
+        "translit": "autōn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐγκατέλιπον",
+        "translit": "enkatelipon",
+        "meaning": "~에게",
+        "strongs": "G1459",
+        "morph": "동사"
+      }
+    ],
+    "10": [
+      {
+        "word": "ἐγὼ",
+        "translit": "egō",
+        "meaning": "나",
+        "strongs": "G1473",
+        "morph": "대명사"
+      },
+      {
+        "word": "δὲ",
+        "translit": "de",
+        "meaning": "그러나/그런데",
+        "strongs": "G1161",
+        "morph": "불변화사"
+      },
+      {
+        "word": "μετὰ",
+        "translit": "meta",
+        "meaning": "~와 함께/~후에",
+        "strongs": "G3326",
+        "morph": "전치사"
+      },
+      {
+        "word": "φωνῆς",
+        "translit": "phōnēs",
+        "meaning": "음성",
+        "strongs": "G5456",
+        "morph": "명사"
+      },
+      {
+        "word": "αἰνέσεως",
+        "translit": "aineseōs",
+        "meaning": "찬양",
+        "strongs": "G133",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐξομολογήσεως",
+        "translit": "exomologēseōs",
+        "meaning": "감사의",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "θύσω",
+        "translit": "thysō",
+        "meaning": "죽이다",
+        "strongs": "G2380",
+        "morph": "동사"
+      },
+      {
+        "word": "σοι",
+        "translit": "soi",
+        "meaning": "당신에게/너에게",
+        "strongs": "G4671",
+        "morph": "대명사"
+      },
+      {
+        "word": "ὅσα",
+        "translit": "hosa",
+        "meaning": "~만큼/~하는 모든",
+        "strongs": "G3745",
+        "morph": "형용사"
+      },
+      {
+        "word": "ηὐξάμην",
+        "translit": "ēuxamēn",
+        "meaning": "~에게",
+        "strongs": "G2172",
+        "morph": "동사"
+      },
+      {
+        "word": "ἀποδώσω",
+        "translit": "apodōsō",
+        "meaning": "주다",
+        "strongs": "G591",
+        "morph": "동사"
+      },
+      {
+        "word": "σοι",
+        "translit": "soi",
+        "meaning": "당신에게/너에게",
+        "strongs": "G4671",
+        "morph": "대명사"
+      },
+      {
+        "word": "σωτηρίου",
+        "translit": "sōtēriou",
+        "meaning": "스아브이응",
+        "strongs": "G4992",
+        "morph": "명사"
+      },
+      {
+        "word": "τῷ",
+        "translit": "tō",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κυρίῳ",
+        "translit": "kyriō",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      }
+    ],
+    "11": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "προσετάγη",
+        "translit": "prosetagē",
+        "meaning": "명하다",
+        "strongs": "G4367",
+        "morph": "동사"
+      },
+      {
+        "word": "τῷ",
+        "translit": "tō",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κήτει",
+        "translit": "kētei",
+        "meaning": "큰 물고기",
+        "strongs": "G2785",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐξέβαλεν",
+        "translit": "exebalen",
+        "meaning": "내쫓다",
+        "strongs": "G1544",
+        "morph": "동사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "Ιωναν",
+        "translit": "Iōnan",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐπὶ",
+        "translit": "epi",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ξηράν",
+        "translit": "xēran",
+        "meaning": "마른",
+        "strongs": "G3584",
+        "morph": "형용사"
+      }
+    ]
+  },
+  "3": {
+    "1": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐγένετο",
+        "translit": "egeneto",
+        "meaning": "되다",
+        "strongs": "G1096",
+        "morph": "동사"
+      },
+      {
+        "word": "λόγος",
+        "translit": "logos",
+        "meaning": "말씀(로고스)",
+        "strongs": "G3056",
+        "morph": "명사"
+      },
+      {
+        "word": "κυρίου",
+        "translit": "kyriou",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "Ιωναν",
+        "translit": "Iōnan",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐκ",
+        "translit": "ek",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "δευτέρου",
+        "translit": "deuterou",
+        "meaning": "둘째",
+        "strongs": "G1208",
+        "morph": "형용사"
+      },
+      {
+        "word": "λέγων",
+        "translit": "legōn",
+        "meaning": "말하다",
+        "strongs": "G3004",
+        "morph": "동사"
+      }
+    ],
+    "2": [
+      {
+        "word": "ἀνάστηθι",
+        "translit": "anastēthi",
+        "meaning": "일어나다",
+        "strongs": "G450",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "πορεύθητι",
+        "translit": "poreuthēti",
+        "meaning": "가다",
+        "strongs": "G4198",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "Νινευη",
+        "translit": "Nineuē",
+        "meaning": "니느웨",
+        "strongs": "G3535",
+        "morph": "명사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πόλιν",
+        "translit": "polin",
+        "meaning": "도시",
+        "strongs": "G4172",
+        "morph": "명사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "μεγάλην",
+        "translit": "megalēn",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "κήρυξον",
+        "translit": "kēryxon",
+        "meaning": "전파하다",
+        "strongs": "G2784",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτῇ",
+        "translit": "autē",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "κατὰ",
+        "translit": "kata",
+        "meaning": "~에 따라",
+        "strongs": "G2596",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὸ",
+        "translit": "to",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κήρυγμα",
+        "translit": "kērygma",
+        "meaning": "프르에아키이응",
+        "strongs": "G2782",
+        "morph": "명사"
+      },
+      {
+        "word": "τὸ",
+        "translit": "to",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἔμπροσθεν",
+        "translit": "emprosthen",
+        "meaning": "전에",
+        "strongs": "G1715",
+        "morph": "부사"
+      },
+      {
+        "word": "ὃ",
+        "translit": "ho",
+        "meaning": "~하는(관계사)",
+        "strongs": "G3739",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐγὼ",
+        "translit": "egō",
+        "meaning": "나",
+        "strongs": "G1473",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐλάλησα",
+        "translit": "elalēsa",
+        "meaning": "말하다",
+        "strongs": "G2980",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "σέ",
+        "translit": "se",
+        "meaning": "당신을/너를",
+        "strongs": "G4571",
+        "morph": "대명사"
+      }
+    ],
+    "3": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀνέστη",
+        "translit": "anestē",
+        "meaning": "일어나다",
+        "strongs": "G450",
+        "morph": "동사"
+      },
+      {
+        "word": "Ιωνας",
+        "translit": "Iōnas",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐπορεύθη",
+        "translit": "eporeuthē",
+        "meaning": "가다",
+        "strongs": "G4198",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "Νινευη",
+        "translit": "Nineuē",
+        "meaning": "니느웨",
+        "strongs": "G3535",
+        "morph": "명사"
+      },
+      {
+        "word": "καθὼς",
+        "translit": "kathōs",
+        "meaning": "같이",
+        "strongs": "G2531",
+        "morph": "부사"
+      },
+      {
+        "word": "ἐλάλησεν",
+        "translit": "elalēsen",
+        "meaning": "말하다",
+        "strongs": "G2980",
+        "morph": "동사"
+      },
+      {
+        "word": "κύριος",
+        "translit": "kyrios",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "ἡ",
+        "translit": "hē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "δὲ",
+        "translit": "de",
+        "meaning": "그러나/그런데",
+        "strongs": "G1161",
+        "morph": "불변화사"
+      },
+      {
+        "word": "Νινευη",
+        "translit": "Nineuē",
+        "meaning": "니느웨",
+        "strongs": "G3535",
+        "morph": "명사"
+      },
+      {
+        "word": "ἦν",
+        "translit": "ēn",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      },
+      {
+        "word": "πόλις",
+        "translit": "polis",
+        "meaning": "도시",
+        "strongs": "G4172",
+        "morph": "명사"
+      },
+      {
+        "word": "μεγάλη",
+        "translit": "megalē",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      },
+      {
+        "word": "τῷ",
+        "translit": "tō",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεῷ",
+        "translit": "theō",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "ὡσεὶ",
+        "translit": "hōsei",
+        "meaning": "같이",
+        "strongs": "G5616",
+        "morph": "부사"
+      },
+      {
+        "word": "πορείας",
+        "translit": "poreias",
+        "meaning": "야오우르느에이",
+        "strongs": "G4197",
+        "morph": "명사"
+      },
+      {
+        "word": "ὁδοῦ",
+        "translit": "hodou",
+        "meaning": "길",
+        "strongs": "G3598",
+        "morph": "명사"
+      },
+      {
+        "word": "ἡμερῶν",
+        "translit": "hēmerōn",
+        "meaning": "날",
+        "strongs": "G2250",
+        "morph": "명사"
+      },
+      {
+        "word": "τριῶν",
+        "translit": "triōn",
+        "meaning": "셋",
+        "strongs": "G5140",
+        "morph": "형용사"
+      }
+    ],
+    "4": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἤρξατο",
+        "translit": "ērxato",
+        "meaning": "~에게",
+        "strongs": "G757",
+        "morph": "동사"
+      },
+      {
+        "word": "Ιωνας",
+        "translit": "Iōnas",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "εἰσελθεῖν",
+        "translit": "eiselthein",
+        "meaning": "들어가다",
+        "strongs": "G1525",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πόλιν",
+        "translit": "polin",
+        "meaning": "도시",
+        "strongs": "G4172",
+        "morph": "명사"
+      },
+      {
+        "word": "ὡσεὶ",
+        "translit": "hōsei",
+        "meaning": "같이",
+        "strongs": "G5616",
+        "morph": "부사"
+      },
+      {
+        "word": "πορείαν",
+        "translit": "poreian",
+        "meaning": "야오우르느에이",
+        "strongs": "G4197",
+        "morph": "명사"
+      },
+      {
+        "word": "ἡμέρας",
+        "translit": "hēmeras",
+        "meaning": "날",
+        "strongs": "G2250",
+        "morph": "명사"
+      },
+      {
+        "word": "μιᾶς",
+        "translit": "mias",
+        "meaning": "하나",
+        "strongs": "G1520",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐκήρυξεν",
+        "translit": "ekēryxen",
+        "meaning": "전파하다",
+        "strongs": "G2784",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "ἔτι",
+        "translit": "eti",
+        "meaning": "여전히",
+        "strongs": "G2089",
+        "morph": "부사"
+      },
+      {
+        "word": "τρεῖς",
+        "translit": "treis",
+        "meaning": "셋",
+        "strongs": "G5140",
+        "morph": "형용사"
+      },
+      {
+        "word": "ἡμέραι",
+        "translit": "hēmerai",
+        "meaning": "날",
+        "strongs": "G2250",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "Νινευη",
+        "translit": "Nineuē",
+        "meaning": "니느웨",
+        "strongs": "G3535",
+        "morph": "명사"
+      },
+      {
+        "word": "καταστραφήσεται",
+        "translit": "katastraphēsetai",
+        "meaning": "~에게",
+        "strongs": "G2690",
+        "morph": "동사"
+      }
+    ],
+    "5": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐνεπίστευσαν",
+        "translit": "enepisteusan",
+        "meaning": "",
+        "strongs": "",
+        "morph": "동사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἄνδρες",
+        "translit": "andres",
+        "meaning": "남자/남편",
+        "strongs": "G435",
+        "morph": "명사"
+      },
+      {
+        "word": "Νινευη",
+        "translit": "Nineuē",
+        "meaning": "니느웨",
+        "strongs": "G3535",
+        "morph": "명사"
+      },
+      {
+        "word": "τῷ",
+        "translit": "tō",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεῷ",
+        "translit": "theō",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐκήρυξαν",
+        "translit": "ekēryxan",
+        "meaning": "전파하다",
+        "strongs": "G2784",
+        "morph": "동사"
+      },
+      {
+        "word": "νηστείαν",
+        "translit": "nēsteian",
+        "meaning": "프아스트이응",
+        "strongs": "G3521",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐνεδύσαντο",
+        "translit": "enedysanto",
+        "meaning": "~에게",
+        "strongs": "G1746",
+        "morph": "동사"
+      },
+      {
+        "word": "σάκκους",
+        "translit": "sakkous",
+        "meaning": "스아크크르오드",
+        "strongs": "G4526",
+        "morph": "명사"
+      },
+      {
+        "word": "ἀπὸ",
+        "translit": "apo",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "μεγάλου",
+        "translit": "megalou",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      },
+      {
+        "word": "αὐτῶν",
+        "translit": "autōn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἕως",
+        "translit": "heōs",
+        "meaning": "까지",
+        "strongs": "G2193",
+        "morph": "전치사"
+      },
+      {
+        "word": "μικροῦ",
+        "translit": "mikrou",
+        "meaning": "작은",
+        "strongs": "G3398",
+        "morph": "형용사"
+      },
+      {
+        "word": "αὐτῶν",
+        "translit": "autōn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      }
+    ],
+    "6": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἤγγισεν",
+        "translit": "ēngisen",
+        "meaning": "가까이 오다",
+        "strongs": "G1448",
+        "morph": "동사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "λόγος",
+        "translit": "logos",
+        "meaning": "말씀(로고스)",
+        "strongs": "G3056",
+        "morph": "명사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "βασιλέα",
+        "translit": "basilea",
+        "meaning": "왕",
+        "strongs": "G935",
+        "morph": "명사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "Νινευη",
+        "translit": "Nineuē",
+        "meaning": "니느웨",
+        "strongs": "G3535",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐξανέστη",
+        "translit": "exanestē",
+        "meaning": "~에게",
+        "strongs": "G1817",
+        "morph": "동사"
+      },
+      {
+        "word": "ἀπὸ",
+        "translit": "apo",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θρόνου",
+        "translit": "thronou",
+        "meaning": "보좌",
+        "strongs": "G2362",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτοῦ",
+        "translit": "autou",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "περιείλατο",
+        "translit": "perieilato",
+        "meaning": "~에게",
+        "strongs": "G4014",
+        "morph": "동사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "στολὴν",
+        "translit": "stolēn",
+        "meaning": "겉옷",
+        "strongs": "G4749",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτοῦ",
+        "translit": "autou",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἀφ᾿",
+        "translit": "aph",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἑαυτοῦ",
+        "translit": "heautou",
+        "meaning": "자신",
+        "strongs": "G1438",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "περιεβάλετο",
+        "translit": "periebaleto",
+        "meaning": "~에게",
+        "strongs": "G4016",
+        "morph": "동사"
+      },
+      {
+        "word": "σάκκον",
+        "translit": "sakkon",
+        "meaning": "스아크크르오드",
+        "strongs": "G4526",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐκάθισεν",
+        "translit": "ekathisen",
+        "meaning": "앉다",
+        "strongs": "G2523",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐπὶ",
+        "translit": "epi",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "σποδοῦ",
+        "translit": "spodou",
+        "meaning": "재",
+        "strongs": "G4700",
+        "morph": "명사"
+      }
+    ],
+    "7": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐκηρύχθη",
+        "translit": "ekērychthē",
+        "meaning": "전파하다",
+        "strongs": "G2784",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐρρέθη",
+        "translit": "errethē",
+        "meaning": "그들이 말할 것이다",
+        "strongs": "G2046",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῇ",
+        "translit": "tē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "Νινευη",
+        "translit": "Nineuē",
+        "meaning": "니느웨",
+        "strongs": "G3535",
+        "morph": "명사"
+      },
+      {
+        "word": "παρὰ",
+        "translit": "para",
+        "meaning": "~곁에/~에서",
+        "strongs": "G3844",
+        "morph": "전치사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "βασιλέως",
+        "translit": "basileōs",
+        "meaning": "왕",
+        "strongs": "G935",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "παρὰ",
+        "translit": "para",
+        "meaning": "~곁에/~에서",
+        "strongs": "G3844",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῶν",
+        "translit": "tōn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "μεγιστάνων",
+        "translit": "megistanōn",
+        "meaning": "큰",
+        "strongs": "G3175",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτοῦ",
+        "translit": "autou",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "λέγων",
+        "translit": "legōn",
+        "meaning": "말하다",
+        "strongs": "G3004",
+        "morph": "동사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἄνθρωποι",
+        "translit": "anthrōpoi",
+        "meaning": "사람",
+        "strongs": "G444",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "τὰ",
+        "translit": "ta",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κτήνη",
+        "translit": "ktēnē",
+        "meaning": "재산",
+        "strongs": "G2934",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "βόες",
+        "translit": "boes",
+        "meaning": "소",
+        "strongs": "G1016",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "τὰ",
+        "translit": "ta",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πρόβατα",
+        "translit": "probata",
+        "meaning": "양",
+        "strongs": "G4263",
+        "morph": "명사"
+      },
+      {
+        "word": "μὴ",
+        "translit": "mē",
+        "meaning": "아니(부정)",
+        "strongs": "G3361",
+        "morph": "부사"
+      },
+      {
+        "word": "γευσάσθωσαν",
+        "translit": "geusasthōsan",
+        "meaning": "~에게",
+        "strongs": "G1089",
+        "morph": "동사"
+      },
+      {
+        "word": "μηδὲν",
+        "translit": "mēden",
+        "meaning": "아니",
+        "strongs": "G3367",
+        "morph": "형용사"
+      },
+      {
+        "word": "μηδὲ",
+        "translit": "mēde",
+        "meaning": "또한 아닌",
+        "strongs": "G3366",
+        "morph": "접속사"
+      },
+      {
+        "word": "νεμέσθωσαν",
+        "translit": "nemesthōsan",
+        "meaning": "",
+        "strongs": "",
+        "morph": "동사"
+      },
+      {
+        "word": "μηδὲ",
+        "translit": "mēde",
+        "meaning": "또한 아닌",
+        "strongs": "G3366",
+        "morph": "접속사"
+      },
+      {
+        "word": "ὕδωρ",
+        "translit": "hydōr",
+        "meaning": "물",
+        "strongs": "G5204",
+        "morph": "명사"
+      },
+      {
+        "word": "πιέτωσαν",
+        "translit": "pietōsan",
+        "meaning": "마시다",
+        "strongs": "G4095",
+        "morph": "동사"
+      }
+    ],
+    "8": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "περιεβάλοντο",
+        "translit": "periebalonto",
+        "meaning": "~에게",
+        "strongs": "G4016",
+        "morph": "동사"
+      },
+      {
+        "word": "σάκκους",
+        "translit": "sakkous",
+        "meaning": "스아크크르오드",
+        "strongs": "G4526",
+        "morph": "명사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἄνθρωποι",
+        "translit": "anthrōpoi",
+        "meaning": "사람",
+        "strongs": "G444",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "τὰ",
+        "translit": "ta",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κτήνη",
+        "translit": "ktēnē",
+        "meaning": "재산",
+        "strongs": "G2934",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀνεβόησαν",
+        "translit": "aneboēsan",
+        "meaning": "~에게",
+        "strongs": "G310",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεὸν",
+        "translit": "theon",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐκτενῶς",
+        "translit": "ektenōs",
+        "meaning": "드에에프르이",
+        "strongs": "G1619",
+        "morph": "부사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀπέστρεψαν",
+        "translit": "apestrepsan",
+        "meaning": "~에게",
+        "strongs": "G654",
+        "morph": "동사"
+      },
+      {
+        "word": "ἕκαστος",
+        "translit": "hekastos",
+        "meaning": "각각",
+        "strongs": "G1538",
+        "morph": "형용사"
+      },
+      {
+        "word": "ἀπὸ",
+        "translit": "apo",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ὁδοῦ",
+        "translit": "hodou",
+        "meaning": "길",
+        "strongs": "G3598",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτοῦ",
+        "translit": "autou",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πονηρᾶς",
+        "translit": "ponēras",
+        "meaning": "악한",
+        "strongs": "G4190",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀπὸ",
+        "translit": "apo",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἀδικίας",
+        "translit": "adikias",
+        "meaning": "불의",
+        "strongs": "G93",
+        "morph": "명사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "χερσὶν",
+        "translit": "chersin",
+        "meaning": "손",
+        "strongs": "G5495",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτῶν",
+        "translit": "autōn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "λέγοντες",
+        "translit": "legontes",
+        "meaning": "말하다",
+        "strongs": "G3004",
+        "morph": "동사"
+      }
+    ],
+    "9": [
+      {
+        "word": "τίς",
+        "translit": "tis",
+        "meaning": "누가/무엇",
+        "strongs": "G5101",
+        "morph": "대명사"
+      },
+      {
+        "word": "οἶδεν",
+        "translit": "oiden",
+        "meaning": "알다",
+        "strongs": "",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰ",
+        "translit": "ei",
+        "meaning": "만약",
+        "strongs": "G1487",
+        "morph": "접속사"
+      },
+      {
+        "word": "μετανοήσει",
+        "translit": "metanoēsei",
+        "meaning": "~에게",
+        "strongs": "G3340",
+        "morph": "동사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεὸς",
+        "translit": "theos",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀποστρέψει",
+        "translit": "apostrepsei",
+        "meaning": "~에게",
+        "strongs": "G654",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐξ",
+        "translit": "ex",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "ὀργῆς",
+        "translit": "orgēs",
+        "meaning": "진노",
+        "strongs": "G3709",
+        "morph": "명사"
+      },
+      {
+        "word": "θυμοῦ",
+        "translit": "thymou",
+        "meaning": "진노",
+        "strongs": "G2372",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτοῦ",
+        "translit": "autou",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "οὐ",
+        "translit": "ou",
+        "meaning": "아니(부정)",
+        "strongs": "G3756",
+        "morph": "부사"
+      },
+      {
+        "word": "μὴ",
+        "translit": "mē",
+        "meaning": "아니(부정)",
+        "strongs": "G3361",
+        "morph": "부사"
+      },
+      {
+        "word": "ἀπολώμεθα",
+        "translit": "apolōmetha",
+        "meaning": "파괴하다",
+        "strongs": "G622",
+        "morph": "동사"
+      }
+    ],
+    "10": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶδεν",
+        "translit": "eiden",
+        "meaning": "보다",
+        "strongs": "G3708",
+        "morph": "동사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεὸς",
+        "translit": "theos",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "τὰ",
+        "translit": "ta",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἔργα",
+        "translit": "erga",
+        "meaning": "일",
+        "strongs": "G2041",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτῶν",
+        "translit": "autōn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ὅτι",
+        "translit": "hoti",
+        "meaning": "~라고/왜냐하면",
+        "strongs": "G3754",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀπέστρεψαν",
+        "translit": "apestrepsan",
+        "meaning": "~에게",
+        "strongs": "G654",
+        "morph": "동사"
+      },
+      {
+        "word": "ἀπὸ",
+        "translit": "apo",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῶν",
+        "translit": "tōn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ὁδῶν",
+        "translit": "hodōn",
+        "meaning": "길",
+        "strongs": "G3598",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτῶν",
+        "translit": "autōn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "τῶν",
+        "translit": "tōn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πονηρῶν",
+        "translit": "ponērōn",
+        "meaning": "악한",
+        "strongs": "G4190",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "μετενόησεν",
+        "translit": "metenoēsen",
+        "meaning": "~에게",
+        "strongs": "G3340",
+        "morph": "동사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεὸς",
+        "translit": "theos",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐπὶ",
+        "translit": "epi",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῇ",
+        "translit": "tē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κακίᾳ",
+        "translit": "kakia",
+        "meaning": "악",
+        "strongs": "G2549",
+        "morph": "명사"
+      },
+      {
+        "word": "ᾗ",
+        "translit": "hē",
+        "meaning": "~하는(관계사)",
+        "strongs": "G3739",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐλάλησεν",
+        "translit": "elalēsen",
+        "meaning": "말하다",
+        "strongs": "G2980",
+        "morph": "동사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ποιῆσαι",
+        "translit": "poiēsai",
+        "meaning": "만들다/하다",
+        "strongs": "G4160",
+        "morph": "동사"
+      },
+      {
+        "word": "αὐτοῖς",
+        "translit": "autois",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "οὐκ",
+        "translit": "ouk",
+        "meaning": "아니(부정)",
+        "strongs": "G3756",
+        "morph": "부사"
+      },
+      {
+        "word": "ἐποίησεν",
+        "translit": "epoiēsen",
+        "meaning": "만들다/하다",
+        "strongs": "G4160",
+        "morph": "동사"
+      }
+    ]
+  },
+  "4": {
+    "1": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐλυπήθη",
+        "translit": "elypēthē",
+        "meaning": "~에게",
+        "strongs": "G3076",
+        "morph": "동사"
+      },
+      {
+        "word": "Ιωνας",
+        "translit": "Iōnas",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "λύπην",
+        "translit": "lypēn",
+        "meaning": "슬픔",
+        "strongs": "G3077",
+        "morph": "명사"
+      },
+      {
+        "word": "μεγάλην",
+        "translit": "megalēn",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "συνεχύθη",
+        "translit": "synechythē",
+        "meaning": "~에게",
+        "strongs": "G4797",
+        "morph": "동사"
+      }
+    ],
+    "2": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "προσεύξατο",
+        "translit": "proseuxato",
+        "meaning": "기도하다",
+        "strongs": "G4336",
+        "morph": "동사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "κύριον",
+        "translit": "kyrion",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "ὦ",
+        "translit": "ō",
+        "meaning": "오흐",
+        "strongs": "G5599",
+        "morph": "감탄사"
+      },
+      {
+        "word": "κύριε",
+        "translit": "kyrie",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "οὐχ",
+        "translit": "ouch",
+        "meaning": "아니(부정)",
+        "strongs": "G3756",
+        "morph": "부사"
+      },
+      {
+        "word": "οὗτοι",
+        "translit": "outoi",
+        "meaning": "이것/이 사람",
+        "strongs": "G3778",
+        "morph": "대명사"
+      },
+      {
+        "word": "οἱ",
+        "translit": "oi",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "λόγοι",
+        "translit": "logoi",
+        "meaning": "말씀(로고스)",
+        "strongs": "G3056",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἔτι",
+        "translit": "eti",
+        "meaning": "여전히",
+        "strongs": "G2089",
+        "morph": "부사"
+      },
+      {
+        "word": "ὄντος",
+        "translit": "ontos",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῇ",
+        "translit": "tē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "γῇ",
+        "translit": "gē",
+        "meaning": "땅",
+        "strongs": "G1093",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "διὰ",
+        "translit": "dia",
+        "meaning": "~을 통하여",
+        "strongs": "G1223",
+        "morph": "전치사"
+      },
+      {
+        "word": "τοῦτο",
+        "translit": "touto",
+        "meaning": "이것/이 사람",
+        "strongs": "G3778",
+        "morph": "대명사"
+      },
+      {
+        "word": "προέφθασα",
+        "translit": "proephthasa",
+        "meaning": "~에게",
+        "strongs": "G4399",
+        "morph": "동사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "φυγεῖν",
+        "translit": "phygein",
+        "meaning": "도망가다",
+        "strongs": "G5343",
+        "morph": "동사"
+      },
+      {
+        "word": "εἰς",
+        "translit": "eis",
+        "meaning": "~안으로/~을 위해",
+        "strongs": "G1519",
+        "morph": "전치사"
+      },
+      {
+        "word": "Θαρσις",
+        "translit": "Tharsis",
+        "meaning": "다시스",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "διότι",
+        "translit": "dioti",
+        "meaning": "그러므로",
+        "strongs": "G1360",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἔγνων",
+        "translit": "egnōn",
+        "meaning": "알다",
+        "strongs": "G1097",
+        "morph": "동사"
+      },
+      {
+        "word": "ὅτι",
+        "translit": "hoti",
+        "meaning": "~라고/왜냐하면",
+        "strongs": "G3754",
+        "morph": "접속사"
+      },
+      {
+        "word": "σὺ",
+        "translit": "sy",
+        "meaning": "너",
+        "strongs": "G4771",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐλεήμων",
+        "translit": "eleēmōn",
+        "meaning": "자비로운",
+        "strongs": "G1655",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "οἰκτίρμων",
+        "translit": "oiktirmōn",
+        "meaning": "자비로운",
+        "strongs": "G3629",
+        "morph": "형용사"
+      },
+      {
+        "word": "μακρόθυμος",
+        "translit": "makrothymos",
+        "meaning": "오래 참는",
+        "strongs": "",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "πολυέλεος",
+        "translit": "polyeleos",
+        "meaning": "인자가 많은",
+        "strongs": "",
+        "morph": "형용사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "μετανοῶν",
+        "translit": "metanoōn",
+        "meaning": "~에게",
+        "strongs": "G3340",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐπὶ",
+        "translit": "epi",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "ταῖς",
+        "translit": "tais",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κακίαις",
+        "translit": "kakiais",
+        "meaning": "악",
+        "strongs": "G2549",
+        "morph": "명사"
+      }
+    ],
+    "3": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "νῦν",
+        "translit": "nyn",
+        "meaning": "지금/이제",
+        "strongs": "G3568",
+        "morph": "부사"
+      },
+      {
+        "word": "δέσποτα",
+        "translit": "despota",
+        "meaning": "주인",
+        "strongs": "G1203",
+        "morph": "명사"
+      },
+      {
+        "word": "κύριε",
+        "translit": "kyrie",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "λαβὲ",
+        "translit": "labe",
+        "meaning": "받다",
+        "strongs": "G2983",
+        "morph": "동사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ψυχήν",
+        "translit": "psychēn",
+        "meaning": "영혼/목숨",
+        "strongs": "G5590",
+        "morph": "명사"
+      },
+      {
+        "word": "μου",
+        "translit": "mou",
+        "meaning": "나의",
+        "strongs": "G3450",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἀπ᾿",
+        "translit": "ap",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἐμοῦ",
+        "translit": "emou",
+        "meaning": "나의",
+        "strongs": "G1700",
+        "morph": "대명사"
+      },
+      {
+        "word": "ὅτι",
+        "translit": "hoti",
+        "meaning": "~라고/왜냐하면",
+        "strongs": "G3754",
+        "morph": "접속사"
+      },
+      {
+        "word": "καλὸν",
+        "translit": "kalon",
+        "meaning": "아름다운/좋은",
+        "strongs": "G2570",
+        "morph": "형용사"
+      },
+      {
+        "word": "τὸ",
+        "translit": "to",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἀποθανεῖν",
+        "translit": "apothanein",
+        "meaning": "죽다",
+        "strongs": "G599",
+        "morph": "동사"
+      },
+      {
+        "word": "με",
+        "translit": "me",
+        "meaning": "나를",
+        "strongs": "G3165",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἢ",
+        "translit": "ē",
+        "meaning": "또는",
+        "strongs": "G2228",
+        "morph": "접속사"
+      },
+      {
+        "word": "ζῆν",
+        "translit": "zēn",
+        "meaning": "살다",
+        "strongs": "G2198",
+        "morph": "동사"
+      },
+      {
+        "word": "με",
+        "translit": "me",
+        "meaning": "나를",
+        "strongs": "G3165",
+        "morph": "대명사"
+      }
+    ],
+    "4": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "κύριος",
+        "translit": "kyrios",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "Ιωναν",
+        "translit": "Iōnan",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "εἰ",
+        "translit": "ei",
+        "meaning": "만약",
+        "strongs": "G1487",
+        "morph": "접속사"
+      },
+      {
+        "word": "σφόδρα",
+        "translit": "sphodra",
+        "meaning": "매우",
+        "strongs": "G4970",
+        "morph": "부사"
+      },
+      {
+        "word": "λελύπησαι",
+        "translit": "lelypēsai",
+        "meaning": "~에게",
+        "strongs": "G3076",
+        "morph": "동사"
+      },
+      {
+        "word": "σύ",
+        "translit": "sy",
+        "meaning": "너",
+        "strongs": "G4771",
+        "morph": "대명사"
+      }
+    ],
+    "5": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐξῆλθεν",
+        "translit": "exēlthen",
+        "meaning": "나가다",
+        "strongs": "G1831",
+        "morph": "동사"
+      },
+      {
+        "word": "Ιωνας",
+        "translit": "Iōnas",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐκ",
+        "translit": "ek",
+        "meaning": "~에서/~로부터",
+        "strongs": "G1537",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πόλεως",
+        "translit": "poleōs",
+        "meaning": "도시",
+        "strongs": "G4172",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐκάθισεν",
+        "translit": "ekathisen",
+        "meaning": "앉다",
+        "strongs": "G2523",
+        "morph": "동사"
+      },
+      {
+        "word": "ἀπέναντι",
+        "translit": "apenanti",
+        "meaning": "오프프오스이트에",
+        "strongs": "G561",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πόλεως",
+        "translit": "poleōs",
+        "meaning": "도시",
+        "strongs": "G4172",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐποίησεν",
+        "translit": "epoiēsen",
+        "meaning": "만들다/하다",
+        "strongs": "G4160",
+        "morph": "동사"
+      },
+      {
+        "word": "ἑαυτῷ",
+        "translit": "heautō",
+        "meaning": "자신",
+        "strongs": "G1438",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐκεῖ",
+        "translit": "ekei",
+        "meaning": "거기",
+        "strongs": "G1563",
+        "morph": "부사"
+      },
+      {
+        "word": "σκηνὴν",
+        "translit": "skēnēn",
+        "meaning": "성막",
+        "strongs": "G4633",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐκάθητο",
+        "translit": "ekathēto",
+        "meaning": "앉다",
+        "strongs": "G2521",
+        "morph": "동사"
+      },
+      {
+        "word": "ὑποκάτω",
+        "translit": "hypokatō",
+        "meaning": "아래로",
+        "strongs": "G5270",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτῆς",
+        "translit": "autēs",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "σκιᾷ",
+        "translit": "skia",
+        "meaning": "그림자",
+        "strongs": "G4639",
+        "morph": "명사"
+      },
+      {
+        "word": "ἕως",
+        "translit": "heōs",
+        "meaning": "까지",
+        "strongs": "G2193",
+        "morph": "전치사"
+      },
+      {
+        "word": "οὗ",
+        "translit": "ou",
+        "meaning": "~하는(관계사)",
+        "strongs": "G3739",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἀπίδῃ",
+        "translit": "apidē",
+        "meaning": "~에게",
+        "strongs": "G872",
+        "morph": "동사"
+      },
+      {
+        "word": "τί",
+        "translit": "ti",
+        "meaning": "누가/무엇",
+        "strongs": "G5101",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἔσται",
+        "translit": "estai",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      },
+      {
+        "word": "τῇ",
+        "translit": "tē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πόλει",
+        "translit": "polei",
+        "meaning": "도시",
+        "strongs": "G4172",
+        "morph": "명사"
+      }
+    ],
+    "6": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "προσέταξεν",
+        "translit": "prosetaxen",
+        "meaning": "명하다",
+        "strongs": "G4367",
+        "morph": "동사"
+      },
+      {
+        "word": "κύριος",
+        "translit": "kyrios",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεὸς",
+        "translit": "theos",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "κολοκύνθῃ",
+        "translit": "kolokynthē",
+        "meaning": "",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀνέβη",
+        "translit": "anebē",
+        "meaning": "올라가다",
+        "strongs": "G305",
+        "morph": "동사"
+      },
+      {
+        "word": "ὑπὲρ",
+        "translit": "hyper",
+        "meaning": "~을 위하여/~위에",
+        "strongs": "G5228",
+        "morph": "전치사"
+      },
+      {
+        "word": "κεφαλῆς",
+        "translit": "kephalēs",
+        "meaning": "머리",
+        "strongs": "G2776",
+        "morph": "명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "Ιωνα",
+        "translit": "Iōna",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "εἶναι",
+        "translit": "einai",
+        "meaning": "~이다",
+        "strongs": "G1510",
+        "morph": "동사"
+      },
+      {
+        "word": "σκιὰν",
+        "translit": "skian",
+        "meaning": "그림자",
+        "strongs": "G4639",
+        "morph": "명사"
+      },
+      {
+        "word": "ὑπεράνω",
+        "translit": "hyperanō",
+        "meaning": "먼 위",
+        "strongs": "G5231",
+        "morph": "부사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κεφαλῆς",
+        "translit": "kephalēs",
+        "meaning": "머리",
+        "strongs": "G2776",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτοῦ",
+        "translit": "autou",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "τοῦ",
+        "translit": "tou",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "σκιάζειν",
+        "translit": "skiazein",
+        "meaning": "",
+        "strongs": "",
+        "morph": "동사"
+      },
+      {
+        "word": "αὐτῷ",
+        "translit": "autō",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἀπὸ",
+        "translit": "apo",
+        "meaning": "~에서",
+        "strongs": "G575",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῶν",
+        "translit": "tōn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κακῶν",
+        "translit": "kakōn",
+        "meaning": "나쁜/악한",
+        "strongs": "G2556",
+        "morph": "형용사"
+      },
+      {
+        "word": "αὐτοῦ",
+        "translit": "autou",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐχάρη",
+        "translit": "echarē",
+        "meaning": "~에게",
+        "strongs": "G5463",
+        "morph": "동사"
+      },
+      {
+        "word": "Ιωνας",
+        "translit": "Iōnas",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐπὶ",
+        "translit": "epi",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῇ",
+        "translit": "tē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κολοκύνθῃ",
+        "translit": "kolokynthē",
+        "meaning": "",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "χαρὰν",
+        "translit": "charan",
+        "meaning": "기쁨",
+        "strongs": "G5479",
+        "morph": "명사"
+      },
+      {
+        "word": "μεγάλην",
+        "translit": "megalēn",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      }
+    ],
+    "7": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "προσέταξεν",
+        "translit": "prosetaxen",
+        "meaning": "명하다",
+        "strongs": "G4367",
+        "morph": "동사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεὸς",
+        "translit": "theos",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "σκώληκι",
+        "translit": "skōlēki",
+        "meaning": "워오르므",
+        "strongs": "G4663",
+        "morph": "명사"
+      },
+      {
+        "word": "ἑωθινῇ",
+        "translit": "heōthinē",
+        "meaning": "",
+        "strongs": "",
+        "morph": "형용사"
+      },
+      {
+        "word": "τῇ",
+        "translit": "tē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἐπαύριον",
+        "translit": "epaurion",
+        "meaning": "그",
+        "strongs": "G1887",
+        "morph": "부사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐπάταξεν",
+        "translit": "epataxen",
+        "meaning": "~에게",
+        "strongs": "G3960",
+        "morph": "동사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κολόκυνθαν",
+        "translit": "kolokynthan",
+        "meaning": "",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀπεξηράνθη",
+        "translit": "apexēranthē",
+        "meaning": "",
+        "strongs": "",
+        "morph": "동사"
+      }
+    ],
+    "8": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐγένετο",
+        "translit": "egeneto",
+        "meaning": "되다",
+        "strongs": "G1096",
+        "morph": "동사"
+      },
+      {
+        "word": "ἅμα",
+        "translit": "hama",
+        "meaning": "함께",
+        "strongs": "G260",
+        "morph": "부사"
+      },
+      {
+        "word": "τῷ",
+        "translit": "tō",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἀνατεῖλαι",
+        "translit": "anateilai",
+        "meaning": "일어나다",
+        "strongs": "G393",
+        "morph": "동사"
+      },
+      {
+        "word": "τὸν",
+        "translit": "ton",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἥλιον",
+        "translit": "hēlion",
+        "meaning": "태양",
+        "strongs": "G2246",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "προσέταξεν",
+        "translit": "prosetaxen",
+        "meaning": "명하다",
+        "strongs": "G4367",
+        "morph": "동사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεὸς",
+        "translit": "theos",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "πνεύματι",
+        "translit": "pneumati",
+        "meaning": "영/성령",
+        "strongs": "G4151",
+        "morph": "명사"
+      },
+      {
+        "word": "καύσωνος",
+        "translit": "kausōnos",
+        "meaning": "더위",
+        "strongs": "G2742",
+        "morph": "명사"
+      },
+      {
+        "word": "συγκαίοντι",
+        "translit": "synkaionti",
+        "meaning": "",
+        "strongs": "",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἐπάταξεν",
+        "translit": "epataxen",
+        "meaning": "~에게",
+        "strongs": "G3960",
+        "morph": "동사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ἥλιος",
+        "translit": "hēlios",
+        "meaning": "태양",
+        "strongs": "G2246",
+        "morph": "명사"
+      },
+      {
+        "word": "ἐπὶ",
+        "translit": "epi",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κεφαλὴν",
+        "translit": "kephalēn",
+        "meaning": "머리",
+        "strongs": "G2776",
+        "morph": "명사"
+      },
+      {
+        "word": "Ιωνα",
+        "translit": "Iōna",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ὠλιγοψύχησεν",
+        "translit": "ōligopsychēsen",
+        "meaning": "",
+        "strongs": "",
+        "morph": "동사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀπελέγετο",
+        "translit": "apelegeto",
+        "meaning": "",
+        "strongs": "",
+        "morph": "동사"
+      },
+      {
+        "word": "τὴν",
+        "translit": "tēn",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "ψυχὴν",
+        "translit": "psychēn",
+        "meaning": "영혼/목숨",
+        "strongs": "G5590",
+        "morph": "명사"
+      },
+      {
+        "word": "αὐτοῦ",
+        "translit": "autou",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "καλόν",
+        "translit": "kalon",
+        "meaning": "아름다운/좋은",
+        "strongs": "G2570",
+        "morph": "형용사"
+      },
+      {
+        "word": "μοι",
+        "translit": "moi",
+        "meaning": "나에게",
+        "strongs": "G3427",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἀποθανεῖν",
+        "translit": "apothanein",
+        "meaning": "죽다",
+        "strongs": "G599",
+        "morph": "동사"
+      },
+      {
+        "word": "με",
+        "translit": "me",
+        "meaning": "나를",
+        "strongs": "G3165",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἢ",
+        "translit": "ē",
+        "meaning": "또는",
+        "strongs": "G2228",
+        "morph": "접속사"
+      },
+      {
+        "word": "ζῆν",
+        "translit": "zēn",
+        "meaning": "살다",
+        "strongs": "G2198",
+        "morph": "동사"
+      }
+    ],
+    "9": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "ὁ",
+        "translit": "ho",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "θεὸς",
+        "translit": "theos",
+        "meaning": "하나님",
+        "strongs": "G2316",
+        "morph": "명사"
+      },
+      {
+        "word": "πρὸς",
+        "translit": "pros",
+        "meaning": "~에게/~을 향해",
+        "strongs": "G4314",
+        "morph": "전치사"
+      },
+      {
+        "word": "Ιωναν",
+        "translit": "Iōnan",
+        "meaning": "요나",
+        "strongs": "G2495",
+        "morph": "명사"
+      },
+      {
+        "word": "εἰ",
+        "translit": "ei",
+        "meaning": "만약",
+        "strongs": "G1487",
+        "morph": "접속사"
+      },
+      {
+        "word": "σφόδρα",
+        "translit": "sphodra",
+        "meaning": "매우",
+        "strongs": "G4970",
+        "morph": "부사"
+      },
+      {
+        "word": "λελύπησαι",
+        "translit": "lelypēsai",
+        "meaning": "~에게",
+        "strongs": "G3076",
+        "morph": "동사"
+      },
+      {
+        "word": "σὺ",
+        "translit": "sy",
+        "meaning": "너",
+        "strongs": "G4771",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐπὶ",
+        "translit": "epi",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῇ",
+        "translit": "tē",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κολοκύνθῃ",
+        "translit": "kolokynthē",
+        "meaning": "",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "σφόδρα",
+        "translit": "sphodra",
+        "meaning": "매우",
+        "strongs": "G4970",
+        "morph": "부사"
+      },
+      {
+        "word": "λελύπημαι",
+        "translit": "lelypēmai",
+        "meaning": "~에게",
+        "strongs": "G3076",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐγὼ",
+        "translit": "egō",
+        "meaning": "나",
+        "strongs": "G1473",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἕως",
+        "translit": "heōs",
+        "meaning": "까지",
+        "strongs": "G2193",
+        "morph": "전치사"
+      },
+      {
+        "word": "θανάτου",
+        "translit": "thanatou",
+        "meaning": "죽음",
+        "strongs": "G2288",
+        "morph": "명사"
+      }
+    ],
+    "10": [
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "εἶπεν",
+        "translit": "eipen",
+        "meaning": "말하다",
+        "strongs": "G2036",
+        "morph": "동사"
+      },
+      {
+        "word": "κύριος",
+        "translit": "kyrios",
+        "meaning": "주님",
+        "strongs": "G2962",
+        "morph": "명사"
+      },
+      {
+        "word": "σὺ",
+        "translit": "sy",
+        "meaning": "너",
+        "strongs": "G4771",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐφείσω",
+        "translit": "epheisō",
+        "meaning": "~에게",
+        "strongs": "G5339",
+        "morph": "동사"
+      },
+      {
+        "word": "ὑπὲρ",
+        "translit": "hyper",
+        "meaning": "~을 위하여/~위에",
+        "strongs": "G5228",
+        "morph": "전치사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "κολοκύνθης",
+        "translit": "kolokynthēs",
+        "meaning": "",
+        "strongs": "",
+        "morph": "명사"
+      },
+      {
+        "word": "ὑπὲρ",
+        "translit": "hyper",
+        "meaning": "~을 위하여/~위에",
+        "strongs": "G5228",
+        "morph": "전치사"
+      },
+      {
+        "word": "ἧς",
+        "translit": "hēs",
+        "meaning": "~하는(관계사)",
+        "strongs": "G3739",
+        "morph": "대명사"
+      },
+      {
+        "word": "οὐκ",
+        "translit": "ouk",
+        "meaning": "아니(부정)",
+        "strongs": "G3756",
+        "morph": "부사"
+      },
+      {
+        "word": "ἐκακοπάθησας",
+        "translit": "ekakopathēsas",
+        "meaning": "~에게",
+        "strongs": "G2553",
+        "morph": "동사"
+      },
+      {
+        "word": "ἐπ᾿",
+        "translit": "ep",
+        "meaning": "~위에",
+        "strongs": "G1909",
+        "morph": "전치사"
+      },
+      {
+        "word": "αὐτὴν",
+        "translit": "autēn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "οὐκ",
+        "translit": "ouk",
+        "meaning": "아니(부정)",
+        "strongs": "G3756",
+        "morph": "부사"
+      },
+      {
+        "word": "ἐξέθρεψας",
+        "translit": "exethrepsas",
+        "meaning": "~에게",
+        "strongs": "G1625",
+        "morph": "동사"
+      },
+      {
+        "word": "αὐτήν",
+        "translit": "autēn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἣ",
+        "translit": "hē",
+        "meaning": "~하는(관계사)",
+        "strongs": "G3739",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἐγενήθη",
+        "translit": "egenēthē",
+        "meaning": "되다",
+        "strongs": "G1096",
+        "morph": "동사"
+      },
+      {
+        "word": "ὑπὸ",
+        "translit": "hypo",
+        "meaning": "~에 의해",
+        "strongs": "G5259",
+        "morph": "전치사"
+      },
+      {
+        "word": "νύκτα",
+        "translit": "nykta",
+        "meaning": "밤",
+        "strongs": "G3571",
+        "morph": "명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "ὑπὸ",
+        "translit": "hypo",
+        "meaning": "~에 의해",
+        "strongs": "G5259",
+        "morph": "전치사"
+      },
+      {
+        "word": "νύκτα",
+        "translit": "nykta",
+        "meaning": "밤",
+        "strongs": "G3571",
+        "morph": "명사"
+      },
+      {
+        "word": "ἀπώλετο",
+        "translit": "apōleto",
+        "meaning": "파괴하다",
+        "strongs": "G622",
+        "morph": "동사"
+      }
+    ],
+    "11": [
+      {
+        "word": "ἐγὼ",
+        "translit": "egō",
+        "meaning": "나",
+        "strongs": "G1473",
+        "morph": "대명사"
+      },
+      {
+        "word": "δὲ",
+        "translit": "de",
+        "meaning": "그러나/그런데",
+        "strongs": "G1161",
+        "morph": "불변화사"
+      },
+      {
+        "word": "οὐ",
+        "translit": "ou",
+        "meaning": "아니(부정)",
+        "strongs": "G3756",
+        "morph": "부사"
+      },
+      {
+        "word": "φείσομαι",
+        "translit": "pheisomai",
+        "meaning": "~에게",
+        "strongs": "G5339",
+        "morph": "동사"
+      },
+      {
+        "word": "ὑπὲρ",
+        "translit": "hyper",
+        "meaning": "~을 위하여/~위에",
+        "strongs": "G5228",
+        "morph": "전치사"
+      },
+      {
+        "word": "Νινευη",
+        "translit": "Nineuē",
+        "meaning": "니느웨",
+        "strongs": "G3535",
+        "morph": "명사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "πόλεως",
+        "translit": "poleōs",
+        "meaning": "도시",
+        "strongs": "G4172",
+        "morph": "명사"
+      },
+      {
+        "word": "τῆς",
+        "translit": "tēs",
+        "meaning": "그(관사)",
+        "strongs": "G3588",
+        "morph": "관사"
+      },
+      {
+        "word": "μεγάλης",
+        "translit": "megalēs",
+        "meaning": "큰",
+        "strongs": "G3173",
+        "morph": "형용사"
+      },
+      {
+        "word": "ἐν",
+        "translit": "en",
+        "meaning": "~안에",
+        "strongs": "G1722",
+        "morph": "전치사"
+      },
+      {
+        "word": "ᾗ",
+        "translit": "hē",
+        "meaning": "~하는(관계사)",
+        "strongs": "G3739",
+        "morph": "대명사"
+      },
+      {
+        "word": "κατοικοῦσιν",
+        "translit": "katoikousin",
+        "meaning": "~에게",
+        "strongs": "G2730",
+        "morph": "동사"
+      },
+      {
+        "word": "πλείους",
+        "translit": "pleious",
+        "meaning": "많은",
+        "strongs": "G4119",
+        "morph": "형용사"
+      },
+      {
+        "word": "ἢ",
+        "translit": "ē",
+        "meaning": "또는",
+        "strongs": "G2228",
+        "morph": "접속사"
+      },
+      {
+        "word": "δώδεκα",
+        "translit": "dōdeka",
+        "meaning": "열둘",
+        "strongs": "G1427",
+        "morph": "수사"
+      },
+      {
+        "word": "μυριάδες",
+        "translit": "myriades",
+        "meaning": "만",
+        "strongs": "G3461",
+        "morph": "명사"
+      },
+      {
+        "word": "ἀνθρώπων",
+        "translit": "anthrōpōn",
+        "meaning": "사람",
+        "strongs": "G444",
+        "morph": "명사"
+      },
+      {
+        "word": "οἵτινες",
+        "translit": "oitines",
+        "meaning": "누구",
+        "strongs": "G3748",
+        "morph": "대명사"
+      },
+      {
+        "word": "οὐκ",
+        "translit": "ouk",
+        "meaning": "아니(부정)",
+        "strongs": "G3756",
+        "morph": "부사"
+      },
+      {
+        "word": "ἔγνωσαν",
+        "translit": "egnōsan",
+        "meaning": "알다",
+        "strongs": "G1097",
+        "morph": "동사"
+      },
+      {
+        "word": "δεξιὰν",
+        "translit": "dexian",
+        "meaning": "그",
+        "strongs": "G1188",
+        "morph": "형용사"
+      },
+      {
+        "word": "αὐτῶν",
+        "translit": "autōn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "ἢ",
+        "translit": "ē",
+        "meaning": "또는",
+        "strongs": "G2228",
+        "morph": "접속사"
+      },
+      {
+        "word": "ἀριστερὰν",
+        "translit": "aristeran",
+        "meaning": "왼",
+        "strongs": "G710",
+        "morph": "형용사"
+      },
+      {
+        "word": "αὐτῶν",
+        "translit": "autōn",
+        "meaning": "그/그녀/그것",
+        "strongs": "G846",
+        "morph": "대명사"
+      },
+      {
+        "word": "καὶ",
+        "translit": "kai",
+        "meaning": "그리고",
+        "strongs": "G2532",
+        "morph": "접속사"
+      },
+      {
+        "word": "κτήνη",
+        "translit": "ktēnē",
+        "meaning": "재산",
+        "strongs": "G2934",
+        "morph": "명사"
+      },
+      {
+        "word": "πολλά",
+        "translit": "polla",
+        "meaning": "많은",
+        "strongs": "G4183",
+        "morph": "형용사"
+      }
+    ]
+  }
+}

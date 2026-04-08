@@ -1,0 +1,98 @@
+[
+  {
+    "name": "KoineGreek.ttf",
+    "path": "01_wordlist_unicode/KoineGreek.ttf",
+    "sha": "3ae6f42c0bf845fab683cd4526e6b6fe631c97d7",
+    "size": 7336,
+    "url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/KoineGreek.ttf?ref=master",
+    "html_url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/KoineGreek.ttf",
+    "git_url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/3ae6f42c0bf845fab683cd4526e6b6fe631c97d7",
+    "download_url": "https://raw.githubusercontent.com/eliranwong/LXX-Rahlfs-1935/master/01_wordlist_unicode/KoineGreek.ttf",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/KoineGreek.ttf?ref=master",
+      "git": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/3ae6f42c0bf845fab683cd4526e6b6fe631c97d7",
+      "html": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/KoineGreek.ttf"
+    }
+  },
+  {
+    "name": "README.md",
+    "path": "01_wordlist_unicode/README.md",
+    "sha": "03793f4af6016d78fd9be8a2e3c4659f4da42636",
+    "size": 1104,
+    "url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/README.md?ref=master",
+    "html_url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/README.md",
+    "git_url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/03793f4af6016d78fd9be8a2e3c4659f4da42636",
+    "download_url": "https://raw.githubusercontent.com/eliranwong/LXX-Rahlfs-1935/master/01_wordlist_unicode/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/README.md?ref=master",
+      "git": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/03793f4af6016d78fd9be8a2e3c4659f4da42636",
+      "html": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/README.md"
+    }
+  },
+  {
+    "name": "alignment_with_OSSP",
+    "path": "01_wordlist_unicode/alignment_with_OSSP",
+    "sha": "41d696ceb66a280cf614c3bec82c9da4dc8f5887",
+    "size": 0,
+    "url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/alignment_with_OSSP?ref=master",
+    "html_url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/master/01_wordlist_unicode/alignment_with_OSSP",
+    "git_url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/trees/41d696ceb66a280cf614c3bec82c9da4dc8f5887",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/alignment_with_OSSP?ref=master",
+      "git": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/trees/41d696ceb66a280cf614c3bec82c9da4dc8f5887",
+      "html": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/master/01_wordlist_unicode/alignment_with_OSSP"
+    }
+  },
+  {
+    "name": "text_accented.csv",
+    "path": "01_wordlist_unicode/text_accented.csv",
+    "sha": "01de6090d010909e60cfdd90eab870f32d440d00",
+    "size": 15857404,
+    "url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/text_accented.csv?ref=master",
+    "html_url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/text_accented.csv",
+    "git_url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/01de6090d010909e60cfdd90eab870f32d440d00",
+    "download_url": "https://raw.githubusercontent.com/eliranwong/LXX-Rahlfs-1935/master/01_wordlist_unicode/text_accented.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/text_accented.csv?ref=master",
+      "git": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/01de6090d010909e60cfdd90eab870f32d440d00",
+      "html": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/text_accented.csv"
+    }
+  },
+  {
+    "name": "text_koine.csv",
+    "path": "01_wordlist_unicode/text_koine.csv",
+    "sha": "0149dd7dd3cf4de1070a34b17ac2f731165ae370",
+    "size": 15284379,
+    "url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/text_koine.csv?ref=master",
+    "html_url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/text_koine.csv",
+    "git_url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/0149dd7dd3cf4de1070a34b17ac2f731165ae370",
+    "download_url": "https://raw.githubusercontent.com/eliranwong/LXX-Rahlfs-1935/master/01_wordlist_unicode/text_koine.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/text_koine.csv?ref=master",
+      "git": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/0149dd7dd3cf4de1070a34b17ac2f731165ae370",
+      "html": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/text_koine.csv"
+    }
+  },
+  {
+    "name": "text_unaccented.csv",
+    "path": "01_wordlist_unicode/text_unaccented.csv",
+    "sha": "6a95c0f27f9ce9ea2232c1f615744b166a088351",
+    "size": 15284379,
+    "url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/text_unaccented.csv?ref=master",
+    "html_url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/text_unaccented.csv",
+    "git_url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/6a95c0f27f9ce9ea2232c1f615744b166a088351",
+    "download_url": "https://raw.githubusercontent.com/eliranwong/LXX-Rahlfs-1935/master/01_wordlist_unicode/text_unaccented.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/text_unaccented.csv?ref=master",
+      "git": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/6a95c0f27f9ce9ea2232c1f615744b166a088351",
+      "html": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/text_unaccented.csv"
+    }
+  }
+]

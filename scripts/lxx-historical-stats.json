@@ -1,0 +1,86 @@
+{
+  "Joshua": {
+    "ossp": "JoshB",
+    "offset": 124513,
+    "wordCount": 14896,
+    "verses": 659,
+    "words": 14896,
+    "withMeaning": 13119,
+    "pct": 88.1,
+    "uniqueStrongs": 869,
+    "missingStrongs": 37,
+    "firstWord": "καὶ"
+  },
+  "Judges": {
+    "ossp": "JudgB",
+    "offset": 140473,
+    "wordCount": 15580,
+    "verses": 617,
+    "words": 15580,
+    "withMeaning": 13903,
+    "pct": 89.2,
+    "uniqueStrongs": 971,
+    "missingStrongs": 32,
+    "firstWord": "καὶ"
+  },
+  "Ruth": {
+    "ossp": "Ruth",
+    "offset": 172000,
+    "wordCount": 2072,
+    "verses": 85,
+    "words": 2072,
+    "withMeaning": 1920,
+    "pct": 92.7,
+    "uniqueStrongs": 328,
+    "missingStrongs": 12,
+    "firstWord": "καὶ"
+  },
+  "1Samuel": {
+    "ossp": "1Sam",
+    "offset": 174072,
+    "wordCount": 20131,
+    "verses": 773,
+    "words": 20131,
+    "withMeaning": 17885,
+    "pct": 88.8,
+    "uniqueStrongs": 1021,
+    "missingStrongs": 32,
+    "firstWord": "ἄνθρωπος"
+  },
+  "2Samuel": {
+    "ossp": "2Sam",
+    "offset": 194203,
+    "wordCount": 17927,
+    "verses": 696,
+    "words": 17927,
+    "withMeaning": 15676,
+    "pct": 87.4,
+    "uniqueStrongs": 1069,
+    "missingStrongs": 33,
+    "firstWord": "καὶ"
+  },
+  "1Kings": {
+    "ossp": "1Kgs",
+    "offset": 212130,
+    "wordCount": 20803,
+    "verses": 825,
+    "words": 20803,
+    "withMeaning": 18451,
+    "pct": 88.7,
+    "uniqueStrongs": 1038,
+    "missingStrongs": 30,
+    "firstWord": "καὶ"
+  },
+  "2Kings": {
+    "ossp": "2Kgs",
+    "offset": 232933,
+    "wordCount": 18853,
+    "verses": 723,
+    "words": 18853,
+    "withMeaning": 16953,
+    "pct": 89.9,
+    "uniqueStrongs": 972,
+    "missingStrongs": 30,
+    "firstWord": "καὶ"
+  }
+}

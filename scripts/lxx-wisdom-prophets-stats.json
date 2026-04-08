@@ -1,0 +1,90 @@
+{
+  "Proverbs": {
+    "ossp": "Prov",
+    "offset": 421721,
+    "verses": 939,
+    "words": 11164,
+    "withMeaning": 10351,
+    "pct": 92.7,
+    "uniqueStrongs": 1298,
+    "missingStrongs": 7,
+    "firstWord": "παροιμίαι"
+  },
+  "Ecclesiastes": {
+    "ossp": "Eccl",
+    "offset": 432885,
+    "verses": 222,
+    "words": 4546,
+    "withMeaning": 4373,
+    "pct": 96.2,
+    "uniqueStrongs": 545,
+    "missingStrongs": 1,
+    "firstWord": "ῥήματα"
+  },
+  "SongOfSolomon": {
+    "ossp": "Song",
+    "offset": 437431,
+    "verses": 117,
+    "words": 2025,
+    "withMeaning": 1787,
+    "pct": 88.2,
+    "uniqueStrongs": 399,
+    "missingStrongs": 2,
+    "firstWord": "ᾆσμα"
+  },
+  "Isaiah": {
+    "ossp": "Isa",
+    "offset": 506796,
+    "verses": 1289,
+    "words": 27075,
+    "withMeaning": 25916,
+    "pct": 95.7,
+    "uniqueStrongs": 1660,
+    "missingStrongs": 20,
+    "firstWord": "ὅρασις"
+  },
+  "Jeremiah": {
+    "ossp": "Jer",
+    "offset": 533871,
+    "verses": 1298,
+    "words": 28948,
+    "withMeaning": 27450,
+    "pct": 94.8,
+    "uniqueStrongs": 1461,
+    "missingStrongs": 14,
+    "firstWord": "τὸ"
+  },
+  "Lamentations": {
+    "ossp": "Lam",
+    "offset": 566734,
+    "verses": 150,
+    "words": 2369,
+    "withMeaning": 2239,
+    "pct": 94.5,
+    "uniqueStrongs": 523,
+    "missingStrongs": 7,
+    "firstWord": "πῶς"
+  },
+  "Ezekiel": {
+    "ossp": "Ezek",
+    "offset": 569103,
+    "verses": 1267,
+    "words": 29658,
+    "withMeaning": 28083,
+    "pct": 94.7,
+    "uniqueStrongs": 1306,
+    "missingStrongs": 18,
+    "firstWord": "καὶ"
+  },
+  "Daniel": {
+    "ossp": "DanTh",
+    "offset": 611314,
+    "verses": 424,
+    "words": 10453,
+    "withMeaning": 9891,
+    "pct": 94.6,
+    "uniqueStrongs": 899,
+    "missingStrongs": 7,
+    "firstWord": "ἐν"
+  }
+}

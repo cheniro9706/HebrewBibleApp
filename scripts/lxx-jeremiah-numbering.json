@@ -1,0 +1,179 @@
+{
+  "note": "LXX Jeremiah has a different arrangement than MT in chapters 25-51. The Oracles Against the Nations (MT 46-51) are placed in the middle of LXX after 25:13. Text is ~1/8 shorter than MT.",
+  "segments": [
+    {
+      "mt": "1:1 - 25:13",
+      "lxx": "1:1 - 25:13",
+      "rule": "identical"
+    },
+    {
+      "mt": "49:34-39 (Elam)",
+      "lxx": "25:14-20",
+      "rule": "OAN block — Elam first"
+    },
+    {
+      "mt": "46:2-28 (Egypt)",
+      "lxx": "26:2-28",
+      "rule": "OAN — Egypt"
+    },
+    {
+      "mt": "50 (Babylon)",
+      "lxx": "27",
+      "rule": "OAN — Babylon"
+    },
+    {
+      "mt": "51 (Babylon)",
+      "lxx": "28",
+      "rule": "OAN — Babylon cont."
+    },
+    {
+      "mt": "47 (Philistines)",
+      "lxx": "29:1-7",
+      "rule": "OAN — Philistines"
+    },
+    {
+      "mt": "49:7-22 (Edom)",
+      "lxx": "29:8-23 (or 30:1-16)",
+      "rule": "OAN — Edom"
+    },
+    {
+      "mt": "49:1-5,28-33 (Ammon/Kedar)",
+      "lxx": "30",
+      "rule": "OAN — Ammon/Kedar"
+    },
+    {
+      "mt": "49:23-27 (Damascus)",
+      "lxx": "30:29-33",
+      "rule": "OAN — Damascus"
+    },
+    {
+      "mt": "48 (Moab)",
+      "lxx": "31",
+      "rule": "OAN — Moab"
+    },
+    {
+      "mt": "25:15-38",
+      "lxx": "32",
+      "rule": "Wrath cup resumes"
+    },
+    {
+      "mt": "26",
+      "lxx": "33",
+      "rule": "MT=LXX+7"
+    },
+    {
+      "mt": "27",
+      "lxx": "34",
+      "rule": "MT=LXX+7"
+    },
+    {
+      "mt": "28",
+      "lxx": "35",
+      "rule": "MT=LXX+7"
+    },
+    {
+      "mt": "29",
+      "lxx": "36",
+      "rule": "MT=LXX+7"
+    },
+    {
+      "mt": "30-31",
+      "lxx": "37-38",
+      "rule": "MT=LXX+7"
+    },
+    {
+      "mt": "32-33",
+      "lxx": "39-40",
+      "rule": "MT=LXX+7"
+    },
+    {
+      "mt": "34-35",
+      "lxx": "41-42",
+      "rule": "MT=LXX+7"
+    },
+    {
+      "mt": "36-37",
+      "lxx": "43-44",
+      "rule": "MT=LXX+7"
+    },
+    {
+      "mt": "38-39",
+      "lxx": "45-46",
+      "rule": "MT=LXX+7"
+    },
+    {
+      "mt": "40-41",
+      "lxx": "47-48",
+      "rule": "MT=LXX+7"
+    },
+    {
+      "mt": "42-43",
+      "lxx": "49-50",
+      "rule": "MT=LXX+7"
+    },
+    {
+      "mt": "44-45",
+      "lxx": "51",
+      "rule": "MT 44=LXX 51:1-30, MT 45=LXX 51:31-35"
+    },
+    {
+      "mt": "52",
+      "lxx": "52",
+      "rule": "identical (historical appendix)"
+    }
+  ],
+  "lxxToMt": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5",
+    "6": "6",
+    "7": "7",
+    "8": "8",
+    "9": "9",
+    "10": "10",
+    "11": "11",
+    "12": "12",
+    "13": "13",
+    "14": "14",
+    "15": "15",
+    "16": "16",
+    "17": "17",
+    "18": "18",
+    "19": "19",
+    "20": "20",
+    "21": "21",
+    "22": "22",
+    "23": "23",
+    "24": "24",
+    "25": "25 (partial) / 49 (Elam)",
+    "26": "46",
+    "27": "50",
+    "28": "51",
+    "29": "47 / 49 (Edom)",
+    "30": "49 (Ammon/Kedar/Damascus)",
+    "31": "48",
+    "32": "25:15-38",
+    "33": "26",
+    "34": "27",
+    "35": "28",
+    "36": "29",
+    "37": "30",
+    "38": "31",
+    "39": "32",
+    "40": "33",
+    "41": "34",
+    "42": "35",
+    "43": "36",
+    "44": "37",
+    "45": "38",
+    "46": "39",
+    "47": "40",
+    "48": "41",
+    "49": "42",
+    "50": "43",
+    "51": "44-45",
+    "52": "52"
+  }
+}

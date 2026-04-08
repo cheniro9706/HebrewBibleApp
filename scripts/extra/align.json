@@ -1,0 +1,50 @@
+[
+  {
+    "name": "E-text.csv",
+    "path": "01_wordlist_unicode/alignment_with_OSSP/E-text.csv",
+    "sha": "01de6090d010909e60cfdd90eab870f32d440d00",
+    "size": 15857404,
+    "url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/alignment_with_OSSP/E-text.csv?ref=master",
+    "html_url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/alignment_with_OSSP/E-text.csv",
+    "git_url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/01de6090d010909e60cfdd90eab870f32d440d00",
+    "download_url": "https://raw.githubusercontent.com/eliranwong/LXX-Rahlfs-1935/master/01_wordlist_unicode/alignment_with_OSSP/E-text.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/alignment_with_OSSP/E-text.csv?ref=master",
+      "git": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/01de6090d010909e60cfdd90eab870f32d440d00",
+      "html": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/alignment_with_OSSP/E-text.csv"
+    }
+  },
+  {
+    "name": "E-verse.csv",
+    "path": "01_wordlist_unicode/alignment_with_OSSP/E-verse.csv",
+    "sha": "dc0b8bf66aac62dcb0c2a6f77797e40719b49b67",
+    "size": 911932,
+    "url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/alignment_with_OSSP/E-verse.csv?ref=master",
+    "html_url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/alignment_with_OSSP/E-verse.csv",
+    "git_url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/dc0b8bf66aac62dcb0c2a6f77797e40719b49b67",
+    "download_url": "https://raw.githubusercontent.com/eliranwong/LXX-Rahlfs-1935/master/01_wordlist_unicode/alignment_with_OSSP/E-verse.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/alignment_with_OSSP/E-verse.csv?ref=master",
+      "git": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/dc0b8bf66aac62dcb0c2a6f77797e40719b49b67",
+      "html": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/alignment_with_OSSP/E-verse.csv"
+    }
+  },
+  {
+    "name": "README.md",
+    "path": "01_wordlist_unicode/alignment_with_OSSP/README.md",
+    "sha": "94eb1e3e68c4a902a4a3985fbc34a19b091cf0ae",
+    "size": 1463,
+    "url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/alignment_with_OSSP/README.md?ref=master",
+    "html_url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/alignment_with_OSSP/README.md",
+    "git_url": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/94eb1e3e68c4a902a4a3985fbc34a19b091cf0ae",
+    "download_url": "https://raw.githubusercontent.com/eliranwong/LXX-Rahlfs-1935/master/01_wordlist_unicode/alignment_with_OSSP/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/contents/01_wordlist_unicode/alignment_with_OSSP/README.md?ref=master",
+      "git": "https://api.github.com/repos/eliranwong/LXX-Rahlfs-1935/git/blobs/94eb1e3e68c4a902a4a3985fbc34a19b091cf0ae",
+      "html": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/master/01_wordlist_unicode/alignment_with_OSSP/README.md"
+    }
+  }
+]

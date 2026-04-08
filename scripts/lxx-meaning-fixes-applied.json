@@ -1,0 +1,546 @@
+{
+  "filesProcessed": [
+    "1Chronicles.json",
+    "1Kings.json",
+    "1Samuel.json",
+    "2Chronicles.json",
+    "2Kings.json",
+    "2Samuel.json",
+    "Amos.json",
+    "Daniel.json",
+    "Deuteronomy.json",
+    "Ecclesiastes.json",
+    "Esther.json",
+    "Exodus.json",
+    "Ezekiel.json",
+    "Ezra.json",
+    "Genesis.json",
+    "Habakkuk.json",
+    "Haggai.json",
+    "Hosea.json",
+    "Isaiah.json",
+    "Jeremiah.json",
+    "Job.json",
+    "Joel.json",
+    "Jonah.json",
+    "Joshua.json",
+    "Judges.json",
+    "Lamentations.json",
+    "Leviticus.json",
+    "Malachi.json",
+    "Micah.json",
+    "Nahum.json",
+    "Nehemiah.json",
+    "Numbers.json",
+    "Obadiah.json",
+    "Proverbs.json",
+    "Psalms.json",
+    "Ruth.json",
+    "SongOfSolomon.json",
+    "Zechariah.json",
+    "Zephaniah.json"
+  ],
+  "perGNumber": {
+    "G3415": {
+      "filled": 5,
+      "replaced": 0
+    },
+    "G2906": {
+      "filled": 0,
+      "replaced": 6
+    },
+    "G3814": {
+      "filled": 0,
+      "replaced": 1
+    },
+    "G4404": {
+      "filled": 0,
+      "replaced": 7
+    },
+    "G27": {
+      "filled": 0,
+      "replaced": 3
+    },
+    "G4948": {
+      "filled": 1,
+      "replaced": 0
+    },
+    "G2836": {
+      "filled": 0,
+      "replaced": 7
+    },
+    "G4808": {
+      "filled": 0,
+      "replaced": 10
+    },
+    "G1637": {
+      "filled": 0,
+      "replaced": 10
+    },
+    "G3584": {
+      "filled": 0,
+      "replaced": 5
+    },
+    "G680": {
+      "filled": 5,
+      "replaced": 0
+    },
+    "G4386": {
+      "filled": 1,
+      "replaced": 0
+    },
+    "G5552": {
+      "filled": 0,
+      "replaced": 4
+    },
+    "G245": {
+      "filled": 0,
+      "replaced": 10
+    },
+    "G4128": {
+      "filled": 0,
+      "replaced": 13
+    },
+    "G1210": {
+      "filled": 0,
+      "replaced": 5
+    },
+    "G3112": {
+      "filled": 4,
+      "replaced": 0
+    },
+    "G2785": {
+      "filled": 0,
+      "replaced": 4
+    },
+    "G5027": {
+      "filled": 0,
+      "replaced": 1
+    },
+    "G4450": {
+      "filled": 0,
+      "replaced": 3
+    },
+    "G4877": {
+      "filled": 1,
+      "replaced": 0
+    },
+    "G5067": {
+      "filled": 0,
+      "replaced": 2
+    },
+    "G1182": {
+      "filled": 0,
+      "replaced": 1
+    },
+    "G1384": {
+      "filled": 0,
+      "replaced": 1
+    }
+  },
+  "totalFilled": 17,
+  "totalReplaced": 93,
+  "totalWordsAffected": 110,
+  "perFile": {
+    "1Chronicles.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 16244,
+      "cleanKoBefore": 13679,
+      "cleanKoAfter": 13679,
+      "coverageBefore": 84.21,
+      "coverageAfter": 84.21
+    },
+    "1Kings.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 20803,
+      "cleanKoBefore": 19106,
+      "cleanKoAfter": 19106,
+      "coverageBefore": 91.84,
+      "coverageAfter": 91.84
+    },
+    "1Samuel.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 20131,
+      "cleanKoBefore": 18982,
+      "cleanKoAfter": 18982,
+      "coverageBefore": 94.29,
+      "coverageAfter": 94.29
+    },
+    "2Chronicles.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 21353,
+      "cleanKoBefore": 20025,
+      "cleanKoAfter": 20025,
+      "coverageBefore": 93.78,
+      "coverageAfter": 93.78
+    },
+    "2Kings.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 18853,
+      "cleanKoBefore": 17328,
+      "cleanKoAfter": 17328,
+      "coverageBefore": 91.91,
+      "coverageAfter": 91.91
+    },
+    "2Samuel.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 17927,
+      "cleanKoBefore": 16428,
+      "cleanKoAfter": 16428,
+      "coverageBefore": 91.64,
+      "coverageAfter": 91.64
+    },
+    "Amos.json": {
+      "filled": 2,
+      "replaced": 7,
+      "affected": 9,
+      "totalWords": 3210,
+      "cleanKoBefore": 3009,
+      "cleanKoAfter": 3018,
+      "coverageBefore": 93.74,
+      "coverageAfter": 94.02
+    },
+    "Daniel.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 10453,
+      "cleanKoBefore": 9863,
+      "cleanKoAfter": 9863,
+      "coverageBefore": 94.36,
+      "coverageAfter": 94.36
+    },
+    "Deuteronomy.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 22990,
+      "cleanKoBefore": 22047,
+      "cleanKoAfter": 22047,
+      "coverageBefore": 95.9,
+      "coverageAfter": 95.9
+    },
+    "Ecclesiastes.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 4546,
+      "cleanKoBefore": 4370,
+      "cleanKoAfter": 4370,
+      "coverageBefore": 96.13,
+      "coverageAfter": 96.13
+    },
+    "Esther.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 3757,
+      "cleanKoBefore": 3396,
+      "cleanKoAfter": 3396,
+      "coverageBefore": 90.39,
+      "coverageAfter": 90.39
+    },
+    "Exodus.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 24816,
+      "cleanKoBefore": 23211,
+      "cleanKoAfter": 23211,
+      "coverageBefore": 93.53,
+      "coverageAfter": 93.53
+    },
+    "Ezekiel.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 29658,
+      "cleanKoBefore": 28005,
+      "cleanKoAfter": 28005,
+      "coverageBefore": 94.43,
+      "coverageAfter": 94.43
+    },
+    "Ezra.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 5586,
+      "cleanKoBefore": 4900,
+      "cleanKoAfter": 4900,
+      "coverageBefore": 87.72,
+      "coverageAfter": 87.72
+    },
+    "Genesis.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 32566,
+      "cleanKoBefore": 30853,
+      "cleanKoAfter": 30853,
+      "coverageBefore": 94.74,
+      "coverageAfter": 94.74
+    },
+    "Habakkuk.json": {
+      "filled": 0,
+      "replaced": 2,
+      "affected": 2,
+      "totalWords": 1105,
+      "cleanKoBefore": 1035,
+      "cleanKoAfter": 1037,
+      "coverageBefore": 93.67,
+      "coverageAfter": 93.85
+    },
+    "Haggai.json": {
+      "filled": 2,
+      "replaced": 5,
+      "affected": 7,
+      "totalWords": 947,
+      "cleanKoBefore": 895,
+      "cleanKoAfter": 902,
+      "coverageBefore": 94.51,
+      "coverageAfter": 95.25
+    },
+    "Hosea.json": {
+      "filled": 2,
+      "replaced": 23,
+      "affected": 25,
+      "totalWords": 3941,
+      "cleanKoBefore": 3702,
+      "cleanKoAfter": 3727,
+      "coverageBefore": 93.94,
+      "coverageAfter": 94.57
+    },
+    "Isaiah.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 27075,
+      "cleanKoBefore": 25849,
+      "cleanKoAfter": 25849,
+      "coverageBefore": 95.47,
+      "coverageAfter": 95.47
+    },
+    "Jeremiah.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 28948,
+      "cleanKoBefore": 27426,
+      "cleanKoAfter": 27426,
+      "coverageBefore": 94.74,
+      "coverageAfter": 94.74
+    },
+    "Job.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 13561,
+      "cleanKoBefore": 12592,
+      "cleanKoAfter": 12592,
+      "coverageBefore": 92.85,
+      "coverageAfter": 92.85
+    },
+    "Joel.json": {
+      "filled": 1,
+      "replaced": 6,
+      "affected": 7,
+      "totalWords": 1580,
+      "cleanKoBefore": 1496,
+      "cleanKoAfter": 1503,
+      "coverageBefore": 94.68,
+      "coverageAfter": 95.13
+    },
+    "Jonah.json": {
+      "filled": 1,
+      "replaced": 11,
+      "affected": 12,
+      "totalWords": 1090,
+      "cleanKoBefore": 1043,
+      "cleanKoAfter": 1055,
+      "coverageBefore": 95.69,
+      "coverageAfter": 96.79
+    },
+    "Joshua.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 14896,
+      "cleanKoBefore": 13548,
+      "cleanKoAfter": 13548,
+      "coverageBefore": 90.95,
+      "coverageAfter": 90.95
+    },
+    "Judges.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 15580,
+      "cleanKoBefore": 14379,
+      "cleanKoAfter": 14379,
+      "coverageBefore": 92.29,
+      "coverageAfter": 92.29
+    },
+    "Lamentations.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 2369,
+      "cleanKoBefore": 2243,
+      "cleanKoAfter": 2243,
+      "coverageBefore": 94.68,
+      "coverageAfter": 94.68
+    },
+    "Leviticus.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 19082,
+      "cleanKoBefore": 17834,
+      "cleanKoAfter": 17834,
+      "coverageBefore": 93.46,
+      "coverageAfter": 93.46
+    },
+    "Malachi.json": {
+      "filled": 1,
+      "replaced": 3,
+      "affected": 4,
+      "totalWords": 1416,
+      "cleanKoBefore": 1366,
+      "cleanKoAfter": 1370,
+      "coverageBefore": 96.47,
+      "coverageAfter": 96.75
+    },
+    "Micah.json": {
+      "filled": 3,
+      "replaced": 4,
+      "affected": 7,
+      "totalWords": 2368,
+      "cleanKoBefore": 2216,
+      "cleanKoAfter": 2223,
+      "coverageBefore": 93.58,
+      "coverageAfter": 93.88
+    },
+    "Nahum.json": {
+      "filled": 0,
+      "replaced": 6,
+      "affected": 6,
+      "totalWords": 937,
+      "cleanKoBefore": 851,
+      "cleanKoAfter": 857,
+      "coverageBefore": 90.82,
+      "coverageAfter": 91.46
+    },
+    "Nehemiah.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 7676,
+      "cleanKoBefore": 6886,
+      "cleanKoAfter": 6886,
+      "coverageBefore": 89.71,
+      "coverageAfter": 89.71
+    },
+    "Numbers.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 25059,
+      "cleanKoBefore": 23028,
+      "cleanKoAfter": 23028,
+      "coverageBefore": 91.9,
+      "coverageAfter": 91.9
+    },
+    "Obadiah.json": {
+      "filled": 0,
+      "replaced": 2,
+      "affected": 2,
+      "totalWords": 472,
+      "cleanKoBefore": 442,
+      "cleanKoAfter": 444,
+      "coverageBefore": 93.64,
+      "coverageAfter": 94.07
+    },
+    "Proverbs.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 11164,
+      "cleanKoBefore": 10331,
+      "cleanKoAfter": 10331,
+      "coverageBefore": 92.54,
+      "coverageAfter": 92.54
+    },
+    "Psalms.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 34964,
+      "cleanKoBefore": 33463,
+      "cleanKoAfter": 33463,
+      "coverageBefore": 95.71,
+      "coverageAfter": 95.71
+    },
+    "Ruth.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 2072,
+      "cleanKoBefore": 1938,
+      "cleanKoAfter": 1938,
+      "coverageBefore": 93.53,
+      "coverageAfter": 93.53
+    },
+    "SongOfSolomon.json": {
+      "filled": 0,
+      "replaced": 0,
+      "affected": 0,
+      "totalWords": 2025,
+      "cleanKoBefore": 1783,
+      "cleanKoAfter": 1783,
+      "coverageBefore": 88.05,
+      "coverageAfter": 88.05
+    },
+    "Zechariah.json": {
+      "filled": 5,
+      "replaced": 18,
+      "affected": 23,
+      "totalWords": 4963,
+      "cleanKoBefore": 4747,
+      "cleanKoAfter": 4770,
+      "coverageBefore": 95.65,
+      "coverageAfter": 96.11
+    },
+    "Zephaniah.json": {
+      "filled": 0,
+      "replaced": 6,
+      "affected": 6,
+      "totalWords": 1223,
+      "cleanKoBefore": 1146,
+      "cleanKoAfter": 1152,
+      "coverageBefore": 93.7,
+      "coverageAfter": 94.19
+    }
+  },
+  "coverage": {
+    "filled": 0,
+    "replaced": 0,
+    "affected": 0,
+    "totalWords": 32566,
+    "cleanKoBefore": 30853,
+    "cleanKoAfter": 30853,
+    "coverageBefore": 94.74,
+    "coverageAfter": 94.74
+  }
+}

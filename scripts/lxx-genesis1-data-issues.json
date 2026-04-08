@@ -1,0 +1,707 @@
+{
+  "summary": {
+    "totalIssues": 65,
+    "byType": {
+      "empty_meaning": 16,
+      "junk_translit": 7,
+      "verb_mistagged_as_dative": 31,
+      "wrong_gloss_firmament_as_faithful": 5,
+      "wrong_gloss_gathering_as_synagogue": 2,
+      "wrong_gloss_livestock_as_property": 3,
+      "wrong_gloss_green_as_light": 1
+    },
+    "topStrongs": [
+      {
+        "strongs": "",
+        "count": 16
+      },
+      {
+        "strongs": "G1316",
+        "count": 5
+      },
+      {
+        "strongs": "G4733",
+        "count": 5
+      },
+      {
+        "strongs": "G4687",
+        "count": 3
+      },
+      {
+        "strongs": "G757",
+        "count": 3
+      },
+      {
+        "strongs": "G1806",
+        "count": 3
+      },
+      {
+        "strongs": "G4129",
+        "count": 3
+      },
+      {
+        "strongs": "G2934",
+        "count": 3
+      },
+      {
+        "strongs": "G4863",
+        "count": 2
+      },
+      {
+        "strongs": "G4864",
+        "count": 2
+      },
+      {
+        "strongs": "G1008",
+        "count": 2
+      },
+      {
+        "strongs": "G5316",
+        "count": 2
+      },
+      {
+        "strongs": "G837",
+        "count": 2
+      },
+      {
+        "strongs": "G4137",
+        "count": 2
+      },
+      {
+        "strongs": "G12",
+        "count": 1
+      },
+      {
+        "strongs": "G2018",
+        "count": 1
+      },
+      {
+        "strongs": "G985",
+        "count": 1
+      },
+      {
+        "strongs": "G1627",
+        "count": 1
+      },
+      {
+        "strongs": "G1640",
+        "count": 1
+      },
+      {
+        "strongs": "G5087",
+        "count": 1
+      },
+      {
+        "strongs": "G4072",
+        "count": 1
+      },
+      {
+        "strongs": "G5074",
+        "count": 1
+      },
+      {
+        "strongs": "G3669",
+        "count": 1
+      },
+      {
+        "strongs": "G730",
+        "count": 1
+      },
+      {
+        "strongs": "G2634",
+        "count": 1
+      },
+      {
+        "strongs": "G5515",
+        "count": 1
+      }
+    ]
+  },
+  "issues": [
+    {
+      "verse": 2,
+      "idx": 6,
+      "word": "ἀκατασκεύαστος",
+      "meaning": "",
+      "morph": "형용사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 2,
+      "idx": 11,
+      "word": "ἀβύσσου",
+      "meaning": "아브이스스",
+      "morph": "명사",
+      "strongs": "G12",
+      "problem": "junk_translit"
+    },
+    {
+      "verse": 2,
+      "idx": 15,
+      "word": "ἐπεφέρετο",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G2018",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 4,
+      "idx": 9,
+      "word": "διεχώρισεν",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G1316",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 6,
+      "idx": 12,
+      "word": "διαχωρίζον",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G1316",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 7,
+      "idx": 7,
+      "word": "διεχώρισεν",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G1316",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 7,
+      "idx": 18,
+      "word": "στερεώματος",
+      "meaning": "신실",
+      "morph": "명사",
+      "strongs": "G4733",
+      "problem": "wrong_gloss_firmament_as_faithful"
+    },
+    {
+      "verse": 7,
+      "idx": 27,
+      "word": "στερεώματος",
+      "meaning": "신실",
+      "morph": "명사",
+      "strongs": "G4733",
+      "problem": "wrong_gloss_firmament_as_faithful"
+    },
+    {
+      "verse": 9,
+      "idx": 4,
+      "word": "συναχθήτω",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G4863",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 9,
+      "idx": 12,
+      "word": "συναγωγὴν",
+      "meaning": "회당",
+      "morph": "명사",
+      "strongs": "G4864",
+      "problem": "wrong_gloss_gathering_as_synagogue"
+    },
+    {
+      "verse": 9,
+      "idx": 22,
+      "word": "συνήχθη",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G4863",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 9,
+      "idx": 31,
+      "word": "συναγωγὰς",
+      "meaning": "회당",
+      "morph": "명사",
+      "strongs": "G4864",
+      "problem": "wrong_gloss_gathering_as_synagogue"
+    },
+    {
+      "verse": 10,
+      "idx": 9,
+      "word": "συστήματα",
+      "meaning": "",
+      "morph": "명사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 11,
+      "idx": 4,
+      "word": "βλαστησάτω",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G985",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 11,
+      "idx": 7,
+      "word": "βοτάνην",
+      "meaning": "크르오프",
+      "morph": "명사",
+      "strongs": "G1008",
+      "problem": "junk_translit"
+    },
+    {
+      "verse": 11,
+      "idx": 9,
+      "word": "σπεῖρον",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G4687",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 11,
+      "idx": 18,
+      "word": "κάρπιμον",
+      "meaning": "",
+      "morph": "형용사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 12,
+      "idx": 1,
+      "word": "ἐξήνεγκεν",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G1627",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 12,
+      "idx": 4,
+      "word": "βοτάνην",
+      "meaning": "크르오프",
+      "morph": "명사",
+      "strongs": "G1008",
+      "problem": "junk_translit"
+    },
+    {
+      "verse": 12,
+      "idx": 6,
+      "word": "σπεῖρον",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G4687",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 12,
+      "idx": 15,
+      "word": "κάρπιμον",
+      "meaning": "",
+      "morph": "형용사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 14,
+      "idx": 8,
+      "word": "στερεώματι",
+      "meaning": "신실",
+      "morph": "명사",
+      "strongs": "G4733",
+      "problem": "wrong_gloss_firmament_as_faithful"
+    },
+    {
+      "verse": 14,
+      "idx": 12,
+      "word": "φαῦσιν",
+      "meaning": "",
+      "morph": "명사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 14,
+      "idx": 16,
+      "word": "διαχωρίζειν",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G1316",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 15,
+      "idx": 3,
+      "word": "φαῦσιν",
+      "meaning": "",
+      "morph": "명사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 15,
+      "idx": 6,
+      "word": "στερεώματι",
+      "meaning": "신실",
+      "morph": "명사",
+      "strongs": "G4733",
+      "problem": "wrong_gloss_firmament_as_faithful"
+    },
+    {
+      "verse": 15,
+      "idx": 10,
+      "word": "φαίνειν",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G5316",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 16,
+      "idx": 21,
+      "word": "ἐλάσσω",
+      "meaning": "르에스스에르",
+      "morph": "형용사",
+      "strongs": "G1640",
+      "problem": "junk_translit"
+    },
+    {
+      "verse": 17,
+      "idx": 1,
+      "word": "ἔθετο",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G5087",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 17,
+      "idx": 7,
+      "word": "στερεώματι",
+      "meaning": "신실",
+      "morph": "명사",
+      "strongs": "G4733",
+      "problem": "wrong_gloss_firmament_as_faithful"
+    },
+    {
+      "verse": 17,
+      "idx": 11,
+      "word": "φαίνειν",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G5316",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 18,
+      "idx": 1,
+      "word": "ἄρχειν",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G757",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 18,
+      "idx": 8,
+      "word": "διαχωρίζειν",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G1316",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 20,
+      "idx": 4,
+      "word": "ἐξαγαγέτω",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G1806",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 20,
+      "idx": 11,
+      "word": "πετεινὰ",
+      "meaning": "",
+      "morph": "명사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 20,
+      "idx": 12,
+      "word": "πετόμενα",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G4072",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 21,
+      "idx": 14,
+      "word": "ἐξήγαγεν",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G1806",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 21,
+      "idx": 22,
+      "word": "πετεινὸν",
+      "meaning": "",
+      "morph": "명사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 21,
+      "idx": 23,
+      "word": "πτερωτὸν",
+      "meaning": "",
+      "morph": "형용사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 22,
+      "idx": 6,
+      "word": "αὐξάνεσθε",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G837",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 22,
+      "idx": 8,
+      "word": "πληθύνεσθε",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G4129",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 22,
+      "idx": 10,
+      "word": "πληρώσατε",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G4137",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 22,
+      "idx": 18,
+      "word": "πετεινὰ",
+      "meaning": "",
+      "morph": "명사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 22,
+      "idx": 19,
+      "word": "πληθυνέσθωσαν",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G4129",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 24,
+      "idx": 4,
+      "word": "ἐξαγαγέτω",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G1806",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 24,
+      "idx": 11,
+      "word": "τετράποδα",
+      "meaning": "프오우르 프오오트에드",
+      "morph": "형용사",
+      "strongs": "G5074",
+      "problem": "junk_translit"
+    },
+    {
+      "verse": 25,
+      "idx": 12,
+      "word": "κτήνη",
+      "meaning": "재산",
+      "morph": "명사",
+      "strongs": "G2934",
+      "problem": "wrong_gloss_livestock_as_property"
+    },
+    {
+      "verse": 26,
+      "idx": 11,
+      "word": "ὁμοίωσιν",
+      "meaning": "르이크에느에스스",
+      "morph": "명사",
+      "strongs": "G3669",
+      "problem": "junk_translit"
+    },
+    {
+      "verse": 26,
+      "idx": 13,
+      "word": "ἀρχέτωσαν",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G757",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 26,
+      "idx": 20,
+      "word": "πετεινῶν",
+      "meaning": "",
+      "morph": "명사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 26,
+      "idx": 25,
+      "word": "κτηνῶν",
+      "meaning": "재산",
+      "morph": "명사",
+      "strongs": "G2934",
+      "problem": "wrong_gloss_livestock_as_property"
+    },
+    {
+      "verse": 26,
+      "idx": 35,
+      "word": "ἑρπόντων",
+      "meaning": "",
+      "morph": "동사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 27,
+      "idx": 11,
+      "word": "ἄρσεν",
+      "meaning": "므아르에",
+      "morph": "형용사",
+      "strongs": "G730",
+      "problem": "junk_translit"
+    },
+    {
+      "verse": 28,
+      "idx": 6,
+      "word": "αὐξάνεσθε",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G837",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 28,
+      "idx": 8,
+      "word": "πληθύνεσθε",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G4129",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 28,
+      "idx": 10,
+      "word": "πληρώσατε",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G4137",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 28,
+      "idx": 14,
+      "word": "κατακυριεύσατε",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G2634",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 28,
+      "idx": 17,
+      "word": "ἄρχετε",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G757",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 28,
+      "idx": 24,
+      "word": "πετεινῶν",
+      "meaning": "",
+      "morph": "명사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 28,
+      "idx": 30,
+      "word": "κτηνῶν",
+      "meaning": "재산",
+      "morph": "명사",
+      "strongs": "G2934",
+      "problem": "wrong_gloss_livestock_as_property"
+    },
+    {
+      "verse": 28,
+      "idx": 40,
+      "word": "ἑρπόντων",
+      "meaning": "",
+      "morph": "동사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 29,
+      "idx": 10,
+      "word": "σπεῖρον",
+      "meaning": "~에게",
+      "morph": "동사",
+      "strongs": "G4687",
+      "problem": "verb_mistagged_as_dative"
+    },
+    {
+      "verse": 30,
+      "idx": 9,
+      "word": "πετεινοῖς",
+      "meaning": "",
+      "morph": "명사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 30,
+      "idx": 16,
+      "word": "ἕρποντι",
+      "meaning": "",
+      "morph": "동사",
+      "strongs": "",
+      "problem": "empty_meaning"
+    },
+    {
+      "verse": 30,
+      "idx": 28,
+      "word": "χλωρὸν",
+      "meaning": "빛",
+      "morph": "형용사",
+      "strongs": "G5515",
+      "problem": "wrong_gloss_green_as_light"
+    }
+  ]
+}

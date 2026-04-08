@@ -1,0 +1,134 @@
+{
+  "Hosea": {
+    "ossp": "Hos",
+    "offset": 483544,
+    "verses": 197,
+    "words": 3941,
+    "withMeaning": 3735,
+    "pct": 94.8,
+    "uniqueStrongs": 657,
+    "missingStrongs": 3,
+    "firstWord": "λόγος"
+  },
+  "Micah": {
+    "ossp": "Mic",
+    "offset": 487485,
+    "verses": 105,
+    "words": 2368,
+    "withMeaning": 2227,
+    "pct": 94,
+    "uniqueStrongs": 519,
+    "missingStrongs": 5,
+    "firstWord": "καὶ"
+  },
+  "Amos": {
+    "ossp": "Amos",
+    "offset": 489853,
+    "verses": 146,
+    "words": 3210,
+    "withMeaning": 3021,
+    "pct": 94.1,
+    "uniqueStrongs": 567,
+    "missingStrongs": 4,
+    "firstWord": "λόγοι"
+  },
+  "Joel": {
+    "ossp": "Joel",
+    "offset": 493063,
+    "verses": 73,
+    "words": 1580,
+    "withMeaning": 1503,
+    "pct": 95.1,
+    "uniqueStrongs": 393,
+    "missingStrongs": 2,
+    "firstWord": "λόγος"
+  },
+  "Jonah": {
+    "ossp": "Jonah",
+    "offset": 494643,
+    "verses": 48,
+    "words": 1090,
+    "withMeaning": 1055,
+    "pct": 96.8,
+    "uniqueStrongs": 270,
+    "missingStrongs": 1,
+    "firstWord": "καὶ"
+  },
+  "Obadiah": {
+    "ossp": "Obad",
+    "offset": 495733,
+    "verses": 21,
+    "words": 472,
+    "withMeaning": 445,
+    "pct": 94.3,
+    "uniqueStrongs": 168,
+    "missingStrongs": 2,
+    "firstWord": "ὅρασις"
+  },
+  "Nahum": {
+    "ossp": "Nah",
+    "offset": 496205,
+    "verses": 47,
+    "words": 937,
+    "withMeaning": 859,
+    "pct": 91.7,
+    "uniqueStrongs": 299,
+    "missingStrongs": 3,
+    "firstWord": "λῆμμα"
+  },
+  "Habakkuk": {
+    "ossp": "Hab",
+    "offset": 497142,
+    "verses": 56,
+    "words": 1105,
+    "withMeaning": 1043,
+    "pct": 94.4,
+    "uniqueStrongs": 366,
+    "missingStrongs": 2,
+    "firstWord": "τὸ"
+  },
+  "Zephaniah": {
+    "ossp": "Zeph",
+    "offset": 498247,
+    "verses": 53,
+    "words": 1223,
+    "withMeaning": 1155,
+    "pct": 94.4,
+    "uniqueStrongs": 323,
+    "missingStrongs": 2,
+    "firstWord": "λόγος"
+  },
+  "Haggai": {
+    "ossp": "Hag",
+    "offset": 499470,
+    "verses": 38,
+    "words": 947,
+    "withMeaning": 901,
+    "pct": 95.1,
+    "uniqueStrongs": 216,
+    "missingStrongs": 1,
+    "firstWord": "ἐν"
+  },
+  "Zechariah": {
+    "ossp": "Zech",
+    "offset": 500417,
+    "verses": 211,
+    "words": 4963,
+    "withMeaning": 4772,
+    "pct": 96.2,
+    "uniqueStrongs": 692,
+    "missingStrongs": 5,
+    "firstWord": "ἐν"
+  },
+  "Malachi": {
+    "ossp": "Mal",
+    "offset": 505380,
+    "verses": 55,
+    "words": 1416,
+    "withMeaning": 1370,
+    "pct": 96.8,
+    "uniqueStrongs": 317,
+    "missingStrongs": 3,
+    "firstWord": "λῆμμα"
+  }
+}

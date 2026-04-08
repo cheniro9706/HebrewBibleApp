@@ -1,0 +1,4282 @@
+{
+  "1": {
+    "1": [
+      {
+        "word": "בִּשְׁנַ֤ת",
+        "translit": "",
+        "meaning": "해/년",
+        "strongs": "H8141",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "שְׁתַּ֨יִם֙",
+        "translit": "",
+        "meaning": "둘",
+        "strongs": "H8147",
+        "morph": "형용사"
+      },
+      {
+        "word": "לְדָרְיָ֣וֶשׁ",
+        "translit": "",
+        "meaning": "다리오",
+        "strongs": "H1867",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "הַמֶּ֔לֶךְ",
+        "translit": "",
+        "meaning": "왕",
+        "strongs": "H4428",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "בַּחֹ֨דֶשׁ֙",
+        "translit": "",
+        "meaning": "달/월",
+        "strongs": "H2320",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "הַשִּׁשִּׁ֔י",
+        "translit": "",
+        "meaning": "여섯째",
+        "strongs": "H8345",
+        "morph": "조사+형용사"
+      },
+      {
+        "word": "בְּי֥וֹם",
+        "translit": "",
+        "meaning": "날/일",
+        "strongs": "H3117",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "אֶחָ֖ד",
+        "translit": "",
+        "meaning": "하나",
+        "strongs": "H259",
+        "morph": "형용사"
+      },
+      {
+        "word": "לַחֹ֑דֶשׁ",
+        "translit": "",
+        "meaning": "달/월",
+        "strongs": "H2320",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "הָיָ֨ה",
+        "translit": "",
+        "meaning": "~이다/되다",
+        "strongs": "H1961",
+        "morph": "동사"
+      },
+      {
+        "word": "דְבַר",
+        "translit": "",
+        "meaning": "말씀/일",
+        "strongs": "H1697",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֜ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "בְּיַד",
+        "translit": "",
+        "meaning": "손",
+        "strongs": "H3027",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "חַגַּ֣י",
+        "translit": "",
+        "meaning": "프에스트이브에",
+        "strongs": "H2292",
+        "morph": "명사"
+      },
+      {
+        "word": "הַנָּבִ֗יא",
+        "translit": "",
+        "meaning": "선지자",
+        "strongs": "H5030",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "אֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사"
+      },
+      {
+        "word": "זְרֻבָּבֶ֤ל",
+        "translit": "",
+        "meaning": "스룹바벨",
+        "strongs": "H2216",
+        "morph": "명사"
+      },
+      {
+        "word": "בֶּן",
+        "translit": "",
+        "meaning": "아들",
+        "strongs": "H1121",
+        "morph": "명사"
+      },
+      {
+        "word": "שְׁאַלְתִּיאֵל֙",
+        "translit": "",
+        "meaning": "I have asked 하나님",
+        "strongs": "H7597",
+        "morph": "명사"
+      },
+      {
+        "word": "פַּחַ֣ת",
+        "translit": "",
+        "meaning": "총독",
+        "strongs": "H6346",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוּדָ֔ה",
+        "translit": "",
+        "meaning": "유다",
+        "strongs": "H3063",
+        "morph": "명사"
+      },
+      {
+        "word": "וְאֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "יְהוֹשֻׁ֧עַ",
+        "translit": "",
+        "meaning": "여호와가 구원하심",
+        "strongs": "H3091",
+        "morph": "명사"
+      },
+      {
+        "word": "בֶּן",
+        "translit": "",
+        "meaning": "아들",
+        "strongs": "H1121",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוֹצָדָ֛ק",
+        "translit": "",
+        "meaning": "여호사닥",
+        "strongs": "H3087",
+        "morph": "명사"
+      },
+      {
+        "word": "הַכֹּהֵ֥ן",
+        "translit": "",
+        "meaning": "제사장",
+        "strongs": "H3548",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַגָּד֖וֹל",
+        "translit": "",
+        "meaning": "큰",
+        "strongs": "H1419",
+        "morph": "조사+형용사"
+      },
+      {
+        "word": "לֵאמֹֽר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "전치사+동사"
+      }
+    ],
+    "2": [
+      {
+        "word": "כֹּ֥ה",
+        "translit": "",
+        "meaning": "이와 같이",
+        "strongs": "H3541",
+        "morph": "부사"
+      },
+      {
+        "word": "אָמַ֛ר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "동사"
+      },
+      {
+        "word": "יְהוָ֥ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָא֖וֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      },
+      {
+        "word": "לֵאמֹ֑ר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "전치사+동사"
+      },
+      {
+        "word": "הָעָ֤ם",
+        "translit": "",
+        "meaning": "백성",
+        "strongs": "H5971",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַזֶּה֙",
+        "translit": "",
+        "meaning": "이것",
+        "strongs": "H2088",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "אָֽמְר֔וּ",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "동사"
+      },
+      {
+        "word": "לֹ֥א",
+        "translit": "",
+        "meaning": "아니",
+        "strongs": "H3808",
+        "morph": "조사"
+      },
+      {
+        "word": "עֶת",
+        "translit": "",
+        "meaning": "때",
+        "strongs": "H6256",
+        "morph": "명사"
+      },
+      {
+        "word": "בֹּ֛א",
+        "translit": "",
+        "meaning": "오다/들어가다",
+        "strongs": "H935",
+        "morph": "동사"
+      },
+      {
+        "word": "עֶת",
+        "translit": "",
+        "meaning": "때",
+        "strongs": "H6256",
+        "morph": "명사"
+      },
+      {
+        "word": "בֵּ֥ית",
+        "translit": "",
+        "meaning": "집",
+        "strongs": "H1004",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֖ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "לְהִבָּנֽוֹת",
+        "translit": "",
+        "meaning": "짓다/세우다",
+        "strongs": "H1129",
+        "morph": "전치사+동사"
+      }
+    ],
+    "3": [
+      {
+        "word": "וַֽיְהִי֙",
+        "translit": "",
+        "meaning": "~이다/되다",
+        "strongs": "H1961",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "דְּבַר",
+        "translit": "",
+        "meaning": "말씀/일",
+        "strongs": "H1697",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֔ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "בְּיַד",
+        "translit": "",
+        "meaning": "손",
+        "strongs": "H3027",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "חַגַּ֥י",
+        "translit": "",
+        "meaning": "프에스트이브에",
+        "strongs": "H2292",
+        "morph": "명사"
+      },
+      {
+        "word": "הַנָּבִ֖יא",
+        "translit": "",
+        "meaning": "선지자",
+        "strongs": "H5030",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "לֵאמֹֽר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "전치사+동사"
+      }
+    ],
+    "4": [
+      {
+        "word": "הַעֵ֤ת",
+        "translit": "",
+        "meaning": "때",
+        "strongs": "H6256",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "לָכֶם֙",
+        "translit": "",
+        "meaning": "",
+        "strongs": "",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "אַתֶּ֔ם",
+        "translit": "",
+        "meaning": "너",
+        "strongs": "H859",
+        "morph": "대명사"
+      },
+      {
+        "word": "לָשֶׁ֖בֶת",
+        "translit": "",
+        "meaning": "앉다/거하다",
+        "strongs": "H3427",
+        "morph": "전치사+동사"
+      },
+      {
+        "word": "בְּבָתֵּיכֶ֣ם",
+        "translit": "",
+        "meaning": "집",
+        "strongs": "H1004",
+        "morph": "전치사+명사+접미사"
+      },
+      {
+        "word": "סְפוּנִ֑ים",
+        "translit": "",
+        "meaning": "숨기다 에 의해 covering",
+        "strongs": "H5603",
+        "morph": "동사"
+      },
+      {
+        "word": "וְהַבַּ֥יִת",
+        "translit": "",
+        "meaning": "집",
+        "strongs": "H1004",
+        "morph": "접속사+조사+명사"
+      },
+      {
+        "word": "הַזֶּ֖ה",
+        "translit": "",
+        "meaning": "이것",
+        "strongs": "H2088",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "חָרֵֽב",
+        "translit": "",
+        "meaning": "프아르키에드",
+        "strongs": "H2720",
+        "morph": "형용사"
+      }
+    ],
+    "5": [
+      {
+        "word": "וְעַתָּ֕ה",
+        "translit": "",
+        "meaning": "이제/지금",
+        "strongs": "H6258",
+        "morph": "접속사+부사"
+      },
+      {
+        "word": "כֹּ֥ה",
+        "translit": "",
+        "meaning": "이와 같이",
+        "strongs": "H3541",
+        "morph": "부사"
+      },
+      {
+        "word": "אָמַ֖ר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "동사"
+      },
+      {
+        "word": "יְהוָ֣ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָא֑וֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      },
+      {
+        "word": "שִׂ֥ימוּ",
+        "translit": "",
+        "meaning": "놓다/두다",
+        "strongs": "H7760",
+        "morph": "동사"
+      },
+      {
+        "word": "לְבַבְכֶ֖ם",
+        "translit": "",
+        "meaning": "마음",
+        "strongs": "H3824",
+        "morph": "명사+접미사"
+      },
+      {
+        "word": "עַל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "전치사"
+      },
+      {
+        "word": "דַּרְכֵיכֶֽם",
+        "translit": "",
+        "meaning": "길",
+        "strongs": "H1870",
+        "morph": "명사+접미사"
+      }
+    ],
+    "6": [
+      {
+        "word": "זְרַעְתֶּ֨ם",
+        "translit": "",
+        "meaning": "뿌리다",
+        "strongs": "H2232",
+        "morph": "동사"
+      },
+      {
+        "word": "הַרְבֵּ֜ה",
+        "translit": "",
+        "meaning": "많아지다",
+        "strongs": "H7235",
+        "morph": "동사"
+      },
+      {
+        "word": "וְהָבֵ֣א",
+        "translit": "",
+        "meaning": "오다/들어가다",
+        "strongs": "H935",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "מְעָ֗ט",
+        "translit": "",
+        "meaning": "적은",
+        "strongs": "H4592",
+        "morph": "형용사"
+      },
+      {
+        "word": "אָכ֤וֹל",
+        "translit": "",
+        "meaning": "먹다",
+        "strongs": "H398",
+        "morph": "동사"
+      },
+      {
+        "word": "וְאֵין",
+        "translit": "",
+        "meaning": "없다",
+        "strongs": "H369",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "לְשָׂבְעָה֙",
+        "translit": "",
+        "meaning": "스아트이에트이",
+        "strongs": "H7654",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "שָׁת֣וֹ",
+        "translit": "",
+        "meaning": "마시다",
+        "strongs": "H8354",
+        "morph": "동사"
+      },
+      {
+        "word": "וְאֵין",
+        "translit": "",
+        "meaning": "없다",
+        "strongs": "H369",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "לְשָׁכְרָ֔ה",
+        "translit": "",
+        "meaning": "취하다",
+        "strongs": "H7937",
+        "morph": "전치사+동사"
+      },
+      {
+        "word": "לָב֖וֹשׁ",
+        "translit": "",
+        "meaning": "wrap 주위에",
+        "strongs": "H3847",
+        "morph": "동사"
+      },
+      {
+        "word": "וְאֵין",
+        "translit": "",
+        "meaning": "없다",
+        "strongs": "H369",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "לְחֹ֣ם",
+        "translit": "",
+        "meaning": "더위",
+        "strongs": "H2527",
+        "morph": "전치사+동사"
+      },
+      {
+        "word": "ל֑וֹ",
+        "translit": "",
+        "meaning": "",
+        "strongs": "",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "וְהַ֨מִּשְׂתַּכֵּ֔ר",
+        "translit": "",
+        "meaning": "흐이르에",
+        "strongs": "H7936",
+        "morph": "접속사+조사+동사"
+      },
+      {
+        "word": "מִשְׂתַּכֵּ֖ר",
+        "translit": "",
+        "meaning": "흐이르에",
+        "strongs": "H7936",
+        "morph": "동사"
+      },
+      {
+        "word": "אֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사"
+      },
+      {
+        "word": "צְר֥וֹר",
+        "translit": "",
+        "meaning": "프아르크에르",
+        "strongs": "H6872",
+        "morph": "명사"
+      },
+      {
+        "word": "נָקֽוּב",
+        "translit": "",
+        "meaning": "찌르다",
+        "strongs": "H5344",
+        "morph": "동사"
+      }
+    ],
+    "7": [
+      {
+        "word": "כֹּ֥ה",
+        "translit": "",
+        "meaning": "이와 같이",
+        "strongs": "H3541",
+        "morph": "부사"
+      },
+      {
+        "word": "אָמַ֖ר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "동사"
+      },
+      {
+        "word": "יְהוָ֣ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָא֑וֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      },
+      {
+        "word": "שִׂ֥ימוּ",
+        "translit": "",
+        "meaning": "놓다/두다",
+        "strongs": "H7760",
+        "morph": "동사"
+      },
+      {
+        "word": "לְבַבְכֶ֖ם",
+        "translit": "",
+        "meaning": "마음",
+        "strongs": "H3824",
+        "morph": "명사+접미사"
+      },
+      {
+        "word": "עַל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "전치사"
+      },
+      {
+        "word": "דַּרְכֵיכֶֽם",
+        "translit": "",
+        "meaning": "길",
+        "strongs": "H1870",
+        "morph": "명사+접미사"
+      }
+    ],
+    "8": [
+      {
+        "word": "עֲל֥וּ",
+        "translit": "",
+        "meaning": "올라가다",
+        "strongs": "H5927",
+        "morph": "동사"
+      },
+      {
+        "word": "הָהָ֛ר",
+        "translit": "",
+        "meaning": "산",
+        "strongs": "H2022",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וַהֲבֵאתֶ֥ם",
+        "translit": "",
+        "meaning": "오다/들어가다",
+        "strongs": "H935",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "עֵ֖ץ",
+        "translit": "",
+        "meaning": "나무",
+        "strongs": "H6086",
+        "morph": "명사"
+      },
+      {
+        "word": "וּבְנ֣וּ",
+        "translit": "",
+        "meaning": "짓다/세우다",
+        "strongs": "H1129",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "הַבָּ֑יִת",
+        "translit": "",
+        "meaning": "집",
+        "strongs": "H1004",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְאֶרְצֶה",
+        "translit": "",
+        "meaning": "be pleased 와 함께",
+        "strongs": "H7521",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "בּ֥וֹ",
+        "translit": "",
+        "meaning": "",
+        "strongs": "",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "וְאֶכָּבְדָ֖ה",
+        "translit": "",
+        "meaning": "무겁다",
+        "strongs": "H3513",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "אָמַ֥ר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "동사"
+      },
+      {
+        "word": "יְהוָֽה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      }
+    ],
+    "9": [
+      {
+        "word": "פָּנֹ֤ה",
+        "translit": "",
+        "meaning": "돌이키다",
+        "strongs": "H6437",
+        "morph": "동사"
+      },
+      {
+        "word": "אֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사"
+      },
+      {
+        "word": "הַרְבֵּה֙",
+        "translit": "",
+        "meaning": "많아지다",
+        "strongs": "H7235",
+        "morph": "동사"
+      },
+      {
+        "word": "וְהִנֵּ֣ה",
+        "translit": "",
+        "meaning": "보라!",
+        "strongs": "H2009",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "לִמְעָ֔ט",
+        "translit": "",
+        "meaning": "적은",
+        "strongs": "H4592",
+        "morph": "전치사+형용사"
+      },
+      {
+        "word": "וַהֲבֵאתֶ֥ם",
+        "translit": "",
+        "meaning": "오다/들어가다",
+        "strongs": "H935",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "הַבַּ֖יִת",
+        "translit": "",
+        "meaning": "집",
+        "strongs": "H1004",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְנָפַ֣חְתִּי",
+        "translit": "",
+        "meaning": "숨",
+        "strongs": "H5301",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "ב֑וֹ",
+        "translit": "",
+        "meaning": "",
+        "strongs": "",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "יַ֣עַן",
+        "translit": "",
+        "meaning": "주의하다",
+        "strongs": "H3282",
+        "morph": "접속사"
+      },
+      {
+        "word": "מֶ֗ה",
+        "translit": "",
+        "meaning": "무엇/어찌",
+        "strongs": "H4100",
+        "morph": "조사"
+      },
+      {
+        "word": "נְאֻם֙",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֣ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָא֔וֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      },
+      {
+        "word": "יַ֗עַן",
+        "translit": "",
+        "meaning": "주의하다",
+        "strongs": "H3282",
+        "morph": "접속사"
+      },
+      {
+        "word": "בֵּיתִי֙",
+        "translit": "",
+        "meaning": "집",
+        "strongs": "H1004",
+        "morph": "명사+접미사"
+      },
+      {
+        "word": "אֲשֶׁר",
+        "translit": "",
+        "meaning": "~하는(관계사)",
+        "strongs": "H834",
+        "morph": "조사"
+      },
+      {
+        "word": "ה֣וּא",
+        "translit": "",
+        "meaning": "그/그것",
+        "strongs": "H1931",
+        "morph": "대명사"
+      },
+      {
+        "word": "חָרֵ֔ב",
+        "translit": "",
+        "meaning": "프아르키에드",
+        "strongs": "H2720",
+        "morph": "형용사"
+      },
+      {
+        "word": "וְאַתֶּ֥ם",
+        "translit": "",
+        "meaning": "너",
+        "strongs": "H859",
+        "morph": "접속사+대명사"
+      },
+      {
+        "word": "רָצִ֖ים",
+        "translit": "",
+        "meaning": "달리다",
+        "strongs": "H7323",
+        "morph": "동사"
+      },
+      {
+        "word": "אִ֥ישׁ",
+        "translit": "",
+        "meaning": "남자",
+        "strongs": "H376",
+        "morph": "명사"
+      },
+      {
+        "word": "לְבֵיתֽוֹ",
+        "translit": "",
+        "meaning": "집",
+        "strongs": "H1004",
+        "morph": "전치사+명사+접미사"
+      }
+    ],
+    "10": [
+      {
+        "word": "עַל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "전치사"
+      },
+      {
+        "word": "כֵּ֣ן",
+        "translit": "",
+        "meaning": "그러므로/이와 같이",
+        "strongs": "H3651",
+        "morph": "조사"
+      },
+      {
+        "word": "עֲלֵיכֶ֔ם",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "כָּלְא֥וּ",
+        "translit": "",
+        "meaning": "르에스트르이크트",
+        "strongs": "H3607",
+        "morph": "동사"
+      },
+      {
+        "word": "שָמַ֖יִם",
+        "translit": "",
+        "meaning": "하늘",
+        "strongs": "H8064",
+        "morph": "명사"
+      },
+      {
+        "word": "מִטָּ֑ל",
+        "translit": "",
+        "meaning": "이슬",
+        "strongs": "H2919",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "וְהָאָ֖רֶץ",
+        "translit": "",
+        "meaning": "땅",
+        "strongs": "H776",
+        "morph": "접속사+조사+명사"
+      },
+      {
+        "word": "כָּלְאָ֥ה",
+        "translit": "",
+        "meaning": "르에스트르이크트",
+        "strongs": "H3607",
+        "morph": "동사"
+      },
+      {
+        "word": "יְבוּלָֽהּ",
+        "translit": "",
+        "meaning": "산물",
+        "strongs": "H2981",
+        "morph": "명사+접미사"
+      }
+    ],
+    "11": [
+      {
+        "word": "וָאֶקְרָ֨א",
+        "translit": "",
+        "meaning": "부르다",
+        "strongs": "H7121",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "חֹ֜רֶב",
+        "translit": "",
+        "meaning": "가뭄",
+        "strongs": "H2721",
+        "morph": "명사"
+      },
+      {
+        "word": "עַל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "전치사"
+      },
+      {
+        "word": "הָאָ֣רֶץ",
+        "translit": "",
+        "meaning": "땅",
+        "strongs": "H776",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְעַל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "הֶהָרִ֗ים",
+        "translit": "",
+        "meaning": "산",
+        "strongs": "H2022",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְעַל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "הַדָּגָן֙",
+        "translit": "",
+        "meaning": "늘리다",
+        "strongs": "H1715",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְעַל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "הַתִּיר֣וֹשׁ",
+        "translit": "",
+        "meaning": "새 포도주",
+        "strongs": "H8492",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְעַל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "הַיִּצְהָ֔ר",
+        "translit": "",
+        "meaning": "기름",
+        "strongs": "H3323",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְעַ֛ל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "אֲשֶׁ֥ר",
+        "translit": "",
+        "meaning": "~하는(관계사)",
+        "strongs": "H834",
+        "morph": "조사"
+      },
+      {
+        "word": "תּוֹצִ֖יא",
+        "translit": "",
+        "meaning": "나가다",
+        "strongs": "H3318",
+        "morph": "동사"
+      },
+      {
+        "word": "הָאֲדָמָ֑ה",
+        "translit": "",
+        "meaning": "토지/흙",
+        "strongs": "H127",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְעַל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "הָֽאָדָם֙",
+        "translit": "",
+        "meaning": "사람(아담)",
+        "strongs": "H120",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְעַל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "הַבְּהֵמָ֔ה",
+        "translit": "",
+        "meaning": "짐승",
+        "strongs": "H929",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְעַ֖ל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "כָּל",
+        "translit": "",
+        "meaning": "모든/전부",
+        "strongs": "H3605",
+        "morph": "명사"
+      },
+      {
+        "word": "יְגִ֥יעַ",
+        "translit": "",
+        "meaning": "수고하다",
+        "strongs": "H3018",
+        "morph": "명사"
+      },
+      {
+        "word": "כַּפָּֽיִם",
+        "translit": "",
+        "meaning": "손바닥",
+        "strongs": "H3709",
+        "morph": "명사"
+      }
+    ],
+    "12": [
+      {
+        "word": "וַיִּשְׁמַ֣ע",
+        "translit": "",
+        "meaning": "듣다",
+        "strongs": "H8085",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "זְרֻבָּבֶ֣ל",
+        "translit": "",
+        "meaning": "스룹바벨",
+        "strongs": "H2216",
+        "morph": "명사"
+      },
+      {
+        "word": "בֶּֽן",
+        "translit": "",
+        "meaning": "아들",
+        "strongs": "H1121",
+        "morph": "명사"
+      },
+      {
+        "word": "שַׁלְתִּיאֵ֡ל",
+        "translit": "",
+        "meaning": "I have asked 하나님",
+        "strongs": "H7597",
+        "morph": "명사"
+      },
+      {
+        "word": "וִיהוֹשֻׁ֣עַ",
+        "translit": "",
+        "meaning": "여호와가 구원하심",
+        "strongs": "H3091",
+        "morph": "접속사+명사"
+      },
+      {
+        "word": "בֶּן",
+        "translit": "",
+        "meaning": "아들",
+        "strongs": "H1121",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוֹצָדָק֩",
+        "translit": "",
+        "meaning": "여호사닥",
+        "strongs": "H3087",
+        "morph": "명사"
+      },
+      {
+        "word": "הַכֹּהֵ֨ן",
+        "translit": "",
+        "meaning": "제사장",
+        "strongs": "H3548",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַגָּד֜וֹל",
+        "translit": "",
+        "meaning": "큰",
+        "strongs": "H1419",
+        "morph": "조사+형용사"
+      },
+      {
+        "word": "וְכֹ֣ל",
+        "translit": "",
+        "meaning": "모든/전부",
+        "strongs": "H3605",
+        "morph": "접속사+명사"
+      },
+      {
+        "word": "שְׁאֵרִ֣ית",
+        "translit": "",
+        "meaning": "남은 자",
+        "strongs": "H7611",
+        "morph": "명사"
+      },
+      {
+        "word": "הָעָ֗ם",
+        "translit": "",
+        "meaning": "백성",
+        "strongs": "H5971",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "בְּקוֹל֙",
+        "translit": "",
+        "meaning": "음성",
+        "strongs": "H6963",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "יְהוָ֣ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "אֱלֹֽהֵיהֶ֔ם",
+        "translit": "",
+        "meaning": "하나님",
+        "strongs": "H430",
+        "morph": "명사+접미사"
+      },
+      {
+        "word": "וְעַל",
+        "translit": "",
+        "meaning": "~위에",
+        "strongs": "H5921",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "דִּבְרֵי֙",
+        "translit": "",
+        "meaning": "말씀/일",
+        "strongs": "H1697",
+        "morph": "명사"
+      },
+      {
+        "word": "חַגַּ֣י",
+        "translit": "",
+        "meaning": "프에스트이브에",
+        "strongs": "H2292",
+        "morph": "명사"
+      },
+      {
+        "word": "הַנָּבִ֔יא",
+        "translit": "",
+        "meaning": "선지자",
+        "strongs": "H5030",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "כַּאֲשֶׁ֥ר",
+        "translit": "",
+        "meaning": "~하는(관계사)",
+        "strongs": "H834",
+        "morph": "전치사+조사"
+      },
+      {
+        "word": "שְׁלָח֖וֹ",
+        "translit": "",
+        "meaning": "보내다",
+        "strongs": "H7971",
+        "morph": "동사+접미사"
+      },
+      {
+        "word": "יְהוָ֣ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "אֱלֹהֵיהֶ֑ם",
+        "translit": "",
+        "meaning": "하나님",
+        "strongs": "H430",
+        "morph": "명사+접미사"
+      },
+      {
+        "word": "וַיִּֽירְא֥וּ",
+        "translit": "",
+        "meaning": "두려워하다",
+        "strongs": "H3372",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "הָעָ֖ם",
+        "translit": "",
+        "meaning": "백성",
+        "strongs": "H5971",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "מִפְּנֵ֥י",
+        "translit": "",
+        "meaning": "앞/얼굴",
+        "strongs": "H6440",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "יְהוָֽה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      }
+    ],
+    "13": [
+      {
+        "word": "וַ֠יֹּאמֶר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "חַגַּ֞י",
+        "translit": "",
+        "meaning": "프에스트이브에",
+        "strongs": "H2292",
+        "morph": "명사"
+      },
+      {
+        "word": "מַלְאַ֧ךְ",
+        "translit": "",
+        "meaning": "사자/천사",
+        "strongs": "H4397",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֛ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "בְּמַלְאֲכ֥וּת",
+        "translit": "",
+        "meaning": "므에스스아그에",
+        "strongs": "H4400",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "יְהוָ֖ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "לָעָ֣ם",
+        "translit": "",
+        "meaning": "백성",
+        "strongs": "H5971",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "לֵאמֹ֑ר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "전치사+동사"
+      },
+      {
+        "word": "אֲנִ֥י",
+        "translit": "",
+        "meaning": "나",
+        "strongs": "H589",
+        "morph": "대명사"
+      },
+      {
+        "word": "אִתְּכֶ֖ם",
+        "translit": "",
+        "meaning": "~와 함께",
+        "strongs": "H854",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "נְאֻם",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָֽה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      }
+    ],
+    "14": [
+      {
+        "word": "וַיָּ֣עַר",
+        "translit": "",
+        "meaning": "입구",
+        "strongs": "H5782",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "יְהוָ֡ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "אֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사"
+      },
+      {
+        "word": "רוּחַ֩",
+        "translit": "",
+        "meaning": "바람/영",
+        "strongs": "H7307",
+        "morph": "명사"
+      },
+      {
+        "word": "זְרֻבָּבֶ֨ל",
+        "translit": "",
+        "meaning": "스룹바벨",
+        "strongs": "H2216",
+        "morph": "명사"
+      },
+      {
+        "word": "בֶּן",
+        "translit": "",
+        "meaning": "아들",
+        "strongs": "H1121",
+        "morph": "명사"
+      },
+      {
+        "word": "שַׁלְתִּיאֵ֜ל",
+        "translit": "",
+        "meaning": "I have asked 하나님",
+        "strongs": "H7597",
+        "morph": "명사"
+      },
+      {
+        "word": "פַּחַ֣ת",
+        "translit": "",
+        "meaning": "총독",
+        "strongs": "H6346",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוּדָ֗ה",
+        "translit": "",
+        "meaning": "유다",
+        "strongs": "H3063",
+        "morph": "명사"
+      },
+      {
+        "word": "וְאֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "ר֨וּחַ֙",
+        "translit": "",
+        "meaning": "바람/영",
+        "strongs": "H7307",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוֹשֻׁ֤עַ",
+        "translit": "",
+        "meaning": "여호와가 구원하심",
+        "strongs": "H3091",
+        "morph": "명사"
+      },
+      {
+        "word": "בֶּן",
+        "translit": "",
+        "meaning": "아들",
+        "strongs": "H1121",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוֹצָדָק֙",
+        "translit": "",
+        "meaning": "여호사닥",
+        "strongs": "H3087",
+        "morph": "명사"
+      },
+      {
+        "word": "הַכֹּהֵ֣ן",
+        "translit": "",
+        "meaning": "제사장",
+        "strongs": "H3548",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַגָּד֔וֹל",
+        "translit": "",
+        "meaning": "큰",
+        "strongs": "H1419",
+        "morph": "조사+형용사"
+      },
+      {
+        "word": "וְֽאֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "ר֔וּחַ",
+        "translit": "",
+        "meaning": "바람/영",
+        "strongs": "H7307",
+        "morph": "명사"
+      },
+      {
+        "word": "כֹּ֖ל",
+        "translit": "",
+        "meaning": "모든/전부",
+        "strongs": "H3605",
+        "morph": "명사"
+      },
+      {
+        "word": "שְׁאֵרִ֣ית",
+        "translit": "",
+        "meaning": "남은 자",
+        "strongs": "H7611",
+        "morph": "명사"
+      },
+      {
+        "word": "הָעָ֑ם",
+        "translit": "",
+        "meaning": "백성",
+        "strongs": "H5971",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וַיָּבֹ֨אוּ֙",
+        "translit": "",
+        "meaning": "오다/들어가다",
+        "strongs": "H935",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "וַיַּעֲשׂ֣וּ",
+        "translit": "",
+        "meaning": "만들다/하다",
+        "strongs": "H6213",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "מְלָאכָ֔ה",
+        "translit": "",
+        "meaning": "사역",
+        "strongs": "H4399",
+        "morph": "명사"
+      },
+      {
+        "word": "בְּבֵית",
+        "translit": "",
+        "meaning": "집",
+        "strongs": "H1004",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "יְהוָ֥ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָא֖וֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      },
+      {
+        "word": "אֱלֹהֵיהֶֽם",
+        "translit": "",
+        "meaning": "하나님",
+        "strongs": "H430",
+        "morph": "명사+접미사"
+      }
+    ],
+    "15": [
+      {
+        "word": "בְּי֨וֹם",
+        "translit": "",
+        "meaning": "날/일",
+        "strongs": "H3117",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "עֶשְׂרִ֧ים",
+        "translit": "",
+        "meaning": "스물",
+        "strongs": "H6242",
+        "morph": "형용사"
+      },
+      {
+        "word": "וְאַרְבָּעָ֛ה",
+        "translit": "",
+        "meaning": "넷",
+        "strongs": "H702",
+        "morph": "접속사+형용사"
+      },
+      {
+        "word": "לַחֹ֖דֶשׁ",
+        "translit": "",
+        "meaning": "달/월",
+        "strongs": "H2320",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "בַּשִּׁשִּׁ֑י",
+        "translit": "",
+        "meaning": "여섯째",
+        "strongs": "H8345",
+        "morph": "전치사+형용사"
+      },
+      {
+        "word": "בִּשְׁנַ֥ת",
+        "translit": "",
+        "meaning": "해/년",
+        "strongs": "H8141",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "שְׁתַּ֖יִם",
+        "translit": "",
+        "meaning": "둘",
+        "strongs": "H8147",
+        "morph": "형용사"
+      },
+      {
+        "word": "לְדָרְיָ֥וֶשׁ",
+        "translit": "",
+        "meaning": "다리오",
+        "strongs": "H1867",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "הַמֶּֽלֶךְ",
+        "translit": "",
+        "meaning": "왕",
+        "strongs": "H4428",
+        "morph": "조사+명사"
+      }
+    ]
+  },
+  "2": {
+    "1": [
+      {
+        "word": "בַּשְּׁבִיעִ֕י",
+        "translit": "",
+        "meaning": "일곱째",
+        "strongs": "H7637",
+        "morph": "전치사+형용사"
+      },
+      {
+        "word": "בְּעֶשְׂרִ֥ים",
+        "translit": "",
+        "meaning": "스물",
+        "strongs": "H6242",
+        "morph": "전치사+형용사"
+      },
+      {
+        "word": "וְאֶחָ֖ד",
+        "translit": "",
+        "meaning": "하나",
+        "strongs": "H259",
+        "morph": "접속사+형용사"
+      },
+      {
+        "word": "לַחֹ֑דֶשׁ",
+        "translit": "",
+        "meaning": "달/월",
+        "strongs": "H2320",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "הָיָה֙",
+        "translit": "",
+        "meaning": "~이다/되다",
+        "strongs": "H1961",
+        "morph": "동사"
+      },
+      {
+        "word": "דְּבַר",
+        "translit": "",
+        "meaning": "말씀/일",
+        "strongs": "H1697",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֔ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "בְּיַד",
+        "translit": "",
+        "meaning": "손",
+        "strongs": "H3027",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "חַגַּ֥י",
+        "translit": "",
+        "meaning": "프에스트이브에",
+        "strongs": "H2292",
+        "morph": "명사"
+      },
+      {
+        "word": "הַנָּבִ֖יא",
+        "translit": "",
+        "meaning": "선지자",
+        "strongs": "H5030",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "לֵאמֹֽר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "전치사+동사"
+      }
+    ],
+    "2": [
+      {
+        "word": "אֱמָר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "동사"
+      },
+      {
+        "word": "נָ֗א",
+        "translit": "",
+        "meaning": "'I 기도하다",
+        "strongs": "H4994",
+        "morph": "조사"
+      },
+      {
+        "word": "אֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사"
+      },
+      {
+        "word": "זְרֻבָּבֶ֤ל",
+        "translit": "",
+        "meaning": "스룹바벨",
+        "strongs": "H2216",
+        "morph": "명사"
+      },
+      {
+        "word": "בֶּן",
+        "translit": "",
+        "meaning": "아들",
+        "strongs": "H1121",
+        "morph": "명사"
+      },
+      {
+        "word": "שַׁלְתִּיאֵל֙",
+        "translit": "",
+        "meaning": "I have asked 하나님",
+        "strongs": "H7597",
+        "morph": "명사"
+      },
+      {
+        "word": "פַּחַ֣ת",
+        "translit": "",
+        "meaning": "총독",
+        "strongs": "H6346",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוּדָ֔ה",
+        "translit": "",
+        "meaning": "유다",
+        "strongs": "H3063",
+        "morph": "명사"
+      },
+      {
+        "word": "וְאֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "יְהוֹשֻׁ֥עַ",
+        "translit": "",
+        "meaning": "여호와가 구원하심",
+        "strongs": "H3091",
+        "morph": "명사"
+      },
+      {
+        "word": "בֶּן",
+        "translit": "",
+        "meaning": "아들",
+        "strongs": "H1121",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוֹצָדָ֖ק",
+        "translit": "",
+        "meaning": "여호사닥",
+        "strongs": "H3087",
+        "morph": "명사"
+      },
+      {
+        "word": "הַכֹּהֵ֣ן",
+        "translit": "",
+        "meaning": "제사장",
+        "strongs": "H3548",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַגָּד֑וֹל",
+        "translit": "",
+        "meaning": "큰",
+        "strongs": "H1419",
+        "morph": "조사+형용사"
+      },
+      {
+        "word": "וְאֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "שְׁאֵרִ֥ית",
+        "translit": "",
+        "meaning": "남은 자",
+        "strongs": "H7611",
+        "morph": "명사"
+      },
+      {
+        "word": "הָעָ֖ם",
+        "translit": "",
+        "meaning": "백성",
+        "strongs": "H5971",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "לֵאמֹֽר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "전치사+동사"
+      }
+    ],
+    "3": [
+      {
+        "word": "מִ֤י",
+        "translit": "",
+        "meaning": "누구",
+        "strongs": "H4310",
+        "morph": "조사"
+      },
+      {
+        "word": "בָכֶם֙",
+        "translit": "",
+        "meaning": "",
+        "strongs": "",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "הַנִּשְׁאָ֔ר",
+        "translit": "",
+        "meaning": "남다",
+        "strongs": "H7604",
+        "morph": "조사+동사"
+      },
+      {
+        "word": "אֲשֶׁ֤ר",
+        "translit": "",
+        "meaning": "~하는(관계사)",
+        "strongs": "H834",
+        "morph": "조사"
+      },
+      {
+        "word": "רָאָה֙",
+        "translit": "",
+        "meaning": "보다",
+        "strongs": "H7200",
+        "morph": "동사"
+      },
+      {
+        "word": "אֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사"
+      },
+      {
+        "word": "הַבַּ֣יִת",
+        "translit": "",
+        "meaning": "집",
+        "strongs": "H1004",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַזֶּ֔ה",
+        "translit": "",
+        "meaning": "이것",
+        "strongs": "H2088",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "בִּכְבוֹד֖וֹ",
+        "translit": "",
+        "meaning": "영광",
+        "strongs": "H3519",
+        "morph": "전치사+명사+접미사"
+      },
+      {
+        "word": "הָרִאשׁ֑וֹן",
+        "translit": "",
+        "meaning": "첫째",
+        "strongs": "H7223",
+        "morph": "조사+형용사"
+      },
+      {
+        "word": "וּמָ֨ה",
+        "translit": "",
+        "meaning": "무엇/어찌",
+        "strongs": "H4100",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "אַתֶּ֜ם",
+        "translit": "",
+        "meaning": "너",
+        "strongs": "H859",
+        "morph": "대명사"
+      },
+      {
+        "word": "רֹאִ֤ים",
+        "translit": "",
+        "meaning": "보다",
+        "strongs": "H7200",
+        "morph": "동사"
+      },
+      {
+        "word": "אֹתוֹ֙",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사+접미사"
+      },
+      {
+        "word": "עַ֔תָּה",
+        "translit": "",
+        "meaning": "이제/지금",
+        "strongs": "H6258",
+        "morph": "부사"
+      },
+      {
+        "word": "הֲל֥וֹא",
+        "translit": "",
+        "meaning": "아니",
+        "strongs": "H3808",
+        "morph": "조사+조사"
+      },
+      {
+        "word": "כָמֹ֛הוּ",
+        "translit": "",
+        "meaning": "같이",
+        "strongs": "H3644",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "כְּאַ֖יִן",
+        "translit": "",
+        "meaning": "없다",
+        "strongs": "H369",
+        "morph": "전치사+조사"
+      },
+      {
+        "word": "בְּעֵינֵיכֶֽם",
+        "translit": "",
+        "meaning": "눈",
+        "strongs": "H5869",
+        "morph": "전치사+명사+접미사"
+      }
+    ],
+    "4": [
+      {
+        "word": "וְעַתָּ֣ה",
+        "translit": "",
+        "meaning": "이제/지금",
+        "strongs": "H6258",
+        "morph": "접속사+부사"
+      },
+      {
+        "word": "חֲזַ֣ק",
+        "translit": "",
+        "meaning": "강하게하다/붙잡다",
+        "strongs": "H2388",
+        "morph": "동사"
+      },
+      {
+        "word": "זְרֻבָּבֶ֣ל",
+        "translit": "",
+        "meaning": "스룹바벨",
+        "strongs": "H2216",
+        "morph": "명사"
+      },
+      {
+        "word": "נְאֻם",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֡ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "וַחֲזַ֣ק",
+        "translit": "",
+        "meaning": "강하게하다/붙잡다",
+        "strongs": "H2388",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "יְהוֹשֻׁ֣עַ",
+        "translit": "",
+        "meaning": "여호와가 구원하심",
+        "strongs": "H3091",
+        "morph": "명사"
+      },
+      {
+        "word": "בֶּן",
+        "translit": "",
+        "meaning": "아들",
+        "strongs": "H1121",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוֹצָדָק֩",
+        "translit": "",
+        "meaning": "여호사닥",
+        "strongs": "H3087",
+        "morph": "명사"
+      },
+      {
+        "word": "הַכֹּהֵ֨ן",
+        "translit": "",
+        "meaning": "제사장",
+        "strongs": "H3548",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַגָּד֜וֹל",
+        "translit": "",
+        "meaning": "큰",
+        "strongs": "H1419",
+        "morph": "조사+형용사"
+      },
+      {
+        "word": "וַחֲזַ֨ק",
+        "translit": "",
+        "meaning": "강하게하다/붙잡다",
+        "strongs": "H2388",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "כָּל",
+        "translit": "",
+        "meaning": "모든/전부",
+        "strongs": "H3605",
+        "morph": "명사"
+      },
+      {
+        "word": "עַ֥ם",
+        "translit": "",
+        "meaning": "백성",
+        "strongs": "H5971",
+        "morph": "명사"
+      },
+      {
+        "word": "הָאָ֛רֶץ",
+        "translit": "",
+        "meaning": "땅",
+        "strongs": "H776",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "נְאֻם",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֖ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "וַֽעֲשׂ֑וּ",
+        "translit": "",
+        "meaning": "만들다/하다",
+        "strongs": "H6213",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "כִּֽי",
+        "translit": "",
+        "meaning": "왜냐하면/~라고",
+        "strongs": "H3588",
+        "morph": "접속사"
+      },
+      {
+        "word": "אֲנִ֣י",
+        "translit": "",
+        "meaning": "나",
+        "strongs": "H589",
+        "morph": "대명사"
+      },
+      {
+        "word": "אִתְּכֶ֔ם",
+        "translit": "",
+        "meaning": "~와 함께",
+        "strongs": "H854",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "נְאֻ֖ם",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֥ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָאֽוֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      }
+    ],
+    "5": [
+      {
+        "word": "אֶֽת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사"
+      },
+      {
+        "word": "הַדָּבָ֞ר",
+        "translit": "",
+        "meaning": "말씀/일",
+        "strongs": "H1697",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "אֲשֶׁר",
+        "translit": "",
+        "meaning": "~하는(관계사)",
+        "strongs": "H834",
+        "morph": "조사"
+      },
+      {
+        "word": "כָּרַ֤תִּי",
+        "translit": "",
+        "meaning": "끊다/자르다(언약)",
+        "strongs": "H3772",
+        "morph": "동사"
+      },
+      {
+        "word": "אִתְּכֶם֙",
+        "translit": "",
+        "meaning": "~와 함께",
+        "strongs": "H854",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "בְּצֵאתְכֶ֣ם",
+        "translit": "",
+        "meaning": "나가다",
+        "strongs": "H3318",
+        "morph": "전치사+동사+접미사"
+      },
+      {
+        "word": "מִמִּצְרַ֔יִם",
+        "translit": "",
+        "meaning": "이집트/애굽",
+        "strongs": "H4714",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "וְרוּחִ֖י",
+        "translit": "",
+        "meaning": "바람/영",
+        "strongs": "H7307",
+        "morph": "접속사+명사+접미사"
+      },
+      {
+        "word": "עֹמֶ֣דֶת",
+        "translit": "",
+        "meaning": "서다",
+        "strongs": "H5975",
+        "morph": "동사"
+      },
+      {
+        "word": "בְּתוֹכְכֶ֑ם",
+        "translit": "",
+        "meaning": "가운데",
+        "strongs": "H8432",
+        "morph": "전치사+명사+접미사"
+      },
+      {
+        "word": "אַל",
+        "translit": "",
+        "meaning": "~하지 말라",
+        "strongs": "H408",
+        "morph": "조사"
+      },
+      {
+        "word": "תִּירָֽאוּ",
+        "translit": "",
+        "meaning": "두려워하다",
+        "strongs": "H3372",
+        "morph": "동사"
+      }
+    ],
+    "6": [
+      {
+        "word": "כִּ֣י",
+        "translit": "",
+        "meaning": "왜냐하면/~라고",
+        "strongs": "H3588",
+        "morph": "접속사"
+      },
+      {
+        "word": "כֹ֤ה",
+        "translit": "",
+        "meaning": "이와 같이",
+        "strongs": "H3541",
+        "morph": "부사"
+      },
+      {
+        "word": "אָמַר֙",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "동사"
+      },
+      {
+        "word": "יְהוָ֣ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָא֔וֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      },
+      {
+        "word": "ע֥וֹד",
+        "translit": "",
+        "meaning": "또/다시",
+        "strongs": "H5750",
+        "morph": "부사"
+      },
+      {
+        "word": "אַחַ֖ת",
+        "translit": "",
+        "meaning": "하나",
+        "strongs": "H259",
+        "morph": "형용사"
+      },
+      {
+        "word": "מְעַ֣ט",
+        "translit": "",
+        "meaning": "적은",
+        "strongs": "H4592",
+        "morph": "명사"
+      },
+      {
+        "word": "הִ֑יא",
+        "translit": "",
+        "meaning": "그/그것",
+        "strongs": "H1931",
+        "morph": "대명사"
+      },
+      {
+        "word": "וַאֲנִ֗י",
+        "translit": "",
+        "meaning": "나",
+        "strongs": "H589",
+        "morph": "접속사+대명사"
+      },
+      {
+        "word": "מַרְעִישׁ֙",
+        "translit": "",
+        "meaning": "흔들리다",
+        "strongs": "H7493",
+        "morph": "동사"
+      },
+      {
+        "word": "אֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사"
+      },
+      {
+        "word": "הַשָּׁמַ֣יִם",
+        "translit": "",
+        "meaning": "하늘",
+        "strongs": "H8064",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְאֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "הָאָ֔רֶץ",
+        "translit": "",
+        "meaning": "땅",
+        "strongs": "H776",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְאֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "הַיָּ֖ם",
+        "translit": "",
+        "meaning": "바다",
+        "strongs": "H3220",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְאֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "הֶחָרָבָֽה",
+        "translit": "",
+        "meaning": "사막",
+        "strongs": "H2724",
+        "morph": "전치사+명사"
+      }
+    ],
+    "7": [
+      {
+        "word": "וְהִרְעַשְׁתִּי֙",
+        "translit": "",
+        "meaning": "흔들리다",
+        "strongs": "H7493",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "אֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사"
+      },
+      {
+        "word": "כָּל",
+        "translit": "",
+        "meaning": "모든/전부",
+        "strongs": "H3605",
+        "morph": "명사"
+      },
+      {
+        "word": "הַגּוֹיִ֔ם",
+        "translit": "",
+        "meaning": "민족",
+        "strongs": "H1471",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וּבָ֖אוּ",
+        "translit": "",
+        "meaning": "오다/들어가다",
+        "strongs": "H935",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "חֶמְדַּ֣ת",
+        "translit": "",
+        "meaning": "기뻐하다",
+        "strongs": "H2532",
+        "morph": "명사"
+      },
+      {
+        "word": "כָּל",
+        "translit": "",
+        "meaning": "모든/전부",
+        "strongs": "H3605",
+        "morph": "명사"
+      },
+      {
+        "word": "הַגּוֹיִ֑ם",
+        "translit": "",
+        "meaning": "민족",
+        "strongs": "H1471",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וּמִלֵּאתִ֞י",
+        "translit": "",
+        "meaning": "채우다/가득하다",
+        "strongs": "H4390",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "אֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사"
+      },
+      {
+        "word": "הַבַּ֤יִת",
+        "translit": "",
+        "meaning": "집",
+        "strongs": "H1004",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַזֶּה֙",
+        "translit": "",
+        "meaning": "이것",
+        "strongs": "H2088",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "כָּב֔וֹד",
+        "translit": "",
+        "meaning": "영광",
+        "strongs": "H3519",
+        "morph": "명사"
+      },
+      {
+        "word": "אָמַ֖ר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "동사"
+      },
+      {
+        "word": "יְהוָ֥ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָאֽוֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      }
+    ],
+    "8": [
+      {
+        "word": "לִ֥י",
+        "translit": "",
+        "meaning": "",
+        "strongs": "",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "הַכֶּ֖סֶף",
+        "translit": "",
+        "meaning": "은",
+        "strongs": "H3701",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְלִ֣י",
+        "translit": "",
+        "meaning": "",
+        "strongs": "",
+        "morph": "접속사+전치사+접미사"
+      },
+      {
+        "word": "הַזָּהָ֑ב",
+        "translit": "",
+        "meaning": "금",
+        "strongs": "H2091",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "נְאֻ֖ם",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֥ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָאֽוֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      }
+    ],
+    "9": [
+      {
+        "word": "גָּד֣וֹל",
+        "translit": "",
+        "meaning": "큰",
+        "strongs": "H1419",
+        "morph": "형용사"
+      },
+      {
+        "word": "יִֽהְיֶ֡ה",
+        "translit": "",
+        "meaning": "~이다/되다",
+        "strongs": "H1961",
+        "morph": "동사"
+      },
+      {
+        "word": "כְּבוֹד֩",
+        "translit": "",
+        "meaning": "영광",
+        "strongs": "H3519",
+        "morph": "명사"
+      },
+      {
+        "word": "הַבַּ֨יִת",
+        "translit": "",
+        "meaning": "집",
+        "strongs": "H1004",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַזֶּ֤ה",
+        "translit": "",
+        "meaning": "이것",
+        "strongs": "H2088",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "הָאַֽחֲרוֹן֙",
+        "translit": "",
+        "meaning": "다른",
+        "strongs": "H314",
+        "morph": "조사+형용사"
+      },
+      {
+        "word": "מִן",
+        "translit": "",
+        "meaning": "~에서/~보다",
+        "strongs": "H4480",
+        "morph": "전치사"
+      },
+      {
+        "word": "הָ֣רִאשׁ֔וֹן",
+        "translit": "",
+        "meaning": "첫째",
+        "strongs": "H7223",
+        "morph": "조사+형용사"
+      },
+      {
+        "word": "אָמַ֖ר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "동사"
+      },
+      {
+        "word": "יְהוָ֣ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָא֑וֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      },
+      {
+        "word": "וּבַמָּק֤וֹם",
+        "translit": "",
+        "meaning": "장소/곳",
+        "strongs": "H4725",
+        "morph": "접속사+전치사+명사"
+      },
+      {
+        "word": "הַזֶּה֙",
+        "translit": "",
+        "meaning": "이것",
+        "strongs": "H2088",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "אֶתֵּ֣ן",
+        "translit": "",
+        "meaning": "주다",
+        "strongs": "H5414",
+        "morph": "동사"
+      },
+      {
+        "word": "שָׁל֔וֹם",
+        "translit": "",
+        "meaning": "평강/샬롬",
+        "strongs": "H7965",
+        "morph": "명사"
+      },
+      {
+        "word": "נְאֻ֖ם",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֥ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָאֽוֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      }
+    ],
+    "10": [
+      {
+        "word": "בְּעֶשְׂרִ֤ים",
+        "translit": "",
+        "meaning": "스물",
+        "strongs": "H6242",
+        "morph": "전치사+형용사"
+      },
+      {
+        "word": "וְאַרְבָּעָה֙",
+        "translit": "",
+        "meaning": "넷",
+        "strongs": "H702",
+        "morph": "접속사+형용사"
+      },
+      {
+        "word": "לַתְּשִׁיעִ֔י",
+        "translit": "",
+        "meaning": "아홉째",
+        "strongs": "H8671",
+        "morph": "전치사+형용사"
+      },
+      {
+        "word": "בִּשְׁנַ֥ת",
+        "translit": "",
+        "meaning": "해/년",
+        "strongs": "H8141",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "שְׁתַּ֖יִם",
+        "translit": "",
+        "meaning": "둘",
+        "strongs": "H8147",
+        "morph": "형용사"
+      },
+      {
+        "word": "לְדָרְיָ֑וֶשׁ",
+        "translit": "",
+        "meaning": "다리오",
+        "strongs": "H1867",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "הָיָה֙",
+        "translit": "",
+        "meaning": "~이다/되다",
+        "strongs": "H1961",
+        "morph": "동사"
+      },
+      {
+        "word": "דְּבַר",
+        "translit": "",
+        "meaning": "말씀/일",
+        "strongs": "H1697",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֔ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "אֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사"
+      },
+      {
+        "word": "חַגַּ֥י",
+        "translit": "",
+        "meaning": "프에스트이브에",
+        "strongs": "H2292",
+        "morph": "명사"
+      },
+      {
+        "word": "הַנָּבִ֖יא",
+        "translit": "",
+        "meaning": "선지자",
+        "strongs": "H5030",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "לֵאמֹֽר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "전치사+동사"
+      }
+    ],
+    "11": [
+      {
+        "word": "כֹּ֥ה",
+        "translit": "",
+        "meaning": "이와 같이",
+        "strongs": "H3541",
+        "morph": "부사"
+      },
+      {
+        "word": "אָמַ֖ר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "동사"
+      },
+      {
+        "word": "יְהוָ֣ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָא֑וֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      },
+      {
+        "word": "שְׁאַל",
+        "translit": "",
+        "meaning": "묻다",
+        "strongs": "H7592",
+        "morph": "동사"
+      },
+      {
+        "word": "נָ֧א",
+        "translit": "",
+        "meaning": "'I 기도하다",
+        "strongs": "H4994",
+        "morph": "조사"
+      },
+      {
+        "word": "אֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사"
+      },
+      {
+        "word": "הַכֹּהֲנִ֛ים",
+        "translit": "",
+        "meaning": "제사장",
+        "strongs": "H3548",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "תּוֹרָ֖ה",
+        "translit": "",
+        "meaning": "율법/토라",
+        "strongs": "H8451",
+        "morph": "명사"
+      },
+      {
+        "word": "לֵאמֹֽר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "전치사+동사"
+      }
+    ],
+    "12": [
+      {
+        "word": "הֵ֣ן",
+        "translit": "",
+        "meaning": "보라!",
+        "strongs": "H2005",
+        "morph": "조사"
+      },
+      {
+        "word": "יִשָּׂא",
+        "translit": "",
+        "meaning": "들어올리다/지다",
+        "strongs": "H5375",
+        "morph": "동사"
+      },
+      {
+        "word": "אִ֨ישׁ",
+        "translit": "",
+        "meaning": "남자",
+        "strongs": "H376",
+        "morph": "명사"
+      },
+      {
+        "word": "בְּשַׂר",
+        "translit": "",
+        "meaning": "살/육체",
+        "strongs": "H1320",
+        "morph": "명사"
+      },
+      {
+        "word": "קֹ֜דֶשׁ",
+        "translit": "",
+        "meaning": "거룩한/성소",
+        "strongs": "H6944",
+        "morph": "명사"
+      },
+      {
+        "word": "בִּכְנַ֣ף",
+        "translit": "",
+        "meaning": "날개",
+        "strongs": "H3671",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "בִּגְד֗וֹ",
+        "translit": "",
+        "meaning": "덮개",
+        "strongs": "H899",
+        "morph": "명사+접미사"
+      },
+      {
+        "word": "וְנָגַ֣ע",
+        "translit": "",
+        "meaning": "만지다/닿다",
+        "strongs": "H5060",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "בִּ֠כְנָפוֹ",
+        "translit": "",
+        "meaning": "날개",
+        "strongs": "H3671",
+        "morph": "전치사+명사+접미사"
+      },
+      {
+        "word": "אֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사"
+      },
+      {
+        "word": "הַלֶּ֨חֶם",
+        "translit": "",
+        "meaning": "음식",
+        "strongs": "H3899",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְאֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "הַנָּזִ֜יד",
+        "translit": "",
+        "meaning": "브오이르에드",
+        "strongs": "H5138",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְאֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "הַיַּ֧יִן",
+        "translit": "",
+        "meaning": "포도주",
+        "strongs": "H3196",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְאֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "שֶׁ֛מֶן",
+        "translit": "",
+        "meaning": "기름",
+        "strongs": "H8081",
+        "morph": "명사"
+      },
+      {
+        "word": "וְאֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "כָּל",
+        "translit": "",
+        "meaning": "모든/전부",
+        "strongs": "H3605",
+        "morph": "명사"
+      },
+      {
+        "word": "מַאֲכָ֖ל",
+        "translit": "",
+        "meaning": "음식",
+        "strongs": "H3978",
+        "morph": "명사"
+      },
+      {
+        "word": "הֲיִקְדָּ֑שׁ",
+        "translit": "",
+        "meaning": "되다",
+        "strongs": "H6942",
+        "morph": "조사+동사"
+      },
+      {
+        "word": "וַיַּעֲנ֧וּ",
+        "translit": "",
+        "meaning": "대답하다",
+        "strongs": "H6030",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "הַכֹּהֲנִ֛ים",
+        "translit": "",
+        "meaning": "제사장",
+        "strongs": "H3548",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וַיֹּאמְר֖וּ",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "לֹֽא",
+        "translit": "",
+        "meaning": "아니",
+        "strongs": "H3808",
+        "morph": "조사"
+      }
+    ],
+    "13": [
+      {
+        "word": "וַיֹּ֣אמֶר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "חַגַּ֔י",
+        "translit": "",
+        "meaning": "프에스트이브에",
+        "strongs": "H2292",
+        "morph": "명사"
+      },
+      {
+        "word": "אִם",
+        "translit": "",
+        "meaning": "만약/~이면",
+        "strongs": "H518",
+        "morph": "접속사"
+      },
+      {
+        "word": "יִגַּ֧ע",
+        "translit": "",
+        "meaning": "만지다/닿다",
+        "strongs": "H5060",
+        "morph": "동사"
+      },
+      {
+        "word": "טְמֵא",
+        "translit": "",
+        "meaning": "부정한",
+        "strongs": "H2931",
+        "morph": "형용사"
+      },
+      {
+        "word": "נֶ֛פֶשׁ",
+        "translit": "",
+        "meaning": "영혼/목숨",
+        "strongs": "H5315",
+        "morph": "명사"
+      },
+      {
+        "word": "בְּכָל",
+        "translit": "",
+        "meaning": "모든/전부",
+        "strongs": "H3605",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "אֵ֖לֶּה",
+        "translit": "",
+        "meaning": "이것들",
+        "strongs": "H428",
+        "morph": "대명사"
+      },
+      {
+        "word": "הֲיִטְמָ֑א",
+        "translit": "",
+        "meaning": "더럽다",
+        "strongs": "H2930",
+        "morph": "조사+동사"
+      },
+      {
+        "word": "וַיַּעֲנ֧וּ",
+        "translit": "",
+        "meaning": "대답하다",
+        "strongs": "H6030",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "הַכֹּהֲנִ֛ים",
+        "translit": "",
+        "meaning": "제사장",
+        "strongs": "H3548",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וַיֹּאמְר֖וּ",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "יִטְמָֽא",
+        "translit": "",
+        "meaning": "더럽다",
+        "strongs": "H2930",
+        "morph": "동사"
+      }
+    ],
+    "14": [
+      {
+        "word": "וַיַּ֨עַן",
+        "translit": "",
+        "meaning": "대답하다",
+        "strongs": "H6030",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "חַגַּ֜י",
+        "translit": "",
+        "meaning": "프에스트이브에",
+        "strongs": "H2292",
+        "morph": "명사"
+      },
+      {
+        "word": "וַיֹּ֗אמֶר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "כֵּ֣ן",
+        "translit": "",
+        "meaning": "그러므로/이와 같이",
+        "strongs": "H3651",
+        "morph": "조사"
+      },
+      {
+        "word": "הָֽעָם",
+        "translit": "",
+        "meaning": "백성",
+        "strongs": "H5971",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַ֠זֶּה",
+        "translit": "",
+        "meaning": "이것",
+        "strongs": "H2088",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "וְכֵן",
+        "translit": "",
+        "meaning": "그러므로/이와 같이",
+        "strongs": "H3651",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "הַגּ֨וֹי",
+        "translit": "",
+        "meaning": "민족",
+        "strongs": "H1471",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַזֶּ֤ה",
+        "translit": "",
+        "meaning": "이것",
+        "strongs": "H2088",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "לְפָנַי֙",
+        "translit": "",
+        "meaning": "앞/얼굴",
+        "strongs": "H6440",
+        "morph": "전치사+명사+접미사"
+      },
+      {
+        "word": "נְאֻם",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֔ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "וְכֵ֖ן",
+        "translit": "",
+        "meaning": "그러므로/이와 같이",
+        "strongs": "H3651",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "כָּל",
+        "translit": "",
+        "meaning": "모든/전부",
+        "strongs": "H3605",
+        "morph": "명사"
+      },
+      {
+        "word": "מַעֲשֵׂ֣ה",
+        "translit": "",
+        "meaning": "행위/일",
+        "strongs": "H4639",
+        "morph": "명사"
+      },
+      {
+        "word": "יְדֵיהֶ֑ם",
+        "translit": "",
+        "meaning": "손",
+        "strongs": "H3027",
+        "morph": "명사+접미사"
+      },
+      {
+        "word": "וַאֲשֶׁ֥ר",
+        "translit": "",
+        "meaning": "~하는(관계사)",
+        "strongs": "H834",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "יַקְרִ֛יבוּ",
+        "translit": "",
+        "meaning": "가까이오다",
+        "strongs": "H7126",
+        "morph": "동사"
+      },
+      {
+        "word": "שָׁ֖ם",
+        "translit": "",
+        "meaning": "거기",
+        "strongs": "H8033",
+        "morph": "부사"
+      },
+      {
+        "word": "טָמֵ֥א",
+        "translit": "",
+        "meaning": "부정한",
+        "strongs": "H2931",
+        "morph": "형용사"
+      },
+      {
+        "word": "הֽוּא",
+        "translit": "",
+        "meaning": "그/그것",
+        "strongs": "H1931",
+        "morph": "대명사"
+      }
+    ],
+    "15": [
+      {
+        "word": "וְעַתָּה֙",
+        "translit": "",
+        "meaning": "이제/지금",
+        "strongs": "H6258",
+        "morph": "접속사+부사"
+      },
+      {
+        "word": "שִֽׂימוּ",
+        "translit": "",
+        "meaning": "놓다/두다",
+        "strongs": "H7760",
+        "morph": "동사"
+      },
+      {
+        "word": "נָ֣א",
+        "translit": "",
+        "meaning": "'I 기도하다",
+        "strongs": "H4994",
+        "morph": "조사"
+      },
+      {
+        "word": "לְבַבְכֶ֔ם",
+        "translit": "",
+        "meaning": "마음",
+        "strongs": "H3824",
+        "morph": "명사+접미사"
+      },
+      {
+        "word": "מִן",
+        "translit": "",
+        "meaning": "~에서/~보다",
+        "strongs": "H4480",
+        "morph": "전치사"
+      },
+      {
+        "word": "הַיּ֥וֹם",
+        "translit": "",
+        "meaning": "날/일",
+        "strongs": "H3117",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַזֶּ֖ה",
+        "translit": "",
+        "meaning": "이것",
+        "strongs": "H2088",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "וָמָ֑עְלָה",
+        "translit": "",
+        "meaning": "위",
+        "strongs": "H4605",
+        "morph": "접속사+부사+접미사"
+      },
+      {
+        "word": "מִטֶּ֧רֶם",
+        "translit": "",
+        "meaning": "아직",
+        "strongs": "H2962",
+        "morph": "전치사+부사"
+      },
+      {
+        "word": "שֽׂוּם",
+        "translit": "",
+        "meaning": "놓다/두다",
+        "strongs": "H7760",
+        "morph": "동사"
+      },
+      {
+        "word": "אֶ֛בֶן",
+        "translit": "",
+        "meaning": "돌",
+        "strongs": "H68",
+        "morph": "명사"
+      },
+      {
+        "word": "אֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사"
+      },
+      {
+        "word": "אֶ֖בֶן",
+        "translit": "",
+        "meaning": "돌",
+        "strongs": "H68",
+        "morph": "명사"
+      },
+      {
+        "word": "בְּהֵיכַ֥ל",
+        "translit": "",
+        "meaning": "성전/궁전",
+        "strongs": "H1964",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "יְהוָֽה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      }
+    ],
+    "16": [
+      {
+        "word": "מִֽהְיוֹתָ֥ם",
+        "translit": "",
+        "meaning": "~이다/되다",
+        "strongs": "H1961",
+        "morph": "전치사+동사+접미사"
+      },
+      {
+        "word": "בָּא֙",
+        "translit": "",
+        "meaning": "오다/들어가다",
+        "strongs": "H935",
+        "morph": "동사"
+      },
+      {
+        "word": "אֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사"
+      },
+      {
+        "word": "עֲרֵמַ֣ת",
+        "translit": "",
+        "meaning": "무더기",
+        "strongs": "H6194",
+        "morph": "명사"
+      },
+      {
+        "word": "עֶשְׂרִ֔ים",
+        "translit": "",
+        "meaning": "스물",
+        "strongs": "H6242",
+        "morph": "형용사"
+      },
+      {
+        "word": "וְהָיְתָ֖ה",
+        "translit": "",
+        "meaning": "~이다/되다",
+        "strongs": "H1961",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "עֲשָׂרָ֑ה",
+        "translit": "",
+        "meaning": "열",
+        "strongs": "H6235",
+        "morph": "형용사"
+      },
+      {
+        "word": "בָּ֣א",
+        "translit": "",
+        "meaning": "오다/들어가다",
+        "strongs": "H935",
+        "morph": "동사"
+      },
+      {
+        "word": "אֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사"
+      },
+      {
+        "word": "הַיֶּ֗קֶב",
+        "translit": "",
+        "meaning": "파다/파내다",
+        "strongs": "H3342",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "לַחְשֹׂף֙",
+        "translit": "",
+        "meaning": "밀가루",
+        "strongs": "H2834",
+        "morph": "전치사+동사"
+      },
+      {
+        "word": "חֲמִשִּׁ֣ים",
+        "translit": "",
+        "meaning": "쉰",
+        "strongs": "H2572",
+        "morph": "형용사"
+      },
+      {
+        "word": "פּוּרָ֔ה",
+        "translit": "",
+        "meaning": "wine 떡",
+        "strongs": "H6333",
+        "morph": "명사"
+      },
+      {
+        "word": "וְהָיְתָ֖ה",
+        "translit": "",
+        "meaning": "~이다/되다",
+        "strongs": "H1961",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "עֶשְׂרִֽים",
+        "translit": "",
+        "meaning": "스물",
+        "strongs": "H6242",
+        "morph": "형용사"
+      }
+    ],
+    "17": [
+      {
+        "word": "הִכֵּ֨יתִי",
+        "translit": "",
+        "meaning": "치다",
+        "strongs": "H5221",
+        "morph": "동사"
+      },
+      {
+        "word": "אֶתְכֶ֜ם",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사+접미사"
+      },
+      {
+        "word": "בַּשִּׁדָּפ֤וֹן",
+        "translit": "",
+        "meaning": "마름",
+        "strongs": "H7711",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "וּבַיֵּֽרָקוֹן֙",
+        "translit": "",
+        "meaning": "프아르에느에스스",
+        "strongs": "H3420",
+        "morph": "접속사+전치사+명사"
+      },
+      {
+        "word": "וּבַבָּרָ֔ד",
+        "translit": "",
+        "meaning": "우박",
+        "strongs": "H1259",
+        "morph": "접속사+전치사+명사"
+      },
+      {
+        "word": "אֵ֖ת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사"
+      },
+      {
+        "word": "כָּל",
+        "translit": "",
+        "meaning": "모든/전부",
+        "strongs": "H3605",
+        "morph": "명사"
+      },
+      {
+        "word": "מַעֲשֵׂ֣ה",
+        "translit": "",
+        "meaning": "행위/일",
+        "strongs": "H4639",
+        "morph": "명사"
+      },
+      {
+        "word": "יְדֵיכֶ֑ם",
+        "translit": "",
+        "meaning": "손",
+        "strongs": "H3027",
+        "morph": "명사+접미사"
+      },
+      {
+        "word": "וְאֵין",
+        "translit": "",
+        "meaning": "없다",
+        "strongs": "H369",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "אֶתְכֶ֥ם",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사+접미사"
+      },
+      {
+        "word": "אֵלַ֖י",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "נְאֻם",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָֽה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      }
+    ],
+    "18": [
+      {
+        "word": "שִׂימוּ",
+        "translit": "",
+        "meaning": "놓다/두다",
+        "strongs": "H7760",
+        "morph": "동사"
+      },
+      {
+        "word": "נָ֣א",
+        "translit": "",
+        "meaning": "'I 기도하다",
+        "strongs": "H4994",
+        "morph": "조사"
+      },
+      {
+        "word": "לְבַבְכֶ֔ם",
+        "translit": "",
+        "meaning": "마음",
+        "strongs": "H3824",
+        "morph": "명사+접미사"
+      },
+      {
+        "word": "מִן",
+        "translit": "",
+        "meaning": "~에서/~보다",
+        "strongs": "H4480",
+        "morph": "전치사"
+      },
+      {
+        "word": "הַיּ֥וֹם",
+        "translit": "",
+        "meaning": "날/일",
+        "strongs": "H3117",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַזֶּ֖ה",
+        "translit": "",
+        "meaning": "이것",
+        "strongs": "H2088",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "וָמָ֑עְלָה",
+        "translit": "",
+        "meaning": "위",
+        "strongs": "H4605",
+        "morph": "접속사+부사+접미사"
+      },
+      {
+        "word": "מִיּוֹם֩",
+        "translit": "",
+        "meaning": "날/일",
+        "strongs": "H3117",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "עֶשְׂרִ֨ים",
+        "translit": "",
+        "meaning": "스물",
+        "strongs": "H6242",
+        "morph": "형용사"
+      },
+      {
+        "word": "וְאַרְבָּעָ֜ה",
+        "translit": "",
+        "meaning": "넷",
+        "strongs": "H702",
+        "morph": "접속사+형용사"
+      },
+      {
+        "word": "לַתְּשִׁיעִ֗י",
+        "translit": "",
+        "meaning": "아홉째",
+        "strongs": "H8671",
+        "morph": "전치사+형용사"
+      },
+      {
+        "word": "לְמִן",
+        "translit": "",
+        "meaning": "~에서/~보다",
+        "strongs": "H4480",
+        "morph": "전치사+전치사"
+      },
+      {
+        "word": "הַיּ֛וֹם",
+        "translit": "",
+        "meaning": "날/일",
+        "strongs": "H3117",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "אֲשֶׁר",
+        "translit": "",
+        "meaning": "~하는(관계사)",
+        "strongs": "H834",
+        "morph": "조사"
+      },
+      {
+        "word": "יֻסַּ֥ד",
+        "translit": "",
+        "meaning": "두다",
+        "strongs": "H3245",
+        "morph": "동사"
+      },
+      {
+        "word": "הֵֽיכַל",
+        "translit": "",
+        "meaning": "성전/궁전",
+        "strongs": "H1964",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֖ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "שִׂ֥ימוּ",
+        "translit": "",
+        "meaning": "놓다/두다",
+        "strongs": "H7760",
+        "morph": "동사"
+      },
+      {
+        "word": "לְבַבְכֶֽם",
+        "translit": "",
+        "meaning": "마음",
+        "strongs": "H3824",
+        "morph": "명사+접미사"
+      }
+    ],
+    "19": [
+      {
+        "word": "הַע֤וֹד",
+        "translit": "",
+        "meaning": "또/다시",
+        "strongs": "H5750",
+        "morph": "조사+부사"
+      },
+      {
+        "word": "הַזֶּ֨רַע֙",
+        "translit": "",
+        "meaning": "씨/자손",
+        "strongs": "H2233",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "בַּמְּגוּרָ֔ה",
+        "translit": "",
+        "meaning": "프르이그흐트",
+        "strongs": "H4035",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "וְעַד",
+        "translit": "",
+        "meaning": "~까지",
+        "strongs": "H5704",
+        "morph": "접속사+전치사"
+      },
+      {
+        "word": "ה��גֶּ֨פֶן",
+        "translit": "",
+        "meaning": "굽히다",
+        "strongs": "H1612",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְהַתְּאֵנָ֧ה",
+        "translit": "",
+        "meaning": "무화과",
+        "strongs": "H8384",
+        "morph": "접속사+조사+명사"
+      },
+      {
+        "word": "וְהָרִמּ֛וֹן",
+        "translit": "",
+        "meaning": "석류",
+        "strongs": "H7416",
+        "morph": "접속사+조사+명사"
+      },
+      {
+        "word": "וְעֵ֥ץ",
+        "translit": "",
+        "meaning": "나무",
+        "strongs": "H6086",
+        "morph": "접속사+명사"
+      },
+      {
+        "word": "הַזַּ֖יִת",
+        "translit": "",
+        "meaning": "올리브",
+        "strongs": "H2132",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "לֹ֣א",
+        "translit": "",
+        "meaning": "아니",
+        "strongs": "H3808",
+        "morph": "조사"
+      },
+      {
+        "word": "נָשָׂ֑א",
+        "translit": "",
+        "meaning": "들어올리다/지다",
+        "strongs": "H5375",
+        "morph": "동사"
+      },
+      {
+        "word": "מִן",
+        "translit": "",
+        "meaning": "~에서/~보다",
+        "strongs": "H4480",
+        "morph": "전치사"
+      },
+      {
+        "word": "הַיּ֥וֹם",
+        "translit": "",
+        "meaning": "날/일",
+        "strongs": "H3117",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "הַזֶּ֖ה",
+        "translit": "",
+        "meaning": "이것",
+        "strongs": "H2088",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "אֲבָרֵֽךְ",
+        "translit": "",
+        "meaning": "축복하다",
+        "strongs": "H1288",
+        "morph": "동사"
+      }
+    ],
+    "20": [
+      {
+        "word": "וַיְהִ֨י",
+        "translit": "",
+        "meaning": "~이다/되다",
+        "strongs": "H1961",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "דְבַר",
+        "translit": "",
+        "meaning": "말씀/일",
+        "strongs": "H1697",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֤ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "שֵׁנִית֙",
+        "translit": "",
+        "meaning": "둘째",
+        "strongs": "H8145",
+        "morph": "형용사"
+      },
+      {
+        "word": "אֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사"
+      },
+      {
+        "word": "חַגַּ֔י",
+        "translit": "",
+        "meaning": "프에스트이브에",
+        "strongs": "H2292",
+        "morph": "명사"
+      },
+      {
+        "word": "בְּעֶשְׂרִ֧ים",
+        "translit": "",
+        "meaning": "스물",
+        "strongs": "H6242",
+        "morph": "전치사+형용사"
+      },
+      {
+        "word": "וְאַרְבָּעָ֛ה",
+        "translit": "",
+        "meaning": "넷",
+        "strongs": "H702",
+        "morph": "접속사+형용사"
+      },
+      {
+        "word": "לַחֹ֖דֶשׁ",
+        "translit": "",
+        "meaning": "달/월",
+        "strongs": "H2320",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "לֵאמֹֽר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "전치사+동사"
+      }
+    ],
+    "21": [
+      {
+        "word": "אֱמֹ֕ר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "동사"
+      },
+      {
+        "word": "אֶל",
+        "translit": "",
+        "meaning": "~에게",
+        "strongs": "H413",
+        "morph": "전치사"
+      },
+      {
+        "word": "זְרֻבָּבֶ֥ל",
+        "translit": "",
+        "meaning": "스룹바벨",
+        "strongs": "H2216",
+        "morph": "명사"
+      },
+      {
+        "word": "פַּֽחַת",
+        "translit": "",
+        "meaning": "총독",
+        "strongs": "H6346",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוּדָ֖ה",
+        "translit": "",
+        "meaning": "유다",
+        "strongs": "H3063",
+        "morph": "명사"
+      },
+      {
+        "word": "לֵאמֹ֑ר",
+        "translit": "",
+        "meaning": "말하다",
+        "strongs": "H559",
+        "morph": "전치사+동사"
+      },
+      {
+        "word": "אֲנִ֣י",
+        "translit": "",
+        "meaning": "나",
+        "strongs": "H589",
+        "morph": "대명사"
+      },
+      {
+        "word": "מַרְעִ֔ישׁ",
+        "translit": "",
+        "meaning": "흔들리다",
+        "strongs": "H7493",
+        "morph": "동사"
+      },
+      {
+        "word": "אֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "조사"
+      },
+      {
+        "word": "הַשָּׁמַ֖יִם",
+        "translit": "",
+        "meaning": "하늘",
+        "strongs": "H8064",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְאֶת",
+        "translit": "",
+        "meaning": "~을/를",
+        "strongs": "H853",
+        "morph": "접속사+조사"
+      },
+      {
+        "word": "הָאָֽרֶץ",
+        "translit": "",
+        "meaning": "땅",
+        "strongs": "H776",
+        "morph": "조사+명사"
+      }
+    ],
+    "22": [
+      {
+        "word": "וְהָֽפַכְתִּי֙",
+        "translit": "",
+        "meaning": "돌이키다",
+        "strongs": "H2015",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "כִּסֵּ֣א",
+        "translit": "",
+        "meaning": "보좌",
+        "strongs": "H3678",
+        "morph": "명사"
+      },
+      {
+        "word": "מַמְלָכ֔וֹת",
+        "translit": "",
+        "meaning": "통치",
+        "strongs": "H4467",
+        "morph": "명사"
+      },
+      {
+        "word": "וְהִ֨שְׁמַדְתִּ֔י",
+        "translit": "",
+        "meaning": "황폐한",
+        "strongs": "H8045",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "חֹ֖זֶק",
+        "translit": "",
+        "meaning": "능력",
+        "strongs": "H2392",
+        "morph": "명사"
+      },
+      {
+        "word": "מַמְלְכ֣וֹת",
+        "translit": "",
+        "meaning": "통치",
+        "strongs": "H4467",
+        "morph": "명사"
+      },
+      {
+        "word": "הַגּוֹיִ֑ם",
+        "translit": "",
+        "meaning": "민족",
+        "strongs": "H1471",
+        "morph": "조사+명사"
+      },
+      {
+        "word": "וְהָפַכְתִּ֤י",
+        "translit": "",
+        "meaning": "돌이키다",
+        "strongs": "H2015",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "מֶרְכָּבָה֙",
+        "translit": "",
+        "meaning": "병거",
+        "strongs": "H4818",
+        "morph": "명사"
+      },
+      {
+        "word": "וְרֹ֣כְבֶ֔יהָ",
+        "translit": "",
+        "meaning": "타다",
+        "strongs": "H7392",
+        "morph": "접속사+동사+접미사"
+      },
+      {
+        "word": "וְיָרְד֤וּ",
+        "translit": "",
+        "meaning": "내려가다",
+        "strongs": "H3381",
+        "morph": "접속사+동사"
+      },
+      {
+        "word": "סוּסִים֙",
+        "translit": "",
+        "meaning": "말",
+        "strongs": "H5483",
+        "morph": "명사"
+      },
+      {
+        "word": "וְרֹ֣כְבֵיהֶ֔ם",
+        "translit": "",
+        "meaning": "타다",
+        "strongs": "H7392",
+        "morph": "접속사+동사+접미사"
+      },
+      {
+        "word": "אִ֖ישׁ",
+        "translit": "",
+        "meaning": "남자",
+        "strongs": "H376",
+        "morph": "명사"
+      },
+      {
+        "word": "בְּחֶ֥רֶב",
+        "translit": "",
+        "meaning": "칼/검",
+        "strongs": "H2719",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "אָחִֽיו",
+        "translit": "",
+        "meaning": "형제",
+        "strongs": "H251",
+        "morph": "명사+접미사"
+      }
+    ],
+    "23": [
+      {
+        "word": "בַּיּ֣וֹם",
+        "translit": "",
+        "meaning": "날/일",
+        "strongs": "H3117",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "הַה֣וּא",
+        "translit": "",
+        "meaning": "그/그것",
+        "strongs": "H1931",
+        "morph": "조사+대명사"
+      },
+      {
+        "word": "נְאֻם",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֣ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָא֡וֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      },
+      {
+        "word": "אֶ֠קָּחֲךָ",
+        "translit": "",
+        "meaning": "취하다/받다",
+        "strongs": "H3947",
+        "morph": "동사+접미사"
+      },
+      {
+        "word": "זְרֻבָּבֶ֨ל",
+        "translit": "",
+        "meaning": "스룹바벨",
+        "strongs": "H2216",
+        "morph": "명사"
+      },
+      {
+        "word": "בֶּן",
+        "translit": "",
+        "meaning": "아들",
+        "strongs": "H1121",
+        "morph": "명사"
+      },
+      {
+        "word": "שְׁאַלְתִּיאֵ֤ל",
+        "translit": "",
+        "meaning": "I have asked 하나님",
+        "strongs": "H7597",
+        "morph": "명사"
+      },
+      {
+        "word": "עַבְדִּי֙",
+        "translit": "",
+        "meaning": "종",
+        "strongs": "H5650",
+        "morph": "명사+접미사"
+      },
+      {
+        "word": "נְאֻם",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֔ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "וְשַׂמְתִּ֖יךָ",
+        "translit": "",
+        "meaning": "놓다/두다",
+        "strongs": "H7760",
+        "morph": "접속사+동사+접미사"
+      },
+      {
+        "word": "כַּֽחוֹתָ֑ם",
+        "translit": "",
+        "meaning": "인장반지",
+        "strongs": "H2368",
+        "morph": "전치사+명사"
+      },
+      {
+        "word": "כִּֽי",
+        "translit": "",
+        "meaning": "왜냐하면/~라고",
+        "strongs": "H3588",
+        "morph": "접속사"
+      },
+      {
+        "word": "בְךָ֣",
+        "translit": "",
+        "meaning": "",
+        "strongs": "",
+        "morph": "전치사+접미사"
+      },
+      {
+        "word": "בָחַ֔רְתִּי",
+        "translit": "",
+        "meaning": "시험하다",
+        "strongs": "H977",
+        "morph": "동사"
+      },
+      {
+        "word": "נְאֻ֖ם",
+        "translit": "",
+        "meaning": "말씀(선언)",
+        "strongs": "H5002",
+        "morph": "명사"
+      },
+      {
+        "word": "יְהוָ֥ה",
+        "translit": "",
+        "meaning": "여호와",
+        "strongs": "H3068",
+        "morph": "명사"
+      },
+      {
+        "word": "צְבָאֽוֹת",
+        "translit": "",
+        "meaning": "군대/만군",
+        "strongs": "H6635",
+        "morph": "명사"
+      }
+    ]
+  }
+}

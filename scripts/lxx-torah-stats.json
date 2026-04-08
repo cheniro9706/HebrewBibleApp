@@ -1,0 +1,34 @@
+{
+  "Exodus": {
+    "verses": 1165,
+    "words": 24816,
+    "withMeaning": 22514,
+    "pct": 90.7,
+    "uniqueStrongs": 1318,
+    "missingStrongs": 31
+  },
+  "Leviticus": {
+    "verses": 859,
+    "words": 19082,
+    "withMeaning": 17400,
+    "pct": 91.2,
+    "uniqueStrongs": 856,
+    "missingStrongs": 22
+  },
+  "Numbers": {
+    "verses": 1287,
+    "words": 25059,
+    "withMeaning": 22507,
+    "pct": 89.8,
+    "uniqueStrongs": 1088,
+    "missingStrongs": 30
+  },
+  "Deuteronomy": {
+    "verses": 959,
+    "words": 22990,
+    "withMeaning": 20264,
+    "pct": 88.1,
+    "uniqueStrongs": 1232,
+    "missingStrongs": 28
+  }
+}

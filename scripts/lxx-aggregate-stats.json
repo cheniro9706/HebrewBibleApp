@@ -1,0 +1,324 @@
+{
+  "totals": {
+    "books": 39,
+    "chapters": 930,
+    "verses": 23150,
+    "words": 477406,
+    "clean": 445551,
+    "coveragePct": 93.33
+  },
+  "perBook": [
+    {
+      "book": "1Chronicles",
+      "chapters": 29,
+      "verses": 930,
+      "words": 16244,
+      "clean": 13679,
+      "pct": "84.21"
+    },
+    {
+      "book": "1Kings",
+      "chapters": 22,
+      "verses": 825,
+      "words": 20803,
+      "clean": 19106,
+      "pct": "91.84"
+    },
+    {
+      "book": "1Samuel",
+      "chapters": 31,
+      "verses": 773,
+      "words": 20131,
+      "clean": 18982,
+      "pct": "94.29"
+    },
+    {
+      "book": "2Chronicles",
+      "chapters": 36,
+      "verses": 833,
+      "words": 21353,
+      "clean": 20025,
+      "pct": "93.78"
+    },
+    {
+      "book": "2Kings",
+      "chapters": 25,
+      "verses": 723,
+      "words": 18853,
+      "clean": 17328,
+      "pct": "91.91"
+    },
+    {
+      "book": "2Samuel",
+      "chapters": 24,
+      "verses": 696,
+      "words": 17927,
+      "clean": 16428,
+      "pct": "91.64"
+    },
+    {
+      "book": "Amos",
+      "chapters": 9,
+      "verses": 146,
+      "words": 3210,
+      "clean": 3018,
+      "pct": "94.02"
+    },
+    {
+      "book": "Daniel",
+      "chapters": 12,
+      "verses": 424,
+      "words": 10453,
+      "clean": 9863,
+      "pct": "94.36"
+    },
+    {
+      "book": "Deuteronomy",
+      "chapters": 34,
+      "verses": 959,
+      "words": 22990,
+      "clean": 22047,
+      "pct": "95.90"
+    },
+    {
+      "book": "Ecclesiastes",
+      "chapters": 12,
+      "verses": 222,
+      "words": 4546,
+      "clean": 4370,
+      "pct": "96.13"
+    },
+    {
+      "book": "Esther",
+      "chapters": 10,
+      "verses": 163,
+      "words": 3757,
+      "clean": 3396,
+      "pct": "90.39"
+    },
+    {
+      "book": "Exodus",
+      "chapters": 40,
+      "verses": 1165,
+      "words": 24816,
+      "clean": 23211,
+      "pct": "93.53"
+    },
+    {
+      "book": "Ezekiel",
+      "chapters": 48,
+      "verses": 1267,
+      "words": 29658,
+      "clean": 28005,
+      "pct": "94.43"
+    },
+    {
+      "book": "Ezra",
+      "chapters": 10,
+      "verses": 280,
+      "words": 5586,
+      "clean": 4900,
+      "pct": "87.72"
+    },
+    {
+      "book": "Genesis",
+      "chapters": 50,
+      "verses": 1531,
+      "words": 32566,
+      "clean": 30853,
+      "pct": "94.74"
+    },
+    {
+      "book": "Habakkuk",
+      "chapters": 3,
+      "verses": 56,
+      "words": 1105,
+      "clean": 1037,
+      "pct": "93.85"
+    },
+    {
+      "book": "Haggai",
+      "chapters": 2,
+      "verses": 38,
+      "words": 947,
+      "clean": 902,
+      "pct": "95.25"
+    },
+    {
+      "book": "Hosea",
+      "chapters": 14,
+      "verses": 197,
+      "words": 3941,
+      "clean": 3727,
+      "pct": "94.57"
+    },
+    {
+      "book": "Isaiah",
+      "chapters": 66,
+      "verses": 1289,
+      "words": 27075,
+      "clean": 25849,
+      "pct": "95.47"
+    },
+    {
+      "book": "Jeremiah",
+      "chapters": 52,
+      "verses": 1298,
+      "words": 28948,
+      "clean": 27426,
+      "pct": "94.74"
+    },
+    {
+      "book": "Job",
+      "chapters": 42,
+      "verses": 1083,
+      "words": 13561,
+      "clean": 12592,
+      "pct": "92.85"
+    },
+    {
+      "book": "Joel",
+      "chapters": 4,
+      "verses": 73,
+      "words": 1580,
+      "clean": 1503,
+      "pct": "95.13"
+    },
+    {
+      "book": "Jonah",
+      "chapters": 4,
+      "verses": 48,
+      "words": 1090,
+      "clean": 1055,
+      "pct": "96.79"
+    },
+    {
+      "book": "Joshua",
+      "chapters": 24,
+      "verses": 659,
+      "words": 14896,
+      "clean": 13548,
+      "pct": "90.95"
+    },
+    {
+      "book": "Judges",
+      "chapters": 21,
+      "verses": 617,
+      "words": 15580,
+      "clean": 14379,
+      "pct": "92.29"
+    },
+    {
+      "book": "Lamentations",
+      "chapters": 5,
+      "verses": 150,
+      "words": 2369,
+      "clean": 2243,
+      "pct": "94.68"
+    },
+    {
+      "book": "Leviticus",
+      "chapters": 27,
+      "verses": 859,
+      "words": 19082,
+      "clean": 17834,
+      "pct": "93.46"
+    },
+    {
+      "book": "Malachi",
+      "chapters": 3,
+      "verses": 55,
+      "words": 1416,
+      "clean": 1370,
+      "pct": "96.75"
+    },
+    {
+      "book": "Micah",
+      "chapters": 7,
+      "verses": 105,
+      "words": 2368,
+      "clean": 2223,
+      "pct": "93.88"
+    },
+    {
+      "book": "Nahum",
+      "chapters": 3,
+      "verses": 47,
+      "words": 937,
+      "clean": 857,
+      "pct": "91.46"
+    },
+    {
+      "book": "Nehemiah",
+      "chapters": 13,
+      "verses": 392,
+      "words": 7676,
+      "clean": 6886,
+      "pct": "89.71"
+    },
+    {
+      "book": "Numbers",
+      "chapters": 36,
+      "verses": 1287,
+      "words": 25059,
+      "clean": 23028,
+      "pct": "91.90"
+    },
+    {
+      "book": "Obadiah",
+      "chapters": 1,
+      "verses": 21,
+      "words": 472,
+      "clean": 444,
+      "pct": "94.07"
+    },
+    {
+      "book": "Proverbs",
+      "chapters": 31,
+      "verses": 939,
+      "words": 11164,
+      "clean": 10331,
+      "pct": "92.54"
+    },
+    {
+      "book": "Psalms",
+      "chapters": 151,
+      "verses": 2534,
+      "words": 34964,
+      "clean": 33463,
+      "pct": "95.71"
+    },
+    {
+      "book": "Ruth",
+      "chapters": 4,
+      "verses": 85,
+      "words": 2072,
+      "clean": 1938,
+      "pct": "93.53"
+    },
+    {
+      "book": "SongOfSolomon",
+      "chapters": 8,
+      "verses": 117,
+      "words": 2025,
+      "clean": 1783,
+      "pct": "88.05"
+    },
+    {
+      "book": "Zechariah",
+      "chapters": 14,
+      "verses": 211,
+      "words": 4963,
+      "clean": 4770,
+      "pct": "96.11"
+    },
+    {
+      "book": "Zephaniah",
+      "chapters": 3,
+      "verses": 53,
+      "words": 1223,
+      "clean": 1152,
+      "pct": "94.19"
+    }
+  ]
+}

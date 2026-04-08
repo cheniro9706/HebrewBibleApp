@@ -1,0 +1,79 @@
+{
+  "1Chronicles": {
+    "ossp": "1Chr",
+    "offset": 251786,
+    "verses": 930,
+    "words": 16244,
+    "withMeaning": 13660,
+    "pct": 84.1,
+    "uniqueStrongs": 914,
+    "missingStrongs": 11,
+    "firstWord": "Αδαμ"
+  },
+  "2Chronicles": {
+    "ossp": "2Chr",
+    "offset": 268030,
+    "verses": 833,
+    "words": 21353,
+    "withMeaning": 20068,
+    "pct": 94,
+    "uniqueStrongs": 1104,
+    "missingStrongs": 14,
+    "firstWord": "καὶ"
+  },
+  "Ezra": {
+    "ossp": "2Esd",
+    "offset": 298377,
+    "verses": 280,
+    "words": 5586,
+    "withMeaning": 4926,
+    "pct": 88.2,
+    "uniqueStrongs": 544,
+    "missingStrongs": 0,
+    "firstWord": "καὶ"
+  },
+  "Nehemiah": {
+    "ossp": "2Esd",
+    "offset": 298377,
+    "verses": 392,
+    "words": 7676,
+    "withMeaning": 6881,
+    "pct": 89.6,
+    "uniqueStrongs": 683,
+    "missingStrongs": 8,
+    "firstWord": "λόγοι"
+  },
+  "Esther": {
+    "ossp": "Esth",
+    "offset": 311639,
+    "verses": 163,
+    "words": 3757,
+    "withMeaning": 3397,
+    "pct": 90.4,
+    "uniqueStrongs": 509,
+    "missingStrongs": 8,
+    "firstWord": "ἐν"
+  },
+  "Job": {
+    "ossp": "Job",
+    "offset": 439456,
+    "verses": 1083,
+    "words": 13561,
+    "withMeaning": 12571,
+    "pct": 92.7,
+    "uniqueStrongs": 1362,
+    "missingStrongs": 16,
+    "firstWord": "ἄνθρωπός"
+  },
+  "Psalms": {
+    "ossp": "Ps",
+    "offset": 382570,
+    "verses": 2534,
+    "words": 34964,
+    "withMeaning": 33464,
+    "pct": 95.7,
+    "uniqueStrongs": 1563,
+    "missingStrongs": 21,
+    "firstWord": "μακάριος"
+  }
+}

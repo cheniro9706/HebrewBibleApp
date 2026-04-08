@@ -1,0 +1,962 @@
+[
+  {
+    "name": "1Chr.js",
+    "path": "LxxLemmas/1Chr.js",
+    "sha": "214755c0cbb28712d6e22cdca02f9b3c2ee08886",
+    "size": 757817,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/1Chr.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/1Chr.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/214755c0cbb28712d6e22cdca02f9b3c2ee08886",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/1Chr.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/1Chr.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/214755c0cbb28712d6e22cdca02f9b3c2ee08886",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/1Chr.js"
+    }
+  },
+  {
+    "name": "1Esd.js",
+    "path": "LxxLemmas/1Esd.js",
+    "sha": "c10ce3a7bcde2d055a8b6d4d0d89fb5db40e13ee",
+    "size": 425046,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/1Esd.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/1Esd.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/c10ce3a7bcde2d055a8b6d4d0d89fb5db40e13ee",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/1Esd.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/1Esd.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/c10ce3a7bcde2d055a8b6d4d0d89fb5db40e13ee",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/1Esd.js"
+    }
+  },
+  {
+    "name": "1Kgs.js",
+    "path": "LxxLemmas/1Kgs.js",
+    "sha": "d00890cdfafde988428a1dc2f549f7e299f573eb",
+    "size": 961983,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/1Kgs.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/1Kgs.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/d00890cdfafde988428a1dc2f549f7e299f573eb",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/1Kgs.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/1Kgs.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/d00890cdfafde988428a1dc2f549f7e299f573eb",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/1Kgs.js"
+    }
+  },
+  {
+    "name": "1Macc.js",
+    "path": "LxxLemmas/1Macc.js",
+    "sha": "1007cd39893708557ad444f52aabc2d19761efa1",
+    "size": 865879,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/1Macc.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/1Macc.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/1007cd39893708557ad444f52aabc2d19761efa1",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/1Macc.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/1Macc.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/1007cd39893708557ad444f52aabc2d19761efa1",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/1Macc.js"
+    }
+  },
+  {
+    "name": "1Sam.js",
+    "path": "LxxLemmas/1Sam.js",
+    "sha": "c38dd7224ca82099d865ba0339f2f005620d8def",
+    "size": 929339,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/1Sam.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/1Sam.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/c38dd7224ca82099d865ba0339f2f005620d8def",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/1Sam.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/1Sam.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/c38dd7224ca82099d865ba0339f2f005620d8def",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/1Sam.js"
+    }
+  },
+  {
+    "name": "2Chr.js",
+    "path": "LxxLemmas/2Chr.js",
+    "sha": "aedf3b85decaef2ab53efe534053304e645d38d3",
+    "size": 989580,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/2Chr.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/2Chr.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/aedf3b85decaef2ab53efe534053304e645d38d3",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/2Chr.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/2Chr.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/aedf3b85decaef2ab53efe534053304e645d38d3",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/2Chr.js"
+    }
+  },
+  {
+    "name": "2Esd.js",
+    "path": "LxxLemmas/2Esd.js",
+    "sha": "2c817bee41c3ccefd5c4cd33e2f5ee33dea67ad3",
+    "size": 623503,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/2Esd.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/2Esd.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/2c817bee41c3ccefd5c4cd33e2f5ee33dea67ad3",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/2Esd.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/2Esd.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/2c817bee41c3ccefd5c4cd33e2f5ee33dea67ad3",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/2Esd.js"
+    }
+  },
+  {
+    "name": "2Kgs.js",
+    "path": "LxxLemmas/2Kgs.js",
+    "sha": "71962632a674896c4debdebd62959f92611d3cba",
+    "size": 875283,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/2Kgs.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/2Kgs.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/71962632a674896c4debdebd62959f92611d3cba",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/2Kgs.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/2Kgs.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/71962632a674896c4debdebd62959f92611d3cba",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/2Kgs.js"
+    }
+  },
+  {
+    "name": "2Macc.js",
+    "path": "LxxLemmas/2Macc.js",
+    "sha": "4ebfccd58275b9cd6d64a62b1bd81c3af771c9f9",
+    "size": 572510,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/2Macc.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/2Macc.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/4ebfccd58275b9cd6d64a62b1bd81c3af771c9f9",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/2Macc.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/2Macc.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/4ebfccd58275b9cd6d64a62b1bd81c3af771c9f9",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/2Macc.js"
+    }
+  },
+  {
+    "name": "2Sam.js",
+    "path": "LxxLemmas/2Sam.js",
+    "sha": "44f598a9ea9e098a94bf60a68a0caff9c5b5b554",
+    "size": 824928,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/2Sam.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/2Sam.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/44f598a9ea9e098a94bf60a68a0caff9c5b5b554",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/2Sam.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/2Sam.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/44f598a9ea9e098a94bf60a68a0caff9c5b5b554",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/2Sam.js"
+    }
+  },
+  {
+    "name": "3Macc.js",
+    "path": "LxxLemmas/3Macc.js",
+    "sha": "4d2ce6fcae1628b312cc428935c4e2d84586d771",
+    "size": 246700,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/3Macc.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/3Macc.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/4d2ce6fcae1628b312cc428935c4e2d84586d771",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/3Macc.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/3Macc.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/4d2ce6fcae1628b312cc428935c4e2d84586d771",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/3Macc.js"
+    }
+  },
+  {
+    "name": "4Macc.js",
+    "path": "LxxLemmas/4Macc.js",
+    "sha": "cc90c63aefa17217ee25523865e3bc782921e0e3",
+    "size": 376975,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/4Macc.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/4Macc.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/cc90c63aefa17217ee25523865e3bc782921e0e3",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/4Macc.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/4Macc.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/cc90c63aefa17217ee25523865e3bc782921e0e3",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/4Macc.js"
+    }
+  },
+  {
+    "name": "Amos.js",
+    "path": "LxxLemmas/Amos.js",
+    "sha": "b9b6a2f764f4e3eb32374d1557c9117fbf80544e",
+    "size": 149746,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Amos.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Amos.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/b9b6a2f764f4e3eb32374d1557c9117fbf80544e",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Amos.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Amos.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/b9b6a2f764f4e3eb32374d1557c9117fbf80544e",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Amos.js"
+    }
+  },
+  {
+    "name": "Bar.js",
+    "path": "LxxLemmas/Bar.js",
+    "sha": "26fcc3948aab9d96d624501b76c1a70ef43124e6",
+    "size": 120515,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Bar.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Bar.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/26fcc3948aab9d96d624501b76c1a70ef43124e6",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Bar.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Bar.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/26fcc3948aab9d96d624501b76c1a70ef43124e6",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Bar.js"
+    }
+  },
+  {
+    "name": "BelOG.js",
+    "path": "LxxLemmas/BelOG.js",
+    "sha": "01622245db9ecc1110bd098819f8b08cf0a2fc88",
+    "size": 41466,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/BelOG.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/BelOG.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/01622245db9ecc1110bd098819f8b08cf0a2fc88",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/BelOG.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/BelOG.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/01622245db9ecc1110bd098819f8b08cf0a2fc88",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/BelOG.js"
+    }
+  },
+  {
+    "name": "BelTh.js",
+    "path": "LxxLemmas/BelTh.js",
+    "sha": "708e59d6fad571e7f967cea1edc69c02f1b73992",
+    "size": 40322,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/BelTh.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/BelTh.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/708e59d6fad571e7f967cea1edc69c02f1b73992",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/BelTh.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/BelTh.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/708e59d6fad571e7f967cea1edc69c02f1b73992",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/BelTh.js"
+    }
+  },
+  {
+    "name": "DanOG.js",
+    "path": "LxxLemmas/DanOG.js",
+    "sha": "126b33bb31d093961e8527c4e8313a3921e1d85c",
+    "size": 498963,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/DanOG.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/DanOG.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/126b33bb31d093961e8527c4e8313a3921e1d85c",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/DanOG.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/DanOG.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/126b33bb31d093961e8527c4e8313a3921e1d85c",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/DanOG.js"
+    }
+  },
+  {
+    "name": "DanTh.js",
+    "path": "LxxLemmas/DanTh.js",
+    "sha": "c481460633a07a85600ff1868214f11f78ba51f9",
+    "size": 482987,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/DanTh.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/DanTh.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/c481460633a07a85600ff1868214f11f78ba51f9",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/DanTh.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/DanTh.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/c481460633a07a85600ff1868214f11f78ba51f9",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/DanTh.js"
+    }
+  },
+  {
+    "name": "Deut.js",
+    "path": "LxxLemmas/Deut.js",
+    "sha": "4554443872ce74b409a12b8f0cb0d3bed4775c6d",
+    "size": 1051798,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Deut.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Deut.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/4554443872ce74b409a12b8f0cb0d3bed4775c6d",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Deut.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Deut.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/4554443872ce74b409a12b8f0cb0d3bed4775c6d",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Deut.js"
+    }
+  },
+  {
+    "name": "Eccl.js",
+    "path": "LxxLemmas/Eccl.js",
+    "sha": "e38a99f325812246978ca029b523009289273bee",
+    "size": 208576,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Eccl.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Eccl.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/e38a99f325812246978ca029b523009289273bee",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Eccl.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Eccl.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/e38a99f325812246978ca029b523009289273bee",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Eccl.js"
+    }
+  },
+  {
+    "name": "EpJer.js",
+    "path": "LxxLemmas/EpJer.js",
+    "sha": "8261f3732e03b5b7df82ed52237bbaabf4caf610",
+    "size": 61157,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/EpJer.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/EpJer.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/8261f3732e03b5b7df82ed52237bbaabf4caf610",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/EpJer.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/EpJer.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/8261f3732e03b5b7df82ed52237bbaabf4caf610",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/EpJer.js"
+    }
+  },
+  {
+    "name": "Esth.js",
+    "path": "LxxLemmas/Esth.js",
+    "sha": "449e457ae7dbe5ada2b396b7a85e91be4f908442",
+    "size": 274336,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Esth.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Esth.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/449e457ae7dbe5ada2b396b7a85e91be4f908442",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Esth.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Esth.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/449e457ae7dbe5ada2b396b7a85e91be4f908442",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Esth.js"
+    }
+  },
+  {
+    "name": "Exod.js",
+    "path": "LxxLemmas/Exod.js",
+    "sha": "e0b432e4cf0bc5910f39ebeb468a867e1c158b2f",
+    "size": 1146694,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Exod.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Exod.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/e0b432e4cf0bc5910f39ebeb468a867e1c158b2f",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Exod.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Exod.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/e0b432e4cf0bc5910f39ebeb468a867e1c158b2f",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Exod.js"
+    }
+  },
+  {
+    "name": "Ezek.js",
+    "path": "LxxLemmas/Ezek.js",
+    "sha": "726c07d6357cf9339547fea3e3a81976d9fa5bab",
+    "size": 1362145,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Ezek.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Ezek.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/726c07d6357cf9339547fea3e3a81976d9fa5bab",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Ezek.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Ezek.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/726c07d6357cf9339547fea3e3a81976d9fa5bab",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Ezek.js"
+    }
+  },
+  {
+    "name": "Gen.js",
+    "path": "LxxLemmas/Gen.js",
+    "sha": "d347794639d18a8648f0af714233de636d190eba",
+    "size": 1485365,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Gen.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Gen.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/d347794639d18a8648f0af714233de636d190eba",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Gen.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Gen.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/d347794639d18a8648f0af714233de636d190eba",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Gen.js"
+    }
+  },
+  {
+    "name": "Hab.js",
+    "path": "LxxLemmas/Hab.js",
+    "sha": "75e8895e8fd1a1609744f59a67f4671cc7677b56",
+    "size": 51958,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Hab.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Hab.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/75e8895e8fd1a1609744f59a67f4671cc7677b56",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Hab.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Hab.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/75e8895e8fd1a1609744f59a67f4671cc7677b56",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Hab.js"
+    }
+  },
+  {
+    "name": "Hag.js",
+    "path": "LxxLemmas/Hag.js",
+    "sha": "9cb7f40c82f938634345a96b8de6934c9878bb85",
+    "size": 43212,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Hag.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Hag.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/9cb7f40c82f938634345a96b8de6934c9878bb85",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Hag.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Hag.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/9cb7f40c82f938634345a96b8de6934c9878bb85",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Hag.js"
+    }
+  },
+  {
+    "name": "Hos.js",
+    "path": "LxxLemmas/Hos.js",
+    "sha": "f7965b0c6013a705981218c050217878db727df9",
+    "size": 185549,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Hos.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Hos.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/f7965b0c6013a705981218c050217878db727df9",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Hos.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Hos.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/f7965b0c6013a705981218c050217878db727df9",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Hos.js"
+    }
+  },
+  {
+    "name": "Isa.js",
+    "path": "LxxLemmas/Isa.js",
+    "sha": "822ff7b7ea3244e436dfd85a8ac2319c4790e05b",
+    "size": 1250435,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Isa.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Isa.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/822ff7b7ea3244e436dfd85a8ac2319c4790e05b",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Isa.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Isa.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/822ff7b7ea3244e436dfd85a8ac2319c4790e05b",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Isa.js"
+    }
+  },
+  {
+    "name": "Jdt.js",
+    "path": "LxxLemmas/Jdt.js",
+    "sha": "873ecdd085e47ea28c31f2d2f55f631dfe8a30c4",
+    "size": 425428,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Jdt.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Jdt.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/873ecdd085e47ea28c31f2d2f55f631dfe8a30c4",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Jdt.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Jdt.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/873ecdd085e47ea28c31f2d2f55f631dfe8a30c4",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Jdt.js"
+    }
+  },
+  {
+    "name": "Jer.js",
+    "path": "LxxLemmas/Jer.js",
+    "sha": "846692faf944bcb14cc40635e7ee2a5f3764904d",
+    "size": 1346049,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Jer.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Jer.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/846692faf944bcb14cc40635e7ee2a5f3764904d",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Jer.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Jer.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/846692faf944bcb14cc40635e7ee2a5f3764904d",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Jer.js"
+    }
+  },
+  {
+    "name": "Job.js",
+    "path": "LxxLemmas/Job.js",
+    "sha": "f9dda3c3f552145d0ba9bafa88d3f0a33ecb920a",
+    "size": 642806,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Job.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Job.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/f9dda3c3f552145d0ba9bafa88d3f0a33ecb920a",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Job.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Job.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/f9dda3c3f552145d0ba9bafa88d3f0a33ecb920a",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Job.js"
+    }
+  },
+  {
+    "name": "Joel.js",
+    "path": "LxxLemmas/Joel.js",
+    "sha": "f08aaea3b7b26f4c7446cda1d59b589d21e7127a",
+    "size": 73894,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Joel.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Joel.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/f08aaea3b7b26f4c7446cda1d59b589d21e7127a",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Joel.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Joel.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/f08aaea3b7b26f4c7446cda1d59b589d21e7127a",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Joel.js"
+    }
+  },
+  {
+    "name": "Jonah.js",
+    "path": "LxxLemmas/Jonah.js",
+    "sha": "01099765ee1d41e59d5e21fb29b9b565146eeb2a",
+    "size": 50084,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Jonah.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Jonah.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/01099765ee1d41e59d5e21fb29b9b565146eeb2a",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Jonah.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Jonah.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/01099765ee1d41e59d5e21fb29b9b565146eeb2a",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Jonah.js"
+    }
+  },
+  {
+    "name": "JoshA.js",
+    "path": "LxxLemmas/JoshA.js",
+    "sha": "6977d789a5fbb55c827de4637ed878de5544482c",
+    "size": 50332,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/JoshA.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/JoshA.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/6977d789a5fbb55c827de4637ed878de5544482c",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/JoshA.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/JoshA.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/6977d789a5fbb55c827de4637ed878de5544482c",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/JoshA.js"
+    }
+  },
+  {
+    "name": "JoshB.js",
+    "path": "LxxLemmas/JoshB.js",
+    "sha": "0bfc194df4bf9ebf083b2d3b3ccc12f0d10b43b3",
+    "size": 691011,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/JoshB.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/JoshB.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/0bfc194df4bf9ebf083b2d3b3ccc12f0d10b43b3",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/JoshB.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/JoshB.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/0bfc194df4bf9ebf083b2d3b3ccc12f0d10b43b3",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/JoshB.js"
+    }
+  },
+  {
+    "name": "JudgA.js",
+    "path": "LxxLemmas/JudgA.js",
+    "sha": "05028b398b8a9e0d6850e5e07b83585cd3251f77",
+    "size": 736599,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/JudgA.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/JudgA.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/05028b398b8a9e0d6850e5e07b83585cd3251f77",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/JudgA.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/JudgA.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/05028b398b8a9e0d6850e5e07b83585cd3251f77",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/JudgA.js"
+    }
+  },
+  {
+    "name": "JudgB.js",
+    "path": "LxxLemmas/JudgB.js",
+    "sha": "0e01cbe52fd0f2b61b9c896be57955bbdc499fef",
+    "size": 720661,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/JudgB.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/JudgB.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/0e01cbe52fd0f2b61b9c896be57955bbdc499fef",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/JudgB.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/JudgB.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/0e01cbe52fd0f2b61b9c896be57955bbdc499fef",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/JudgB.js"
+    }
+  },
+  {
+    "name": "Lam.js",
+    "path": "LxxLemmas/Lam.js",
+    "sha": "106c6bd9a40bc77349d48ee9de169b49858f7d07",
+    "size": 115225,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Lam.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Lam.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/106c6bd9a40bc77349d48ee9de169b49858f7d07",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Lam.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Lam.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/106c6bd9a40bc77349d48ee9de169b49858f7d07",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Lam.js"
+    }
+  },
+  {
+    "name": "Lev.js",
+    "path": "LxxLemmas/Lev.js",
+    "sha": "8b269559719a83fd0d5719c2852cf43ec78cbd6c",
+    "size": 876385,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Lev.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Lev.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/8b269559719a83fd0d5719c2852cf43ec78cbd6c",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Lev.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Lev.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/8b269559719a83fd0d5719c2852cf43ec78cbd6c",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Lev.js"
+    }
+  },
+  {
+    "name": "Mal.js",
+    "path": "LxxLemmas/Mal.js",
+    "sha": "a46c12ce1869faf16c8276da7a05336e425aa1cd",
+    "size": 66417,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Mal.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Mal.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/a46c12ce1869faf16c8276da7a05336e425aa1cd",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Mal.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Mal.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/a46c12ce1869faf16c8276da7a05336e425aa1cd",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Mal.js"
+    }
+  },
+  {
+    "name": "Mic.js",
+    "path": "LxxLemmas/Mic.js",
+    "sha": "b1c563fa159a0d0d903d153532fb3036b3e08a78",
+    "size": 110289,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Mic.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Mic.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/b1c563fa159a0d0d903d153532fb3036b3e08a78",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Mic.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Mic.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/b1c563fa159a0d0d903d153532fb3036b3e08a78",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Mic.js"
+    }
+  },
+  {
+    "name": "Nah.js",
+    "path": "LxxLemmas/Nah.js",
+    "sha": "f0dfcf4c084cc837a31ef3d6e1ea5b4b9e448198",
+    "size": 44298,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Nah.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Nah.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/f0dfcf4c084cc837a31ef3d6e1ea5b4b9e448198",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Nah.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Nah.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/f0dfcf4c084cc837a31ef3d6e1ea5b4b9e448198",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Nah.js"
+    }
+  },
+  {
+    "name": "Num.js",
+    "path": "LxxLemmas/Num.js",
+    "sha": "64aa8125516fad4a6ef8e3a98d27c22479c1bbc4",
+    "size": 1174637,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Num.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Num.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/64aa8125516fad4a6ef8e3a98d27c22479c1bbc4",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Num.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Num.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/64aa8125516fad4a6ef8e3a98d27c22479c1bbc4",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Num.js"
+    }
+  },
+  {
+    "name": "Obad.js",
+    "path": "LxxLemmas/Obad.js",
+    "sha": "38942b3fef40344e6a7209fde97c55e80020637e",
+    "size": 22015,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Obad.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Obad.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/38942b3fef40344e6a7209fde97c55e80020637e",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Obad.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Obad.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/38942b3fef40344e6a7209fde97c55e80020637e",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Obad.js"
+    }
+  },
+  {
+    "name": "Odes.js",
+    "path": "LxxLemmas/Odes.js",
+    "sha": "04954c3628d2585174778bd41a45cc013c8a9929",
+    "size": 196072,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Odes.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Odes.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/04954c3628d2585174778bd41a45cc013c8a9929",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Odes.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Odes.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/04954c3628d2585174778bd41a45cc013c8a9929",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Odes.js"
+    }
+  },
+  {
+    "name": "Prov.js",
+    "path": "LxxLemmas/Prov.js",
+    "sha": "da42fdec9a503fd578522db7584eb78b58a4fca4",
+    "size": 547346,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Prov.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Prov.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/da42fdec9a503fd578522db7584eb78b58a4fca4",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Prov.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Prov.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/da42fdec9a503fd578522db7584eb78b58a4fca4",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Prov.js"
+    }
+  },
+  {
+    "name": "Ps.js",
+    "path": "LxxLemmas/Ps.js",
+    "sha": "56e4846b60b467d304fbe16d49549390441c2d15",
+    "size": 1625022,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Ps.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Ps.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/56e4846b60b467d304fbe16d49549390441c2d15",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Ps.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Ps.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/56e4846b60b467d304fbe16d49549390441c2d15",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Ps.js"
+    }
+  },
+  {
+    "name": "PsSol.js",
+    "path": "LxxLemmas/PsSol.js",
+    "sha": "9b55a85e1ca3423deba8927b862952c2b0b62af2",
+    "size": 232037,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/PsSol.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/PsSol.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/9b55a85e1ca3423deba8927b862952c2b0b62af2",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/PsSol.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/PsSol.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/9b55a85e1ca3423deba8927b862952c2b0b62af2",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/PsSol.js"
+    }
+  },
+  {
+    "name": "Ruth.js",
+    "path": "LxxLemmas/Ruth.js",
+    "sha": "506b6147209e48b8036a586f09d00bb365abe668",
+    "size": 94727,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Ruth.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Ruth.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/506b6147209e48b8036a586f09d00bb365abe668",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Ruth.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Ruth.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/506b6147209e48b8036a586f09d00bb365abe668",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Ruth.js"
+    }
+  },
+  {
+    "name": "Sir.js",
+    "path": "LxxLemmas/Sir.js",
+    "sha": "23d2c38082043ee06e5c55038a7570dc6c5ae6da",
+    "size": 909203,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Sir.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Sir.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/23d2c38082043ee06e5c55038a7570dc6c5ae6da",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Sir.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Sir.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/23d2c38082043ee06e5c55038a7570dc6c5ae6da",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Sir.js"
+    }
+  },
+  {
+    "name": "Song.js",
+    "path": "LxxLemmas/Song.js",
+    "sha": "7682aa41b68c045b1682b5ffbdb4003fb700ecae",
+    "size": 95620,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Song.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Song.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/7682aa41b68c045b1682b5ffbdb4003fb700ecae",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Song.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Song.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/7682aa41b68c045b1682b5ffbdb4003fb700ecae",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Song.js"
+    }
+  },
+  {
+    "name": "SusOG.js",
+    "path": "LxxLemmas/SusOG.js",
+    "sha": "62e884d146be41c22df7548b70032734cae07bc0",
+    "size": 37493,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/SusOG.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/SusOG.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/62e884d146be41c22df7548b70032734cae07bc0",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/SusOG.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/SusOG.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/62e884d146be41c22df7548b70032734cae07bc0",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/SusOG.js"
+    }
+  },
+  {
+    "name": "SusTh.js",
+    "path": "LxxLemmas/SusTh.js",
+    "sha": "c4379258a6bc675ed81e27aa971bfd9b3fce0ef6",
+    "size": 53786,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/SusTh.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/SusTh.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/c4379258a6bc675ed81e27aa971bfd9b3fce0ef6",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/SusTh.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/SusTh.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/c4379258a6bc675ed81e27aa971bfd9b3fce0ef6",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/SusTh.js"
+    }
+  },
+  {
+    "name": "TobBA.js",
+    "path": "LxxLemmas/TobBA.js",
+    "sha": "ce4f892ff6384485816eaf442f8dbe56e28f43d5",
+    "size": 255701,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/TobBA.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/TobBA.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/ce4f892ff6384485816eaf442f8dbe56e28f43d5",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/TobBA.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/TobBA.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/ce4f892ff6384485816eaf442f8dbe56e28f43d5",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/TobBA.js"
+    }
+  },
+  {
+    "name": "TobS.js",
+    "path": "LxxLemmas/TobS.js",
+    "sha": "f04c5ca564665ed434d5309ba149d2f13b1ed64e",
+    "size": 333843,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/TobS.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/TobS.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/f04c5ca564665ed434d5309ba149d2f13b1ed64e",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/TobS.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/TobS.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/f04c5ca564665ed434d5309ba149d2f13b1ed64e",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/TobS.js"
+    }
+  },
+  {
+    "name": "Wis.js",
+    "path": "LxxLemmas/Wis.js",
+    "sha": "350dfacef4ab4315a5ba566152f7156f81c1fe03",
+    "size": 335911,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Wis.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Wis.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/350dfacef4ab4315a5ba566152f7156f81c1fe03",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Wis.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Wis.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/350dfacef4ab4315a5ba566152f7156f81c1fe03",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Wis.js"
+    }
+  },
+  {
+    "name": "Zech.js",
+    "path": "LxxLemmas/Zech.js",
+    "sha": "0ef247c58d51f4f5897c22cd95a616979c049a23",
+    "size": 231692,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Zech.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Zech.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/0ef247c58d51f4f5897c22cd95a616979c049a23",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Zech.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Zech.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/0ef247c58d51f4f5897c22cd95a616979c049a23",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Zech.js"
+    }
+  },
+  {
+    "name": "Zeph.js",
+    "path": "LxxLemmas/Zeph.js",
+    "sha": "21a1c1dd51fe55534c209eb8ef2dcb8c7f90132e",
+    "size": 56983,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Zeph.js?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Zeph.js",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/21a1c1dd51fe55534c209eb8ef2dcb8c7f90132e",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/Zeph.js",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/Zeph.js?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/21a1c1dd51fe55534c209eb8ef2dcb8c7f90132e",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/Zeph.js"
+    }
+  },
+  {
+    "name": "readme.md",
+    "path": "LxxLemmas/readme.md",
+    "sha": "9ec70202ce70c3d6fbbd7d5ed7cb8d1abbbc2519",
+    "size": 1067,
+    "url": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/readme.md?ref=master",
+    "html_url": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/readme.md",
+    "git_url": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/9ec70202ce70c3d6fbbd7d5ed7cb8d1abbbc2519",
+    "download_url": "https://raw.githubusercontent.com/openscriptures/GreekResources/master/LxxLemmas/readme.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/openscriptures/GreekResources/contents/LxxLemmas/readme.md?ref=master",
+      "git": "https://api.github.com/repos/openscriptures/GreekResources/git/blobs/9ec70202ce70c3d6fbbd7d5ed7cb8d1abbbc2519",
+      "html": "https://github.com/openscriptures/GreekResources/blob/master/LxxLemmas/readme.md"
+    }
+  }
+]

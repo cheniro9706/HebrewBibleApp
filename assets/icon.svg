@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1024' height='1024' viewBox='0 0 1024 1024'>
+  <rect width='1024' height='1024' rx='200' fill='#1a1a2e'/>
+  <rect x='280' y='180' width='464' height='620' rx='20' fill='#8B4513' stroke='#C9A96E' stroke-width='8'/>
+  <rect x='300' y='200' width='424' height='580' rx='10' fill='#A0522D'/>
+  <rect x='320' y='220' width='384' height='540' rx='8' fill='#F5E6D3'/>
+  <line x1='512' y1='220' x2='512' y2='760' stroke='#C9A96E' stroke-width='3'/>
+  <text x='512' y='420' text-anchor='middle' font-size='120' font-weight='bold' fill='#1a1a2e' font-family='serif'>성경</text>
+  <text x='512' y='560' text-anchor='middle' font-size='48' fill='#8B4513' font-family='serif'>תנ״ך</text>
+  <text x='512' y='660' text-anchor='middle' font-size='36' fill='#666' font-family='sans-serif'>히브리어</text>
+  <rect x='260' y='380' width='20' height='200' rx='10' fill='#C9A96E'/>
+</svg>
